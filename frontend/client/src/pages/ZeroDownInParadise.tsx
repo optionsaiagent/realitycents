@@ -318,7 +318,8 @@ export default function ZeroDownInParadise() {
   return (
     <Layout>
       <SEO
-        title="Zero Down in Paradise: Hawaii VA Loan Playbook | Jay Miller"
+        title={BOOK.fullTitle}
+        omitSiteSuffix
         description="Hawaii VA loan playbook by Army veteran & NMLS #657301 lender Jay Miller. Zero-down buying, condos, leasehold, BAH, funding fee — plus free RealityCents tools."
         url={BOOK.pageUrl}
         image={BOOK.cover}
