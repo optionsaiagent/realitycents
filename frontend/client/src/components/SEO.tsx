@@ -19,6 +19,11 @@ interface SEOProps {
   imageAlt?: string;
   type?: "website" | "article";
   keywords?: string;
+  /**
+   * When true, document.title is the title prop alone.
+   * Other pages keep the automatic " | RealityCents" suffix.
+   */
+  omitSiteSuffix?: boolean;
   /** Optional JSON-LD schema object(s) — injected as <script type="application/ld+json"> */
   schema?: object | object[];
 }
@@ -95,9 +100,10 @@ export default function SEO({
   imageAlt = DEFAULT_IMAGE_ALT,
   type = "website",
   keywords,
+  omitSiteSuffix = false,
   schema,
 }: SEOProps) {
-  const fullTitle = `${title} | ${SITE_NAME}`;
+  const fullTitle = omitSiteSuffix ? title : `${title} | ${SITE_NAME}`;
   // Ensure canonical URL: always non-www, no trailing slash (except root)
   let cleanPath = url.startsWith("http") ? new URL(url).pathname : url;
   // Strip trailing slash except for root

@@ -597,7 +597,9 @@ const STATIC_PAGES = {
     ],
   },
   "/zero-down-in-paradise": {
-    title: "Zero Down in Paradise: Hawaii VA Loan Playbook | Jay Miller",
+    title: "Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers",
+    // This page only: <title> and <meta name="title"> stay the book title.
+    omitSiteSuffix: true,
     description: "Hawaii VA loan playbook by Army veteran & NMLS #657301 lender Jay Miller. Zero-down buying, condos, leasehold, BAH, funding fee — plus free RealityCents tools.",
     keywords: "Zero Down in Paradise book, Hawaii VA loan playbook, Jay Miller NMLS 657301, VA loan Hawaii zero down, military homebuying Hawaii, VA condo Hawaii, BAH Hawaii VA loan",
     image: BOOK_COVER,
@@ -1201,7 +1203,11 @@ ${categoryBlocks}
  */
 function customizeHtml(baseHtml, route, meta, bodyContent = null) {
   const url = canonicalUrl(route);
-  const fullTitle = meta.title.includes(SITE_NAME) ? meta.title : `${meta.title} | ${SITE_NAME}`;
+  const fullTitle = meta.omitSiteSuffix
+    ? meta.title
+    : meta.title.includes(SITE_NAME)
+      ? meta.title
+      : `${meta.title} | ${SITE_NAME}`;
   const image = resolveOgImage(meta.image || DEFAULT_IMAGE);
   const imageAlt = meta.imageAlt || DEFAULT_IMAGE_ALT;
   const ogType = meta.type || "website";
