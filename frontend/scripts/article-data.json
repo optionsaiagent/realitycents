@@ -574,5 +574,17 @@
     "featured": true,
     "draft": false,
     "image": "/images/heroes/mortgage-rates-2026-high-hawaii-buyers.webp"
+  },
+  {
+    "slug": "savings-account-vs-mortgage-interest-hawaii",
+    "title": "Your Savings Account Pays 0.6%. Your Mortgage Charges 7%. Here's the Arithmetic Nobody's Running",
+    "excerpt": "The national average savings account pays 0.64% APY, taxed as ordinary income. A first-lien HELOC with a sweep account charges roughly 7% — and every dollar you avoid paying in interest is untaxed. For a disciplined saver, that gap is the single most overlooked number in household finance. Here's the math, and where it breaks down.",
+    "category": "Loan Types",
+    "readTime": "8 min read",
+    "date": "2026-12-02",
+    "lastUpdated": "2026-12-02",
+    "featured": true,
+    "draft": false,
+    "image": "/images/heroes/savings-account-vs-mortgage-interest-hawaii.webp"
   }
 ]
