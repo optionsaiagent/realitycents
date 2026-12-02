@@ -5069,7 +5069,7 @@ What you can control: know your exact payment at today's rate, lock if you are u
 
 # Your Savings Account Pays 0.6%. Your Mortgage Charges 7%. Here's the Arithmetic Nobody's Running
 
-**The national average savings account pays 0.64% APY, and that interest is fully taxable. A first-lien HELOC with an integrated sweep-checking account currently prices in the high-6% to high-7% range, depending on the index and your lender's margin — and every dollar of interest you avoid by suppressing that balance is never taxed at all, because it was never income.** Put those two facts next to each other and a lot of "safe" household cash is quietly losing a math contest most people never knew was being run.
+**The national average savings account pays 0.64% APY, and that interest is fully taxable. A first-lien HELOC with an integrated sweep-checking account currently prices in the high-6% to high-7% range, depending on the index and your lender's margin — and every dollar of interest you avoid by suppressing that balance is never taxed at all, because it was never income.** (If you itemize and deduct mortgage interest, part of that edge goes back to the IRS — the math below covers both cases.) Put those two facts next to each other and a lot of "safe" household cash is quietly losing a math contest most people never knew was being run.
 
 This isn't a pitch for any specific account or loan. It's a comparison almost nobody actually makes, because the two numbers live in two different parts of a household's financial life — a bank statement and a mortgage statement — and nobody puts them on the same page.
 
@@ -5092,7 +5092,7 @@ Lay those ranges side by side and the gap is obvious. What's less obvious — an
 
 ---
 
-## Why Avoided Interest Beats Earned Interest, Every Single Time
+## Why Avoided Interest Usually Beats Earned Interest
 
 Here's the part that doesn't show up on a rate-comparison chart: **the two numbers above aren't taxed the same way, because they aren't the same kind of thing.**
 
@@ -5100,7 +5100,9 @@ Interest your bank pays you is income. It shows up on a 1099-INT, it gets added 
 
 Interest you *avoid paying* by keeping your loan balance lower is not income. There's no 1099 for a payment you didn't have to make. If sweeping an extra dollar against a loan balance saves you seven cents of interest this year, you keep all seven cents — not the after-tax remainder of seven cents.
 
-That means a dollar sitting in a first-lien HELOC's sweep account, suppressing a balance priced at roughly 7%, is doing the economic work of a **guaranteed, risk-free, tax-free 7% return** — a bar that no FDIC-insured savings product on the market today gets remotely close to, once you account for tax.
+That means a dollar sitting in a first-lien HELOC's sweep account, suppressing a balance priced at roughly 7%, is doing the economic work of a **guaranteed, tax-free 7% return** for a borrower who takes the standard deduction — a bar that no FDIC-insured savings product on the market today gets remotely close to, once you account for tax.
+
+**The one exception: if you itemize.** Mortgage interest on a loan used to buy or substantially improve your home can be deductible, within IRS limits, for borrowers who itemize. If that's you, every dollar of interest you avoid is also a dollar of deduction you no longer get — so your effective rate is lower than the note rate. At a 7.25% rate and a 24% federal bracket, the after-deduction cost is roughly 5.5%. That's a smaller edge, but it's still well above what a taxed savings account pays. Whether you itemize, and whether your interest qualifies, is a question for your tax advisor.
 
 This is the same math engine described in [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii): a sweep account calculates your loan's interest on a daily balance, so every dollar you don't spend immediately suppresses that day's interest charge. What this article adds is the specific comparison against the thing most households actually do with surplus cash instead: park it in savings.
 
@@ -5121,6 +5123,8 @@ $40,000 × 7.25% = **$2,900 in interest avoided for the year — all of it, beca
 
 Even against the *best* savings account a disciplined shopper can find, sweeping the same $40,000 against the loan is worth roughly **$1,600 more per year**. Against a typical savings account, the gap is closer to **$2,700 a year** on this one $40,000 slice of cash alone.
 
+**Option C, if you itemize.** The $2,900 of interest you avoided would have been deductible. At a 24% federal bracket, losing that deduction is worth about $696, so the net benefit is roughly **$2,204** — still about **$930 a year** ahead of the best high-yield savings account, and about **$2,000 a year** ahead of a typical one.
+
 **This is a simplified, illustrative example, not a projection.** It assumes a flat balance and a flat rate for one year, which is not how either a declining loan balance or a variable rate actually behaves over time. Your real numbers depend on your actual balance, your actual rate, how much of your cash truly sits idle versus getting spent, and your specific tax situation. The only way to know what this is worth for your household is to run an actual side-by-side simulation — not this article's illustration — with a licensed loan officer.
 
 ---
@@ -5132,6 +5136,8 @@ It would be dishonest to present this as a one-sided trade, so let's be direct a
 **You're trading some liquidity.** Money in an FDIC-insured savings account is instantly, unconditionally accessible — no underwriting, no credit limit, no loan terms attached. Money swept against a first-lien HELOC is still accessible, but only through that specific loan's draw period and credit limit, on that lender's terms. For a true emergency fund that needs to be bulletproof and frictionless, that distinction matters.
 
 **You're taking on a variable rate.** Every figure above can move. If rates fall, the arbitrage narrows — your loan's rate drops too, which is good for your payment but shrinks the gap this article is describing. If rates rise further, the gap could widen, but so does your monthly obligation on the loan itself. This is not a bet you place once and forget.
+
+**If you itemize, the advantage shrinks.** Paying less mortgage interest means a smaller mortgage interest deduction. As the itemized example above shows, the comparison usually still favors the loan, but by less — and the higher your tax bracket, the more the deduction narrows the gap.
 
 **It only works if you already have — or are willing to get — a first-lien HELOC with a sweep account.** You can't bolt a sweep feature onto a conventional 30-year fixed mortgage. This comparison only applies to households who've already gone through (or are seriously considering) the structure described in [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii) — it isn't a reason by itself to refinance into one.
 
@@ -5153,7 +5159,7 @@ If your "savings" is really a true emergency fund you need to be able to touch i
 
 ## The Bottom Line
 
-Most households compare interest rates. Almost nobody compares what happens to that interest *after* it's earned versus after it's avoided — and that's exactly where this gap lives. A dollar earning a taxed 0.64%, or even a taxed 4.2% at the best bank you can find, is doing meaningfully less work than the same dollar suppressing a 7% loan balance, tax-free, dollar for dollar.
+Most households compare interest rates. Almost nobody compares what happens to that interest *after* it's earned versus after it's avoided — and that's exactly where this gap lives. A dollar earning a taxed 0.64%, or even a taxed 4.2% at the best bank you can find, is doing meaningfully less work than the same dollar suppressing a 7% loan balance — fully tax-free if you take the standard deduction, and still ahead if you itemize.
 
 That doesn't make a savings account wrong. It makes it worth asking, specifically for cash that isn't your true emergency fund: what is this money actually earning me, after tax — and what would it be worth instead?
 
@@ -5164,7 +5170,7 @@ If you already have a first-lien HELOC, or you're weighing one, bring your actua
 ### Frequently Asked Questions
 
 **Is it true that avoided interest isn't taxed?**
-Yes. Interest you avoid paying by reducing a loan balance isn't income — there's no 1099 for a payment you didn't make. Interest a bank pays you is income and is taxed at your ordinary marginal rate, federal and (in most states, including Hawaii) state.
+Yes. Interest you avoid paying by reducing a loan balance isn't income — there's no 1099 for a payment you didn't make. Interest a bank pays you is income and is taxed at your ordinary marginal rate, federal and (in most states, including Hawaii) state. One caveat: if you itemize and deduct mortgage interest, avoiding that interest also shrinks your deduction, so the advantage is smaller than the raw rates suggest. Ask your tax advisor which case applies to you.
 
 **Does this mean I should empty my savings account into my mortgage?**
 No — and this article isn't saying that. A true emergency fund belongs somewhere instantly and unconditionally accessible. This comparison is about cash beyond that — idle surplus sitting in savings for no near-term purpose — and only applies if you have a first-lien HELOC or similar sweep-account structure in the first place.
