@@ -5054,6 +5054,152 @@ What you can control: know your exact payment at today's rate, lock if you are u
 
 *Last Updated: October 7, 2026*`,
   },
+  {
+    slug: "savings-account-vs-mortgage-interest-hawaii",
+    title: "Your Savings Account Pays 0.6%. Your Mortgage Charges 7%. Here's the Arithmetic Nobody's Running",
+    excerpt: "The national average savings account pays 0.64% APY, taxed as ordinary income. A first-lien HELOC with a sweep account charges roughly 7% — and every dollar you avoid paying in interest is untaxed. For a disciplined saver, that gap is the single most overlooked number in household finance. Here's the math, and where it breaks down.",
+    category: "Loan Types",
+    readTime: "8 min read",
+    date: "2026-12-02",
+    lastUpdated: "2026-12-02",
+    image: "/images/heroes/savings-account-vs-mortgage-interest-hawaii.webp",
+    featured: true,
+    draft: false,
+    content: `*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise](/zero-down-in-paradise) · Updated December 2, 2026*
+
+# Your Savings Account Pays 0.6%. Your Mortgage Charges 7%. Here's the Arithmetic Nobody's Running
+
+**The national average savings account pays 0.64% APY, and that interest is fully taxable. A first-lien HELOC with an integrated sweep-checking account currently prices in the high-6% to high-7% range, depending on the index and your lender's margin — and every dollar of interest you avoid by suppressing that balance is never taxed at all, because it was never income.** Put those two facts next to each other and a lot of "safe" household cash is quietly losing a math contest most people never knew was being run.
+
+This isn't a pitch for any specific account or loan. It's a comparison almost nobody actually makes, because the two numbers live in two different parts of a household's financial life — a bank statement and a mortgage statement — and nobody puts them on the same page.
+
+---
+
+## The Two Numbers, Side by Side
+
+**What your cash earns, parked in savings:**
+
+- The national average savings account yield is **0.64% APY** as of Bankrate's October 26, 2026 survey of more than 500 banks and credit unions. FDIC-reported averages for plain savings accounts run even lower, in the 0.37%–0.39% range.
+- The *best* advertised high-yield savings accounts — the ones requiring a specific online bank, a minimum balance, or a promotional rate — topped out around 4.1%–4.35% APY as of Bankrate's November 2026 rate list. That's the ceiling a disciplined rate-shopper can realistically reach, not the typical result.
+- All of that interest is ordinary taxable income, reported in the year it's credited to your account whether you withdraw it or not, taxed at your federal marginal rate (10%–37%) — and most states, Hawaii included, tax it again on top of that.
+
+**What a mortgage charges you, in the same month:**
+
+- The U.S. prime rate sits at roughly 7.00% as of early December 2026. First-lien HELOC and all-in-one-style loan pricing is built from an index plus a lender's margin, so current real-world starting rates on these products commonly land in the high-6% to high-7% range.
+- *These are moving numbers — the Fed's next meeting is December 9, 2026, and both the prime rate and loan margins change with it. Confirm the exact current figure with a lender before you run your own numbers; don't treat anything in this article as a locked-in rate.*
+
+Lay those ranges side by side and the gap is obvious. What's less obvious — and more important — is why the gap is actually bigger than the raw numbers suggest.
+
+---
+
+## Why Avoided Interest Beats Earned Interest, Every Single Time
+
+Here's the part that doesn't show up on a rate-comparison chart: **the two numbers above aren't taxed the same way, because they aren't the same kind of thing.**
+
+Interest your bank pays you is income. It shows up on a 1099-INT, it gets added to your taxable income for the year, and the IRS — and, for most Hawaii residents, the state — takes a cut before you ever see the rest.
+
+Interest you *avoid paying* by keeping your loan balance lower is not income. There's no 1099 for a payment you didn't have to make. If sweeping an extra dollar against a loan balance saves you seven cents of interest this year, you keep all seven cents — not the after-tax remainder of seven cents.
+
+That means a dollar sitting in a first-lien HELOC's sweep account, suppressing a balance priced at roughly 7%, is doing the economic work of a **guaranteed, risk-free, tax-free 7% return** — a bar that no FDIC-insured savings product on the market today gets remotely close to, once you account for tax.
+
+This is the same math engine described in [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii): a sweep account calculates your loan's interest on a daily balance, so every dollar you don't spend immediately suppresses that day's interest charge. What this article adds is the specific comparison against the thing most households actually do with surplus cash instead: park it in savings.
+
+---
+
+## A Hawaii Worked Example
+
+Say a household keeps a **$40,000 cash cushion** — a reasonable, even conservative, number for many Hawaii homeowners who keep a larger-than-typical reserve on hand for hurricane season, insurance deductibles, and the general cost of living here.
+
+**Option A: Parked in a typical savings account (0.64% APY).**
+$40,000 × 0.64% = $256 in interest for the year, before tax. After a representative 24% federal bracket, that's roughly **$194 net** — before Hawaii's own tax on the same interest takes another bite.
+
+**Option B: Parked in the best shoppable high-yield savings account (4.2% APY).**
+$40,000 × 4.2% = $1,680 in interest for the year, before tax. After the same 24% federal bracket, that's roughly **$1,277 net** — again, before state tax.
+
+**Option C: Swept against a first-lien HELOC balance priced at an illustrative 7.25%.**
+$40,000 × 7.25% = **$2,900 in interest avoided for the year — all of it, because none of it is taxable.**
+
+Even against the *best* savings account a disciplined shopper can find, sweeping the same $40,000 against the loan is worth roughly **$1,600 more per year**. Against a typical savings account, the gap is closer to **$2,700 a year** on this one $40,000 slice of cash alone.
+
+**This is a simplified, illustrative example, not a projection.** It assumes a flat balance and a flat rate for one year, which is not how either a declining loan balance or a variable rate actually behaves over time. Your real numbers depend on your actual balance, your actual rate, how much of your cash truly sits idle versus getting spent, and your specific tax situation. The only way to know what this is worth for your household is to run an actual side-by-side simulation — not this article's illustration — with a licensed loan officer.
+
+---
+
+## This Isn't Free Money — Here's Where It Breaks Down
+
+It would be dishonest to present this as a one-sided trade, so let's be direct about what you're giving up.
+
+**You're trading some liquidity.** Money in an FDIC-insured savings account is instantly, unconditionally accessible — no underwriting, no credit limit, no loan terms attached. Money swept against a first-lien HELOC is still accessible, but only through that specific loan's draw period and credit limit, on that lender's terms. For a true emergency fund that needs to be bulletproof and frictionless, that distinction matters.
+
+**You're taking on a variable rate.** Every figure above can move. If rates fall, the arbitrage narrows — your loan's rate drops too, which is good for your payment but shrinks the gap this article is describing. If rates rise further, the gap could widen, but so does your monthly obligation on the loan itself. This is not a bet you place once and forget.
+
+**It only works if you already have — or are willing to get — a first-lien HELOC with a sweep account.** You can't bolt a sweep feature onto a conventional 30-year fixed mortgage. This comparison only applies to households who've already gone through (or are seriously considering) the structure described in [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii) — it isn't a reason by itself to refinance into one.
+
+**It requires genuine spending discipline.** The same account that suppresses your balance is also the account you're spending from. If idle cash would otherwise have gone toward something you didn't actually need, this structure doesn't create new savings — it just changes where the money that already existed sits.
+
+---
+
+## Who This Actually Helps
+
+The households for whom this comparison is worth running tend to share a few traits:
+
+- **A genuine monthly or seasonal cash surplus** — not money they're scared to touch, but money that would otherwise sit in savings for months or years with no near-term purpose.
+- **A first-lien HELOC or all-in-one-style loan already in place, or seriously on the table** — this is a reason to value that structure more highly once you have it, not a reason to get one on its own.
+- **Comfort with a variable rate** and the discipline not to treat accessible equity as a spending account.
+
+If your "savings" is really a true emergency fund you need to be able to touch instantly without any conditions, or if a variable rate would cost you sleep regardless of the math, the lower, taxed, but completely unconditional savings account is the right tool — full stop. Peace of mind has real value that a spreadsheet doesn't capture.
+
+---
+
+## The Bottom Line
+
+Most households compare interest rates. Almost nobody compares what happens to that interest *after* it's earned versus after it's avoided — and that's exactly where this gap lives. A dollar earning a taxed 0.64%, or even a taxed 4.2% at the best bank you can find, is doing meaningfully less work than the same dollar suppressing a 7% loan balance, tax-free, dollar for dollar.
+
+That doesn't make a savings account wrong. It makes it worth asking, specifically for cash that isn't your true emergency fund: what is this money actually earning me, after tax — and what would it be worth instead?
+
+If you already have a first-lien HELOC, or you're weighing one, bring your actual balance, your actual savings numbers, and your tax bracket to a licensed loan officer and ask for the real comparison — not the illustration above. I run these side-by-side for Hawaii homeowners. Reach out anytime at (808) 429-0811 or jaym@cmghomeloans.com.
+
+---
+
+### Frequently Asked Questions
+
+**Is it true that avoided interest isn't taxed?**
+Yes. Interest you avoid paying by reducing a loan balance isn't income — there's no 1099 for a payment you didn't make. Interest a bank pays you is income and is taxed at your ordinary marginal rate, federal and (in most states, including Hawaii) state.
+
+**Does this mean I should empty my savings account into my mortgage?**
+No — and this article isn't saying that. A true emergency fund belongs somewhere instantly and unconditionally accessible. This comparison is about cash beyond that — idle surplus sitting in savings for no near-term purpose — and only applies if you have a first-lien HELOC or similar sweep-account structure in the first place.
+
+**What's the current rate on a first-lien HELOC or all-in-one-style loan?**
+It changes with the index and your lender's margin, and it moves with every Fed meeting. As of early December 2026 the prime rate is roughly 7.00%, with real-world product rates commonly in the high-6% to high-7% range — confirm the exact current number with a lender rather than relying on any figure in this article.
+
+**Does a regular mortgage let me do this?**
+No. A traditional amortizing mortgage doesn't have a sweep-checking feature or a daily-balance calculation. This comparison applies specifically to a first-lien HELOC (sometimes marketed as an "all-in-one" or offset-style loan) — see [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii) for the full mechanics.
+
+**Is this riskier than keeping cash in savings?**
+It carries different risks, not simply more risk: a variable rate that can move, and liquidity that's conditioned on your loan's draw period and credit limit rather than unconditional. For money you need to be able to touch instantly, no matter what, a savings account remains the right tool.
+
+**How do I find out what this is actually worth for my household?**
+Bring your real balance, real savings totals, and real tax bracket to a licensed loan officer and ask for a side-by-side comparison of after-tax savings-account interest versus avoided loan interest. If a lender can't or won't show you that comparison specifically, keep looking. Reach out at (808) 429-0811 or jaym@cmghomeloans.com.
+
+---
+
+### Related Articles
+- [First-Lien HELOCs vs. Traditional Mortgages: Why the Interest Rate Isn't the Number That Matters](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii)
+- [Why Haven't You Heard of the All In One Loan™? A $700,000 Condo, Priced at the Worst Rate CMG Offers](/knowledge-base/all-in-one-loan-simulator-example-hawaii)
+- [The 20% Down Payment Myth: Why Saving to Avoid PMI Is Costing Hawaii Buyers Tens of Thousands](/knowledge-base/down-payment-myth-hawaii-pmi-vs-appreciation)
+- [Why an ARM Isn't a Gamble in Hawaii — It's a Timeline Tool](/knowledge-base/adjustable-rate-mortgage-hawaii)
+- [When and How to Refinance Your Hawaii Mortgage](/knowledge-base/refinancing-hawaii-homeowners)
+
+---
+
+*Sources: Bankrate national average savings account survey (October 26, 2026) and best high-yield savings account rate list (November 12, 2026); FDIC-reported average savings rates via Experian (November 2026); U.S. prime rate and Federal Reserve funds rate target range, as reported ahead of the December 9, 2026 FOMC meeting; general federal and state tax treatment of interest income via NerdWallet and GoBankingRates. Rate and tax figures change frequently — confirm current numbers with your lender and tax advisor before relying on them.*
+
+*Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
+
+*Equal Housing Opportunity. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. This article does not provide tax advice; consult a qualified tax professional about your specific situation. Program terms, rates, and tax treatment change; verify current figures before making a decision.*
+
+*Last Updated: December 2, 2026*`,
+  },
 ];
 /** All published (non-draft) articles — use this everywhere public-facing */
 export const articles: Article[] = allArticles.filter((a) => !a.draft);

@@ -1,0 +1,45 @@
+<!-- savings-account-vs-mortgage-interest-hawaii — taxed savings yield vs untaxed avoided interest -->
+<style>
+  html,body{margin:0;padding:0;}
+  body{width:1600px;height:900px;overflow:hidden;background:#f5ede4;}
+  svg{display:block;}
+</style>
+<svg width="1600" height="900" viewBox="0 0 1600 900" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#f5ede4"/>
+
+  <!-- fine plotting grid -->
+  <g stroke="#dfd6c9" stroke-width="1.25">
+    <line x1="280" y1="140" x2="280" y2="760"/>
+    <line x1="540" y1="140" x2="540" y2="760"/>
+    <line x1="800" y1="140" x2="800" y2="760"/>
+    <line x1="1060" y1="140" x2="1060" y2="760"/>
+    <line x1="1320" y1="140" x2="1320" y2="760"/>
+    <line x1="230" y1="200" x2="1370" y2="200"/>
+    <line x1="230" y1="340" x2="1370" y2="340"/>
+    <line x1="230" y1="480" x2="1370" y2="480"/>
+    <line x1="230" y1="620" x2="1370" y2="620"/>
+  </g>
+
+  <!-- baseline -->
+  <line x1="200" y1="760" x2="1400" y2="760" stroke="#061c31" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- short bar: savings account yield, taxed (sliced) -->
+  <rect x="340" y="700" width="220" height="60" fill="#d39562"/>
+  <rect x="340" y="700" width="220" height="18" fill="#061c31" opacity="0.22"/>
+  <text x="450" y="680" font-family="Georgia, serif" font-size="30" fill="#061c31" text-anchor="middle">0.64% APY</text>
+  <text x="450" y="800" font-family="Georgia, serif" font-size="22" fill="#6b6257" text-anchor="middle">savings · taxed</text>
+
+  <!-- tall bar: avoided mortgage interest, untaxed (solid, no slice) -->
+  <rect x="860" y="240" width="220" height="520" fill="#008687"/>
+  <text x="970" y="220" font-family="Georgia, serif" font-size="30" fill="#061c31" text-anchor="middle">~7.0% avoided</text>
+  <text x="970" y="800" font-family="Georgia, serif" font-size="22" fill="#6b6257" text-anchor="middle">swept against loan · untaxed</text>
+
+  <!-- gap bracket -->
+  <line x1="1150" y1="260" x2="1150" y2="700" stroke="#061c31" stroke-width="2.5" stroke-dasharray="8 9" stroke-linecap="round"/>
+  <path d="M1140 272 L1150 258 L1160 272" fill="none" stroke="#061c31" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M1140 688 L1150 702 L1160 688" fill="none" stroke="#061c31" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- small 1099 tag on the short bar to signal "taxed" -->
+  <circle cx="560" cy="700" r="16" fill="#f5ede4" stroke="#061c31" stroke-width="3"/>
+  <text x="560" y="706" font-family="Georgia, serif" font-size="16" fill="#061c31" text-anchor="middle">%</text>
+</svg>
