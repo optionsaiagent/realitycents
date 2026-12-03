@@ -467,7 +467,7 @@ export default function Agents() {
               </p>
             </div>
             <a
-              href="https://realitycents.com/files/guides/loan-comparison-cheat-sheet.pdf?v=202610a"
+              href="https://realitycents.com/files/guides/loan-comparison-cheat-sheet.pdf?v=202612a"
               target="_blank"
               rel="noopener"
               className="inline-flex items-center justify-center gap-2 bg-teal hover:bg-teal-dark text-white px-6 py-3 rounded-lg text-sm font-body font-semibold transition-all hover:shadow-lg whitespace-nowrap"
