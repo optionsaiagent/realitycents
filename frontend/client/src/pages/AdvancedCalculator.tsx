@@ -620,7 +620,7 @@ export default function AdvancedCalculator() {
       `To get pre-approved or discuss your options, contact:`,
       `Jay Miller — NMLS #657301`,
       `CMG Home Loans — Branch NMLS #2475890`,
-      `Phone: (808) 429-0811`,
+      `Phone: (808) 207-1417`,
       `Email: jaym@cmghomeloans.com`,
       `Website: www.realitycents.com`,
     );
@@ -1137,7 +1137,7 @@ export default function AdvancedCalculator() {
             <div className="print-meta">
               <div className="print-meta-name">Jay Miller — NMLS #657301</div>
               <div>CMG Home Loans — Branch NMLS #2475890</div>
-              <div>(808) 429-0811 · jaym@cmghomeloans.com</div>
+              <div>(808) 207-1417 · jaym@cmghomeloans.com</div>
               <div>www.realitycents.com</div>
               <div className="print-meta-date">Generated: {new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}</div>
             </div>

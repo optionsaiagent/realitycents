@@ -58,7 +58,7 @@ export default function Contact() {
     <Layout>
       <SEO
         title="Contact Jay Miller — Hawaii Mortgage Lender"
-        description="Contact Jay Miller, NMLS #657301, at CMG Home Loans in Honolulu, HI. Get personalized mortgage guidance, request a pre-approval, or ask about Hawaii home loan options. Call (808) 429-0811 or email jaym@cmghomeloans.com."
+        description="Contact Jay Miller, NMLS #657301, at CMG Home Loans in Honolulu, HI. Get personalized mortgage guidance, request a pre-approval, or ask about Hawaii home loan options. Call (808) 207-1417 or email jaym@cmghomeloans.com."
         url="/contact"
         keywords="contact Hawaii mortgage lender, Jay Miller contact, CMG Home Loans Honolulu, Hawaii mortgage pre-approval, mortgage consultation Hawaii"
       />

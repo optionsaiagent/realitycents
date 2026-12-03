@@ -112,7 +112,7 @@ export const STATIC_PAGE_BODIES = {
       <section>
         <h2>Meet Your Lender</h2>
         <p>Jay Miller is a Sales Manager and Certified Mortgage Advisor at CMG Home Loans in Honolulu, Hawaii. With 25 years in mortgage lending and as a U.S. Army veteran, Jay specializes in VA loans, first-time homebuyer programs, and Hawaii's unique real estate challenges including leasehold properties, condo warrantability, and high-cost market financing.</p>
-        <p>NMLS #657301 | CMG Home Loans Branch NMLS #2475890 | (808) 429-0811 | 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813</p>
+        <p>NMLS #657301 | CMG Home Loans Branch NMLS #2475890 | (808) 207-1417 | 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813</p>
       </section>
       <section>
         <h2>Hawaii Mortgage FAQ</h2>
@@ -149,7 +149,7 @@ export const STATIC_PAGE_BODIES = {
           <li>U.S. Army veteran</li>
           <li>Author of "Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers" (ISBN 979-8-9963553-0-3)</li>
           <li>500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813</li>
-          <li>(808) 429-0811 | jaym@cmghomeloans.com</li>
+          <li>(808) 207-1417 | jaym@cmghomeloans.com</li>
         </ul>
       </section>
     </main>
@@ -162,7 +162,7 @@ export const STATIC_PAGE_BODIES = {
       <section>
         <h2>Contact Information</h2>
         <ul>
-          <li><strong>Phone or text:</strong> <a href="tel:+18084290811">(808) 429-0811</a></li>
+          <li><strong>Phone or text:</strong> <a href="tel:+18082071417">(808) 207-1417</a></li>
           <li><strong>Email:</strong> <a href="mailto:jaym@cmghomeloans.com">jaym@cmghomeloans.com</a></li>
           <li><strong>Apply online:</strong> <a href="https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true">Start a CMG Home Loans application</a></li>
           <li><strong>Personal site:</strong> <a href="https://jay-miller.com">jay-miller.com</a></li>
@@ -195,7 +195,7 @@ export const STATIC_PAGE_BODIES = {
       <section>
         <h2>How to reach him</h2>
         <ul>
-          <li><strong>Phone or text:</strong> <a href="tel:+18084290811">(808) 429-0811</a></li>
+          <li><strong>Phone or text:</strong> <a href="tel:+18082071417">(808) 207-1417</a></li>
           <li><strong>Email:</strong> <a href="mailto:jaym@cmghomeloans.com">jaym@cmghomeloans.com</a></li>
           <li><strong>Apply online:</strong> <a href="https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true">Start a CMG Home Loans application</a></li>
           <li><strong>Office:</strong> 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813</li>
@@ -477,7 +477,7 @@ export const STATIC_PAGE_BODIES = {
       <section>
         <h2>About the author</h2>
         <p><strong>Jay Miller</strong> is a Sales Manager and Certified Mortgage Advisor at CMG Home Loans in Honolulu, Hawaii (NMLS #657301 · Branch NMLS #2475890). He is a U.S. Army veteran with 25 years in mortgage lending, specializing in VA loans, conventional and jumbo financing, and the island-specific issues that trip up mainland playbooks — leasehold, condo approval, and high-cost qualification.</p>
-        <p>Phone: (808) 429-0811 · Email: jaym@cmghomeloans.com · Office: 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813 · <a href="${BASE_URL}/about">About Jay Miller</a></p>
+        <p>Phone: (808) 207-1417 · Email: jaym@cmghomeloans.com · Office: 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813 · <a href="${BASE_URL}/about">About Jay Miller</a></p>
       </section>
       <section>
         <h2>FAQ</h2>
@@ -505,13 +505,13 @@ export const STATIC_PAGE_BODIES = {
           <dt>What free tools does RealityCents offer for VA buyers?</dt>
           <dd><a href="${BASE_URL}/va-eligibility-calculator">VA remaining eligibility calculator</a>, <a href="${BASE_URL}/military-calculator">military buying power calculator</a>, <a href="${BASE_URL}/va-approved-condos-oahu">VA condo lookup</a>, and a full <a href="${BASE_URL}/knowledge-base/va-loans-hawaii-military">Veterans Guide</a> plus related knowledge-base articles on house hacking, assumable VA loans, and funding-fee tax treatment, and the same math runs inside AI assistants through the <a href="${BASE_URL}/ai">RealityCents MCP server</a>.</dd>
           <dt>How do I get started with a Hawaii VA loan?</dt>
-          <dd>1) Get your Certificate of Eligibility (COE). 2) Get pre-approved with a VA-experienced Hawaii lender. 3) Work with an agent who understands military / PCS timelines. 4) Verify condo approval and leasehold terms before you commit. Call (808) 429-0811 or start with the <a href="${BASE_URL}/knowledge-base/va-loans-hawaii-military">Veterans Guide</a>.</dd>
+          <dd>1) Get your Certificate of Eligibility (COE). 2) Get pre-approved with a VA-experienced Hawaii lender. 3) Work with an agent who understands military / PCS timelines. 4) Verify condo approval and leasehold terms before you commit. Call (808) 207-1417 or start with the <a href="${BASE_URL}/knowledge-base/va-loans-hawaii-military">Veterans Guide</a>.</dd>
         </dl>
       </section>
       <section>
         <h2>Get the playbook</h2>
         <p><a href="https://www.amazon.com/dp/B0H7P83W15">Buy Zero Down in Paradise on Amazon</a></p>
-        <p>Questions about a Hawaii VA purchase? Jay Miller, NMLS #657301 · (808) 429-0811 · jaym@cmghomeloans.com</p>
+        <p>Questions about a Hawaii VA purchase? Jay Miller, NMLS #657301 · (808) 207-1417 · jaym@cmghomeloans.com</p>
         <p><em>Equal Housing Opportunity. This is educational content, not a commitment to lend. All loans subject to credit approval and property eligibility. Approvals are not guaranteed. $0-down VA purchases require full entitlement and lender approval. NMLS Consumer Access: <a href="https://www.nmlsconsumeraccess.org">nmlsconsumeraccess.org</a>.</em></p>
       </section>
     </main>
@@ -820,7 +820,7 @@ export const STATIC_PAGE_BODIES = {
         <h2>Who can set up an ${AIO_NAME} in Hawaii</h2>
         <p>Jay Miller, Sales Manager and Certified Mortgage Advisor at CMG Home Loans in Honolulu (NMLS #657301), works with Hawaii homeowners and buyers on the ${AIO_NAME} for purchases and refinances on Oahu, Maui, Kauai, and the Big Island. Bring your balance, take-home income, and monthly spending, and ask for a side-by-side simulation against a traditional mortgage that shows total interest and payoff timeline under different rate assumptions.</p>
         <ul>
-          <li>Call <a href="tel:+18084290811">(808) 429-0811</a> or email <a href="mailto:jaym@cmghomeloans.com">jaym@cmghomeloans.com</a></li>
+          <li>Call <a href="tel:+18082071417">(808) 207-1417</a> or email <a href="mailto:jaym@cmghomeloans.com">jaym@cmghomeloans.com</a></li>
           <li><a href="${PRE_APPROVAL_URL}">Apply with CMG Home Loans</a></li>
           <li>Run your own numbers first: <a href="${BASE_URL}/heloc-sweep-calculator">HELOC sweep calculator</a></li>
         </ul>
@@ -855,10 +855,10 @@ export const STATIC_PAGE_BODIES = {
         <h3>Who should avoid an ${AIO_NAME}?</h3>
         <p>Households without consistent monthly surplus, anyone who would treat the line as spending money, and borrowers who need the certainty of a fixed payment.</p>
         <h3>Who offers the ${AIO_NAME} in Hawaii?</h3>
-        <p>CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 429-0811 or jaym@cmghomeloans.com.</p>
+        <p>CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 207-1417 or jaym@cmghomeloans.com.</p>
       </section>
       <footer>
-        <p>Jay Miller, Sales Manager and Certified Mortgage Advisor | NMLS #657301 | CMG Home Loans Branch NMLS #2475890 | 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813 | <a href="tel:+18084290811">(808) 429-0811</a></p>
+        <p>Jay Miller, Sales Manager and Certified Mortgage Advisor | NMLS #657301 | CMG Home Loans Branch NMLS #2475890 | 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813 | <a href="tel:+18082071417">(808) 207-1417</a></p>
         <p>CMG Mortgage, Inc. dba CMG Home Loans, NMLS #1820. For licensing information, go to <a href="https://www.nmlsconsumeraccess.org">www.nmlsconsumeraccess.org</a>. Equal Housing Opportunity.</p>
         <p>This page is educational. It is not an offer to lend, a commitment to lend, or a rate quote. The ${AIO_NAME} is a variable-rate line of credit; the rate and the interest you pay can increase. Results depend on your deposits, spending, balance, and rate changes, and are not guaranteed. All loans are subject to credit approval, property eligibility, and program guidelines. Eligibility, margins, and terms are subject to program guidelines and can change. ${AIO_TM_LINE}</p>
       </footer>
@@ -1119,7 +1119,7 @@ for (const [route, data] of Object.entries(VA_BASES)) {
       </section>
       <section>
         <h2>Get Started</h2>
-        <p>Jay Miller, NMLS #657301, specializes in VA loans for Hawaii military families. 25 years in mortgage lending, U.S. Army veteran. Call (808) 429-0811 or visit <a href="${BASE_URL}">realitycents.com</a> to get pre-approved.</p>
+        <p>Jay Miller, NMLS #657301, specializes in VA loans for Hawaii military families. 25 years in mortgage lending, U.S. Army veteran. Call (808) 207-1417 or visit <a href="${BASE_URL}">realitycents.com</a> to get pre-approved.</p>
       </section>
     </main>
   `;

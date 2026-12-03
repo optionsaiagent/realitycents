@@ -7,7 +7,7 @@
  * overflowing into adjacent text.
  *
  * Footer geometry (from pdftotext -bbox analysis of 01_va_cheat_sheet_v2.pdf, 612×792pt):
- *   Line 1: "Compliments of [Your Name, Brokerage] & Jay Miller, NMLS #657301 • CMG Home Loans  📞 808-429-0811  📧 jaym@cmghomeloans.com"
+ *   Line 1: "Compliments of [Your Name, Brokerage] & Jay Miller, NMLS #657301 • CMG Home Loans  📞 808-207-1417  📧 jaym@cmghomeloans.com"
  *     pdftotext top-origin: yMin=733.4, yMax=743.8
  *     PDF bottom-origin: y_bottom=48.2, y_top=58.6, height=10.4
  *     baseline ≈ 49.85 (= 48.2 + 7.5pt_font * 0.22_descender_ratio)
@@ -85,7 +85,7 @@ export interface BrandingOptions {
  * Brand a PDF:
  * 1. Cover the entire footer line 1 with a white rectangle on every page.
  * 2. Redraw the complete line:
- *    [logo?] [AgentName, Brokerage] & Jay Miller, NMLS #657301 • CMG Home Loans  Tel: 808-429-0811  Email: jaym@cmghomeloans.com
+ *    [logo?] [AgentName, Brokerage] & Jay Miller, NMLS #657301 • CMG Home Loans  Tel: 808-207-1417  Email: jaym@cmghomeloans.com
  */
 export async function brandPdf(options: BrandingOptions): Promise<Uint8Array> {
   const { pdfUrl, agentName, brokerage, logoUrl } = options;
@@ -117,7 +117,7 @@ export async function brandPdf(options: BrandingOptions): Promise<Uint8Array> {
 
   // Build the right-side text (after agent name/brokerage)
   const suffix = ` & Jay Miller, NMLS #657301 \u2022 CMG Home Loans`;
-  const contactText = `  Tel: 808-429-0811  Email: jaym@cmghomeloans.com`;
+  const contactText = `  Tel: 808-207-1417  Email: jaym@cmghomeloans.com`;
   const agentLabel = `${agentName}, ${brokerage}`;
   const prefix = "Compliments of ";
 
