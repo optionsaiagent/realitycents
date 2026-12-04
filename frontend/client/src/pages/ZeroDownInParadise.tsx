@@ -105,7 +105,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How do I get started with a Hawaii VA loan?",
-    a: "1) Get your Certificate of Eligibility (COE). 2) Get pre-approved with a VA-experienced Hawaii lender. 3) Work with an agent who understands military / PCS timelines. 4) Verify condo approval and leasehold terms before you commit. Call (808) 429-0811 or start with the Veterans Guide.",
+    a: "1) Get your Certificate of Eligibility (COE). 2) Get pre-approved with a VA-experienced Hawaii lender. 3) Work with an agent who understands military / PCS timelines. 4) Verify condo approval and leasehold terms before you commit. Call (808) 207-1417 or start with the Veterans Guide.",
   },
 ];
 

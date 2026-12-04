@@ -142,7 +142,7 @@ const PAGE_SCHEMA = [
     description:
       "Army veteran, Sales Manager and Certified Mortgage Advisor, specializing in VA loans for military families PCS'ing to Schofield Barracks and Oahu. 25 years in mortgage lending.",
     url: "https://realitycents.com/va-loan-schofield-barracks",
-    telephone: "(808) 429-0811",
+    telephone: "(808) 207-1417",
     email: "jaym@cmghomeloans.com",
     address: {
       "@type": "PostalAddress",

@@ -4,10 +4,10 @@
 > Plain-text dump of all knowledge base articles, guide chapters, and Hawaii-specific topic guides.
 > Optimized for AI ingestion. For the curated index, see https://realitycents.com/llms.txt
 >
-> Last updated: November 26, 2026
+> Last updated: December 2, 2026
 > Source: https://realitycents.com/llms-full.txt
 > Author: Jay Miller, Sales Manager and Certified Mortgage Advisor, CMG Home Loans (NMLS #657301)
-> Contact: jaym@cmghomeloans.com | 808-429-0811
+> Contact: jaym@cmghomeloans.com | 808-207-1417
 > Office: 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813
 
 ## Zero Down in Paradise — Hawaii VA Loan Playbook
@@ -17,6 +17,155 @@ Last updated: September 6, 2026
 Jay Miller’s Hawaii-specific VA loan playbook for military homebuyers (164 pages, July 2026, ISBN 979-8-9963553-0-3). Eligible veterans and active-duty service members with full VA entitlement can purchase a primary residence in Hawaii with $0 down and no PMI, subject to lender approval. With reduced entitlement, Honolulu County’s 2026 single-family conforming limit is $1,249,125.
 
 Companion tools: https://realitycents.com/knowledge-base/va-loans-hawaii-military · https://realitycents.com/military-calculator · https://realitycents.com/va-eligibility-calculator · https://realitycents.com/va-approved-condos-oahu
+
+---
+
+## Your Savings Account Pays 0.6%. Your Mortgage Charges 7%. Here's the Arithmetic Nobody's Running
+URL: https://realitycents.com/knowledge-base/savings-account-vs-mortgage-interest-hawaii
+Author: Jay Miller, NMLS #657301, CMG Home Loans
+Published: December 2, 2026
+Last updated: December 2, 2026
+
+*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise](/zero-down-in-paradise) · Updated December 2, 2026*
+
+# Your Savings Account Pays 0.6%. Your Mortgage Charges 7%. Here's the Arithmetic Nobody's Running
+
+**The national average savings account pays 0.64% APY, and that interest is fully taxable. A first-lien HELOC with an integrated sweep-checking account currently prices in the high-6% to high-7% range, depending on the index and your lender's margin — and every dollar of interest you avoid by suppressing that balance is never taxed at all, because it was never income.** (If you itemize and deduct mortgage interest, part of that edge goes back to the IRS — the math below covers both cases.) Put those two facts next to each other and a lot of "safe" household cash is quietly losing a math contest most people never knew was being run.
+
+This isn't a pitch for any specific account or loan. It's a comparison almost nobody actually makes, because the two numbers live in two different parts of a household's financial life — a bank statement and a mortgage statement — and nobody puts them on the same page.
+
+---
+
+## The Two Numbers, Side by Side
+
+**What your cash earns, parked in savings:**
+
+- The national average savings account yield is **0.64% APY** as of Bankrate's October 26, 2026 survey of more than 500 banks and credit unions. FDIC-reported averages for plain savings accounts run even lower, in the 0.37%–0.39% range.
+- The *best* advertised high-yield savings accounts — the ones requiring a specific online bank, a minimum balance, or a promotional rate — topped out around 4.1%–4.35% APY as of Bankrate's November 2026 rate list. That's the ceiling a disciplined rate-shopper can realistically reach, not the typical result.
+- All of that interest is ordinary taxable income, reported in the year it's credited to your account whether you withdraw it or not, taxed at your federal marginal rate (10%–37%) — and most states, Hawaii included, tax it again on top of that.
+
+**What a mortgage charges you, in the same month:**
+
+- The U.S. prime rate sits at roughly 7.00% as of early December 2026. First-lien HELOC and all-in-one-style loan pricing is built from an index plus a lender's margin, so current real-world starting rates on these products commonly land in the high-6% to high-7% range.
+- *These are moving numbers — the Fed's next meeting is December 9, 2026, and both the prime rate and loan margins change with it. Confirm the exact current figure with a lender before you run your own numbers; don't treat anything in this article as a locked-in rate.*
+
+Lay those ranges side by side and the gap is obvious. What's less obvious — and more important — is why the gap is actually bigger than the raw numbers suggest.
+
+---
+
+## Why Avoided Interest Usually Beats Earned Interest
+
+Here's the part that doesn't show up on a rate-comparison chart: **the two numbers above aren't taxed the same way, because they aren't the same kind of thing.**
+
+Interest your bank pays you is income. It shows up on a 1099-INT, it gets added to your taxable income for the year, and the IRS — and, for most Hawaii residents, the state — takes a cut before you ever see the rest.
+
+Interest you *avoid paying* by keeping your loan balance lower is not income. There's no 1099 for a payment you didn't have to make. If sweeping an extra dollar against a loan balance saves you seven cents of interest this year, you keep all seven cents — not the after-tax remainder of seven cents.
+
+That means a dollar sitting in a first-lien HELOC's sweep account, suppressing a balance priced at roughly 7%, is doing the economic work of a **guaranteed, tax-free 7% return** for a borrower who takes the standard deduction — a bar that no FDIC-insured savings product on the market today gets remotely close to, once you account for tax.
+
+**The one exception: if you itemize.** Mortgage interest on a loan used to buy or substantially improve your home can be deductible, within IRS limits, for borrowers who itemize. If that's you, every dollar of interest you avoid is also a dollar of deduction you no longer get — so your effective rate is lower than the note rate. At a 7.25% rate and a 24% federal bracket, the after-deduction cost is roughly 5.5%. That's a smaller edge, but it's still well above what a taxed savings account pays. Whether you itemize, and whether your interest qualifies, is a question for your tax advisor.
+
+This is the same math engine described in [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii): a sweep account calculates your loan's interest on a daily balance, so every dollar you don't spend immediately suppresses that day's interest charge. What this article adds is the specific comparison against the thing most households actually do with surplus cash instead: park it in savings.
+
+---
+
+## A Hawaii Worked Example
+
+Say a household keeps a **$40,000 cash cushion** — a reasonable, even conservative, number for many Hawaii homeowners who keep a larger-than-typical reserve on hand for hurricane season, insurance deductibles, and the general cost of living here.
+
+**Option A: Parked in a typical savings account (0.64% APY).**
+$40,000 × 0.64% = $256 in interest for the year, before tax. After a representative 24% federal bracket, that's roughly **$194 net** — before Hawaii's own tax on the same interest takes another bite.
+
+**Option B: Parked in the best shoppable high-yield savings account (4.2% APY).**
+$40,000 × 4.2% = $1,680 in interest for the year, before tax. After the same 24% federal bracket, that's roughly **$1,277 net** — again, before state tax.
+
+**Option C: Swept against a first-lien HELOC balance priced at an illustrative 7.25%.**
+$40,000 × 7.25% = **$2,900 in interest avoided for the year — all of it, because none of it is taxable.**
+
+Even against the *best* savings account a disciplined shopper can find, sweeping the same $40,000 against the loan is worth roughly **$1,600 more per year**. Against a typical savings account, the gap is closer to **$2,700 a year** on this one $40,000 slice of cash alone.
+
+**Option C, if you itemize.** The $2,900 of interest you avoided would have been deductible. At a 24% federal bracket, losing that deduction is worth about $696, so the net benefit is roughly **$2,204** — still about **$930 a year** ahead of the best high-yield savings account, and about **$2,000 a year** ahead of a typical one.
+
+**This is a simplified, illustrative example, not a projection.** It assumes a flat balance and a flat rate for one year, which is not how either a declining loan balance or a variable rate actually behaves over time. Your real numbers depend on your actual balance, your actual rate, how much of your cash truly sits idle versus getting spent, and your specific tax situation. The only way to know what this is worth for your household is to run an actual side-by-side simulation — not this article's illustration — with a licensed loan officer.
+
+---
+
+## This Isn't Free Money — Here's Where It Breaks Down
+
+It would be dishonest to present this as a one-sided trade, so let's be direct about what you're giving up.
+
+**You're trading some liquidity.** Money in an FDIC-insured savings account is instantly, unconditionally accessible — no underwriting, no credit limit, no loan terms attached. Money swept against a first-lien HELOC is still accessible, but only through that specific loan's draw period and credit limit, on that lender's terms. For a true emergency fund that needs to be bulletproof and frictionless, that distinction matters.
+
+**You're taking on a variable rate.** Every figure above can move. If rates fall, the arbitrage narrows — your loan's rate drops too, which is good for your payment but shrinks the gap this article is describing. If rates rise further, the gap could widen, but so does your monthly obligation on the loan itself. This is not a bet you place once and forget.
+
+**If you itemize, the advantage shrinks.** Paying less mortgage interest means a smaller mortgage interest deduction. As the itemized example above shows, the comparison usually still favors the loan, but by less — and the higher your tax bracket, the more the deduction narrows the gap.
+
+**It only works if you already have — or are willing to get — a first-lien HELOC with a sweep account.** You can't bolt a sweep feature onto a conventional 30-year fixed mortgage. This comparison only applies to households who've already gone through (or are seriously considering) the structure described in [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii) — it isn't a reason by itself to refinance into one.
+
+**It requires genuine spending discipline.** The same account that suppresses your balance is also the account you're spending from. If idle cash would otherwise have gone toward something you didn't actually need, this structure doesn't create new savings — it just changes where the money that already existed sits.
+
+---
+
+## Who This Actually Helps
+
+The households for whom this comparison is worth running tend to share a few traits:
+
+- **A genuine monthly or seasonal cash surplus** — not money they're scared to touch, but money that would otherwise sit in savings for months or years with no near-term purpose.
+- **A first-lien HELOC or all-in-one-style loan already in place, or seriously on the table** — this is a reason to value that structure more highly once you have it, not a reason to get one on its own.
+- **Comfort with a variable rate** and the discipline not to treat accessible equity as a spending account.
+
+If your "savings" is really a true emergency fund you need to be able to touch instantly without any conditions, or if a variable rate would cost you sleep regardless of the math, the lower, taxed, but completely unconditional savings account is the right tool — full stop. Peace of mind has real value that a spreadsheet doesn't capture.
+
+---
+
+## The Bottom Line
+
+Most households compare interest rates. Almost nobody compares what happens to that interest *after* it's earned versus after it's avoided — and that's exactly where this gap lives. A dollar earning a taxed 0.64%, or even a taxed 4.2% at the best bank you can find, is doing meaningfully less work than the same dollar suppressing a 7% loan balance — fully tax-free if you take the standard deduction, and still ahead if you itemize.
+
+That doesn't make a savings account wrong. It makes it worth asking, specifically for cash that isn't your true emergency fund: what is this money actually earning me, after tax — and what would it be worth instead?
+
+If you already have a first-lien HELOC, or you're weighing one, bring your actual balance, your actual savings numbers, and your tax bracket to a licensed loan officer and ask for the real comparison — not the illustration above. I run these side-by-side for Hawaii homeowners. Reach out anytime at (808) 207-1417 or jaym@cmghomeloans.com.
+
+---
+
+### Frequently Asked Questions
+
+**Is it true that avoided interest isn't taxed?**
+Yes. Interest you avoid paying by reducing a loan balance isn't income — there's no 1099 for a payment you didn't make. Interest a bank pays you is income and is taxed at your ordinary marginal rate, federal and (in most states, including Hawaii) state. One caveat: if you itemize and deduct mortgage interest, avoiding that interest also shrinks your deduction, so the advantage is smaller than the raw rates suggest. Ask your tax advisor which case applies to you.
+
+**Does this mean I should empty my savings account into my mortgage?**
+No — and this article isn't saying that. A true emergency fund belongs somewhere instantly and unconditionally accessible. This comparison is about cash beyond that — idle surplus sitting in savings for no near-term purpose — and only applies if you have a first-lien HELOC or similar sweep-account structure in the first place.
+
+**What's the current rate on a first-lien HELOC or all-in-one-style loan?**
+It changes with the index and your lender's margin, and it moves with every Fed meeting. As of early December 2026 the prime rate is roughly 7.00%, with real-world product rates commonly in the high-6% to high-7% range — confirm the exact current number with a lender rather than relying on any figure in this article.
+
+**Does a regular mortgage let me do this?**
+No. A traditional amortizing mortgage doesn't have a sweep-checking feature or a daily-balance calculation. This comparison applies specifically to a first-lien HELOC (sometimes marketed as an "all-in-one" or offset-style loan) — see [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii) for the full mechanics.
+
+**Is this riskier than keeping cash in savings?**
+It carries different risks, not simply more risk: a variable rate that can move, and liquidity that's conditioned on your loan's draw period and credit limit rather than unconditional. For money you need to be able to touch instantly, no matter what, a savings account remains the right tool.
+
+**How do I find out what this is actually worth for my household?**
+Bring your real balance, real savings totals, and real tax bracket to a licensed loan officer and ask for a side-by-side comparison of after-tax savings-account interest versus avoided loan interest. If a lender can't or won't show you that comparison specifically, keep looking. Reach out at (808) 207-1417 or jaym@cmghomeloans.com.
+
+---
+
+### Related Articles
+- [First-Lien HELOCs vs. Traditional Mortgages: Why the Interest Rate Isn't the Number That Matters](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii)
+- [Why Haven't You Heard of the All In One Loan™? A $700,000 Condo, Priced at the Worst Rate CMG Offers](/knowledge-base/all-in-one-loan-simulator-example-hawaii)
+- [The 20% Down Payment Myth: Why Saving to Avoid PMI Is Costing Hawaii Buyers Tens of Thousands](/knowledge-base/down-payment-myth-hawaii-pmi-vs-appreciation)
+- [Why an ARM Isn't a Gamble in Hawaii — It's a Timeline Tool](/knowledge-base/adjustable-rate-mortgage-hawaii)
+- [When and How to Refinance Your Hawaii Mortgage](/knowledge-base/refinancing-hawaii-homeowners)
+
+---
+
+*Sources: Bankrate national average savings account survey (October 26, 2026) and best high-yield savings account rate list (November 12, 2026); FDIC-reported average savings rates via Experian (November 2026); U.S. prime rate and Federal Reserve funds rate target range, as reported ahead of the December 9, 2026 FOMC meeting; general federal and state tax treatment of interest income via NerdWallet and GoBankingRates. Rate and tax figures change frequently — confirm current numbers with your lender and tax advisor before relying on them.*
+
+*Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
+
+*Equal Housing Opportunity. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. This article does not provide tax advice; consult a qualified tax professional about your specific situation. Program terms, rates, and tax treatment change; verify current figures before making a decision.*
+
+*Last Updated: December 2, 2026*
 
 ---
 
@@ -87,8 +236,10 @@ Your Certificate of Eligibility shows entitlement used and any open VA loans. A 
 **Does the limit change if I buy a duplex or fourplex?**
 Yes. FHFA publishes higher limits for two- to four-unit properties. In Honolulu County for 2027 they are $1,642,875 (two-unit), $1,985,850 (three-unit), and $2,468,025 (four-unit). When entitlement is reduced, VA uses the one-unit limit for the entitlement calculation (see the VA.gov link above). See [VA house hacking in Hawaii](/knowledge-base/va-loan-house-hacking-hawaii) for multi-unit purchases.
 
-**Can I combine reduced entitlement with a down payment to buy above the limit?**
+### Can I combine reduced entitlement with a down payment to buy above the limit?
+
 Yes. The 25% requirement applies only to the amount above your $0-down ceiling, which is why reduced-entitlement buyers often need far less cash than they assume. Read the full guide: [VA Loans in Hawaii](/knowledge-base/va-loans-hawaii-military).
+
 ---
 *Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
 
@@ -102,7 +253,7 @@ Yes. The 25% requirement applies only to the amount above your $0-down ceiling, 
 URL: https://realitycents.com/knowledge-base/zero-down-home-buying-hawaii
 Author: Jay Miller, NMLS #657301, CMG Home Loans
 Published: July 4, 2026
-Last updated: November 2026
+Last updated: November 26, 2026
 
 # Can I buy a house in Hawaii with zero down?
 
@@ -271,7 +422,7 @@ Jay Miller, Sales Manager and Certified Mortgage Advisor at CMG Home Loans in Ho
 
 If you want to know which zero-down path works for your specific situation — VA eligibility, program qualification, how much seller concession you can realistically ask for in today's market — I'm happy to walk through it. Every buyer's path is different, and the right structure depends on your income, debts, property type, and timeline.
 
-Reach out anytime at 📞 808-429-0811 or 📧 jaym@cmghomeloans.com. No pressure, no obligation — just your real options.
+Reach out anytime at 📞 808-207-1417 or 📧 jaym@cmghomeloans.com. No pressure, no obligation — just your real options.
 
 *Jay Miller, NMLS #657301 | CMG Home Loans*
 
@@ -818,7 +969,7 @@ The sales version of this story would have run the comparison at the cheapest ma
 
 That doesn't make it the right loan for every household — it depends entirely on having a real, steady monthly surplus and the discipline to run your banking through the account. But it does make the first question — why haven't I heard of this? — worth asking your own lender directly.
 
-Want your own numbers run the same way, at your own purchase price and margin? Reach out anytime at (808) 429-0811 or jaym@cmghomeloans.com, or [get pre-approved with Jay Miller →](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true)
+Want your own numbers run the same way, at your own purchase price and margin? Reach out anytime at (808) 207-1417 or jaym@cmghomeloans.com, or [get pre-approved with Jay Miller →](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true)
 
 ---
 
@@ -1791,7 +1942,7 @@ It's not for everyone. But for the right Hawaii household, it's a fundamentally 
 
 Here's what I'd do in your shoes: don't decide based on an article — this one or anyone else's. Run your actual numbers. Take your loan balance, take-home income, and monthly spending to a licensed loan officer, and ask for a side-by-side simulation showing total interest and payoff date against a traditional mortgage. If the lender can't or won't show you that comparison, keep looking.
 
-Curious whether this strategy fits your situation? I've been running these comparisons for Hawaii homeowners. With 25 years in mortgage lending, I'm happy to walk through your numbers with you — no pressure, no obligation. Reach out anytime at (808) 429-0811 or jaym@cmghomeloans.com.
+Curious whether this strategy fits your situation? I've been running these comparisons for Hawaii homeowners. With 25 years in mortgage lending, I'm happy to walk through your numbers with you — no pressure, no obligation. Reach out anytime at (808) 207-1417 or jaym@cmghomeloans.com.
 
 ---
 
@@ -1816,7 +1967,7 @@ Yes — that's the core liquidity advantage. Principal you pay down remains avai
 Households without consistent positive monthly cash flow, borrowers who lack spending discipline, and anyone who needs the absolute payment certainty of a fixed-rate mortgage. The strategy only works with a genuine monthly surplus.
 
 **How do I find out if it makes sense for me?**
-Ask a licensed loan officer to run a side-by-side simulation using your actual balance, income, and spending — comparing total interest paid and payoff timeline against a traditional mortgage. That comparison, not the note rate, is the decision. If you'd like help running your numbers, reach out at (808) 429-0811 or jaym@cmghomeloans.com.
+Ask a licensed loan officer to run a side-by-side simulation using your actual balance, income, and spending — comparing total interest paid and payoff timeline against a traditional mortgage. That comparison, not the note rate, is the decision. If you'd like help running your numbers, reach out at (808) 207-1417 or jaym@cmghomeloans.com.
 
 ---
 
@@ -2331,7 +2482,7 @@ Because the alternative is what we see too often: buyers going under contract, p
 
 Online calculators use mainland assumptions — they don't know what an Oahu maintenance fee, leasehold payment, or flood premium does to a qualification. If you're planning to buy in Hawaii, get your DTI mapped against the actual PITIA of the properties you're targeting, with the student loan and program strategy worked out up front. That's the difference between a pre-approval that survives escrow and one that doesn't.
 
-Want to run your numbers against specific properties before you write an offer? With 25 years in mortgage lending, I've been mapping DTI against Hawaii's real PITIA numbers — maintenance fees, flood zones, leasehold payments, all of it. Reach out anytime at 📞 808-429-0811 or 📧 jaym@cmghomeloans.com. No pressure, no obligation — just your real number.
+Want to run your numbers against specific properties before you write an offer? With 25 years in mortgage lending, I've been mapping DTI against Hawaii's real PITIA numbers — maintenance fees, flood zones, leasehold payments, all of it. Reach out anytime at 📞 808-207-1417 or 📧 jaym@cmghomeloans.com. No pressure, no obligation — just your real number.
 
 ---
 
@@ -2852,7 +3003,7 @@ The data says the window is open. It doesn't say how long it stays open. If you'
 ---
 
 *Jay Miller | NMLS #657301 | CMG Home Loans Branch NMLS #2475890*
-*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 429-0811.*
+*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 ---
 
@@ -3081,7 +3232,7 @@ If you are buying in Hawaii and want to explore how seller concessions could wor
 
 ---
 *Jay Miller | NMLS #657301 | CMG Home Loans Branch NMLS #2475890*
-*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 429-0811.*
+*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 ---
 *Last Updated: May 2026*
@@ -3284,7 +3435,7 @@ If you're working through your numbers for a home purchase in Hawaii, I'm happy 
 
 ---
 
-*Ready to run the numbers? [Get your pre-approval started with Jay Miller at CMG Home Loans](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 429-0811.*
+*Ready to run the numbers? [Get your pre-approval started with Jay Miller at CMG Home Loans](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 *This content is for educational purposes only and does not constitute financial or tax advice. Consult your plan administrator and a qualified financial advisor before making retirement account decisions.*
 
@@ -3522,7 +3673,7 @@ The question is not whether you can afford to buy in Hawaii. The question is whi
 
 ---
 *Jay Miller | NMLS #657301 | CMG Home Loans Branch NMLS #2475890*
-*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 429-0811.*
+*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 ---
 *Last Updated: April 2026*
@@ -3865,7 +4016,7 @@ Use the RealityCents Buydown Calculator to compare 1/1, 2/1, and 3/2/1 buydown s
 
 ---
 
-*Ready to get pre-approved and start negotiating? [Apply with Jay Miller at CMG Home Loans](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call Jay Miller at (808) 429-0811.*
+*Ready to get pre-approved and start negotiating? [Apply with Jay Miller at CMG Home Loans](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call Jay Miller at (808) 207-1417.*
 
 For a complete breakdown of all the costs involved in a Hawaii home purchase, see our guide to [understanding closing costs in Hawaii](/knowledge-base/understanding-closing-costs-hawaii). If you are a first-time buyer, our [First-Time Homebuyer's Guide to Hawaii](/knowledge-base/first-time-homebuyer-guide-hawaii) covers the full process from pre-approval to closing.
 
@@ -5378,7 +5529,7 @@ Households without consistent monthly surplus, anyone who would treat the line a
 
 **Q: Who offers the All In One Loan™ in Hawaii?**
 
-CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 429-0811 or jaym@cmghomeloans.com.
+CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 207-1417 or jaym@cmghomeloans.com.
 
 This page is educational. It is not an offer to lend, a commitment to lend, or a rate quote. The All In One Loan™ is a variable-rate line of credit; the rate and the interest you pay can increase. Results depend on your deposits, spending, balance, and rate changes, and are not guaranteed. All loans are subject to credit approval, property eligibility, and program guidelines. Eligibility, margins, and terms are subject to program guidelines and can change. All In One Loan™ is a trademark of CMG Financial.
 

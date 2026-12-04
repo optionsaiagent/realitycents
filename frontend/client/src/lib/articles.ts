@@ -357,7 +357,7 @@ Jay Miller, Sales Manager and Certified Mortgage Advisor at CMG Home Loans in Ho
 
 If you want to know which zero-down path works for your specific situation — VA eligibility, program qualification, how much seller concession you can realistically ask for in today's market — I'm happy to walk through it. Every buyer's path is different, and the right structure depends on your income, debts, property type, and timeline.
 
-Reach out anytime at 📞 808-429-0811 or 📧 jaym@cmghomeloans.com. No pressure, no obligation — just your real options.
+Reach out anytime at 📞 808-207-1417 or 📧 jaym@cmghomeloans.com. No pressure, no obligation — just your real options.
 
 *Jay Miller, NMLS #657301 | CMG Home Loans*
 
@@ -538,7 +538,7 @@ It's not for everyone. But for the right Hawaii household, it's a fundamentally 
 
 Here's what I'd do in your shoes: don't decide based on an article — this one or anyone else's. Run your actual numbers. Take your loan balance, take-home income, and monthly spending to a licensed loan officer, and ask for a side-by-side simulation showing total interest and payoff date against a traditional mortgage. If the lender can't or won't show you that comparison, keep looking.
 
-Curious whether this strategy fits your situation? I've been running these comparisons for Hawaii homeowners. With 25 years in mortgage lending, I'm happy to walk through your numbers with you — no pressure, no obligation. Reach out anytime at (808) 429-0811 or jaym@cmghomeloans.com.
+Curious whether this strategy fits your situation? I've been running these comparisons for Hawaii homeowners. With 25 years in mortgage lending, I'm happy to walk through your numbers with you — no pressure, no obligation. Reach out anytime at (808) 207-1417 or jaym@cmghomeloans.com.
 
 ---
 
@@ -563,7 +563,7 @@ Yes — that's the core liquidity advantage. Principal you pay down remains avai
 Households without consistent positive monthly cash flow, borrowers who lack spending discipline, and anyone who needs the absolute payment certainty of a fixed-rate mortgage. The strategy only works with a genuine monthly surplus.
 
 **How do I find out if it makes sense for me?**
-Ask a licensed loan officer to run a side-by-side simulation using your actual balance, income, and spending — comparing total interest paid and payoff timeline against a traditional mortgage. That comparison, not the note rate, is the decision. If you'd like help running your numbers, reach out at (808) 429-0811 or jaym@cmghomeloans.com.
+Ask a licensed loan officer to run a side-by-side simulation using your actual balance, income, and spending — comparing total interest paid and payoff timeline against a traditional mortgage. That comparison, not the note rate, is the decision. If you'd like help running your numbers, reach out at (808) 207-1417 or jaym@cmghomeloans.com.
 
 ---
 
@@ -762,7 +762,7 @@ The sales version of this story would have run the comparison at the cheapest ma
 
 That doesn't make it the right loan for every household — it depends entirely on having a real, steady monthly surplus and the discipline to run your banking through the account. But it does make the first question — why haven't I heard of this? — worth asking your own lender directly.
 
-Want your own numbers run the same way, at your own purchase price and margin? Reach out anytime at (808) 429-0811 or jaym@cmghomeloans.com, or [get pre-approved with Jay Miller →](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true)
+Want your own numbers run the same way, at your own purchase price and margin? Reach out anytime at (808) 207-1417 or jaym@cmghomeloans.com, or [get pre-approved with Jay Miller →](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true)
 
 ---
 
@@ -1165,7 +1165,7 @@ Because the alternative is what we see too often: buyers going under contract, p
 
 Online calculators use mainland assumptions — they don't know what an Oahu maintenance fee, leasehold payment, or flood premium does to a qualification. If you're planning to buy in Hawaii, get your DTI mapped against the actual PITIA of the properties you're targeting, with the student loan and program strategy worked out up front. That's the difference between a pre-approval that survives escrow and one that doesn't.
 
-Want to run your numbers against specific properties before you write an offer? With 25 years in mortgage lending, I've been mapping DTI against Hawaii's real PITIA numbers — maintenance fees, flood zones, leasehold payments, all of it. Reach out anytime at 📞 808-429-0811 or 📧 jaym@cmghomeloans.com. No pressure, no obligation — just your real number.
+Want to run your numbers against specific properties before you write an offer? With 25 years in mortgage lending, I've been mapping DTI against Hawaii's real PITIA numbers — maintenance fees, flood zones, leasehold payments, all of it. Reach out anytime at 📞 808-207-1417 or 📧 jaym@cmghomeloans.com. No pressure, no obligation — just your real number.
 
 ---
 
@@ -2563,7 +2563,7 @@ Use the RealityCents Buydown Calculator to compare 1/1, 2/1, and 3/2/1 buydown s
 
 ---
 
-*Ready to get pre-approved and start negotiating? [Apply with Jay Miller at CMG Home Loans](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call Jay Miller at (808) 429-0811.*
+*Ready to get pre-approved and start negotiating? [Apply with Jay Miller at CMG Home Loans](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call Jay Miller at (808) 207-1417.*
 
 For a complete breakdown of all the costs involved in a Hawaii home purchase, see our guide to [understanding closing costs in Hawaii](/knowledge-base/understanding-closing-costs-hawaii). If you are a first-time buyer, our [First-Time Homebuyer's Guide to Hawaii](/knowledge-base/first-time-homebuyer-guide-hawaii) covers the full process from pre-approval to closing.`,
   },
@@ -2955,7 +2955,7 @@ If you're working through your numbers for a home purchase in Hawaii, I'm happy 
 
 ---
 
-*Ready to run the numbers? [Get your pre-approval started with Jay Miller at CMG Home Loans](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 429-0811.*
+*Ready to run the numbers? [Get your pre-approval started with Jay Miller at CMG Home Loans](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 *This content is for educational purposes only and does not constitute financial or tax advice. Consult your plan administrator and a qualified financial advisor before making retirement account decisions.*
 
@@ -3215,7 +3215,7 @@ The question is not whether you can afford to buy in Hawaii. The question is whi
 
 ---
 *Jay Miller | NMLS #657301 | CMG Home Loans Branch NMLS #2475890*
-*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 429-0811.*
+*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 ---
 *Last Updated: April 2026*`,
@@ -3445,7 +3445,7 @@ If you are buying in Hawaii and want to explore how seller concessions could wor
 
 ---
 *Jay Miller | NMLS #657301 | CMG Home Loans Branch NMLS #2475890*
-*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 429-0811.*
+*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 ---
 *Last Updated: May 2026*`,
@@ -3632,7 +3632,7 @@ The data says the window is open. It doesn't say how long it stays open. If you'
 ---
 
 *Jay Miller | NMLS #657301 | CMG Home Loans Branch NMLS #2475890*
-*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 429-0811.*
+*Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 ---
 
@@ -5163,7 +5163,7 @@ Most households compare interest rates. Almost nobody compares what happens to t
 
 That doesn't make a savings account wrong. It makes it worth asking, specifically for cash that isn't your true emergency fund: what is this money actually earning me, after tax — and what would it be worth instead?
 
-If you already have a first-lien HELOC, or you're weighing one, bring your actual balance, your actual savings numbers, and your tax bracket to a licensed loan officer and ask for the real comparison — not the illustration above. I run these side-by-side for Hawaii homeowners. Reach out anytime at (808) 429-0811 or jaym@cmghomeloans.com.
+If you already have a first-lien HELOC, or you're weighing one, bring your actual balance, your actual savings numbers, and your tax bracket to a licensed loan officer and ask for the real comparison — not the illustration above. I run these side-by-side for Hawaii homeowners. Reach out anytime at (808) 207-1417 or jaym@cmghomeloans.com.
 
 ---
 
@@ -5185,7 +5185,7 @@ No. A traditional amortizing mortgage doesn't have a sweep-checking feature or a
 It carries different risks, not simply more risk: a variable rate that can move, and liquidity that's conditioned on your loan's draw period and credit limit rather than unconditional. For money you need to be able to touch instantly, no matter what, a savings account remains the right tool.
 
 **How do I find out what this is actually worth for my household?**
-Bring your real balance, real savings totals, and real tax bracket to a licensed loan officer and ask for a side-by-side comparison of after-tax savings-account interest versus avoided loan interest. If a lender can't or won't show you that comparison specifically, keep looking. Reach out at (808) 429-0811 or jaym@cmghomeloans.com.
+Bring your real balance, real savings totals, and real tax bracket to a licensed loan officer and ask for a side-by-side comparison of after-tax savings-account interest versus avoided loan interest. If a lender can't or won't show you that comparison specifically, keep looking. Reach out at (808) 207-1417 or jaym@cmghomeloans.com.
 
 ---
 

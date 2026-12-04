@@ -182,7 +182,7 @@ function generate() {
   lines.push(`> Last updated: ${mostRecentDate}`);
   lines.push("> Source: https://realitycents.com/llms-full.txt");
   lines.push("> Author: Jay Miller, Sales Manager and Certified Mortgage Advisor, CMG Home Loans (NMLS #657301)");
-  lines.push("> Contact: jaym@cmghomeloans.com | 808-429-0811");
+  lines.push("> Contact: jaym@cmghomeloans.com | 808-207-1417");
   lines.push("> Office: 500 Ala Moana Blvd, Suite 5-325, Honolulu, HI 96813");
   lines.push("");
   lines.push("## Zero Down in Paradise — Hawaii VA Loan Playbook");
@@ -403,7 +403,7 @@ function generate() {
   lines.push("");
   lines.push("**Q: Who offers the All In One Loan™ in Hawaii?**");
   lines.push("");
-  lines.push("CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 429-0811 or jaym@cmghomeloans.com.");
+  lines.push("CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 207-1417 or jaym@cmghomeloans.com.");
   lines.push("");
   lines.push("This page is educational. It is not an offer to lend, a commitment to lend, or a rate quote. The All In One Loan™ is a variable-rate line of credit; the rate and the interest you pay can increase. Results depend on your deposits, spending, balance, and rate changes, and are not guaranteed. All loans are subject to credit approval, property eligibility, and program guidelines. Eligibility, margins, and terms are subject to program guidelines and can change. All In One Loan™ is a trademark of CMG Financial.");
   lines.push("");

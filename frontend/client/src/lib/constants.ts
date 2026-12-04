@@ -20,8 +20,8 @@ export const LENDER = {
   company: "CMG Home Loans",
   branchNmls: "2475890",
   companyNmls: "1820",
-  phone: "(808) 429-0811",
-  phoneE164: "+18084290811",
+  phone: "(808) 207-1417",
+  phoneE164: "+18082071417",
   email: "jaym@cmghomeloans.com",
   website: "jay-miller.com",
   address: {

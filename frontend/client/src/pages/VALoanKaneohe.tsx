@@ -152,7 +152,7 @@ const PAGE_SCHEMA = [
     description:
       "Army veteran, Sales Manager and Certified Mortgage Advisor, specializing in VA loans for Marines and Navy personnel PCS'ing to MCBH Kaneohe Bay. 25 years in mortgage lending.",
     url: "https://realitycents.com/va-loan-kaneohe-mcbh",
-    telephone: "(808) 429-0811",
+    telephone: "(808) 207-1417",
     email: "jaym@cmghomeloans.com",
     address: {
       "@type": "PostalAddress",

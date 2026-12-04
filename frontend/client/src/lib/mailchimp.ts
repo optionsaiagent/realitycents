@@ -121,7 +121,7 @@ export function subscribeToMailchimp(
       cleanup();
       resolve({
         success: false,
-        message: "Request timed out. Please try again or contact Jay directly at (808) 429-0811.",
+        message: "Request timed out. Please try again or contact Jay directly at (808) 207-1417.",
       });
     }, 10000);
 

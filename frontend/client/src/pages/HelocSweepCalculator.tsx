@@ -1781,7 +1781,7 @@ export default function HelocSweepCalculator() {
             <div className="hpr-meta">
               <div className="hpr-meta-name">Jay Miller, Sales Manager and Certified Mortgage Advisor</div>
               <div>NMLS #657301 · CMG Home Loans · Branch NMLS #2475890</div>
-              <div>(808) 429-0811 · jay-miller.com</div>
+              <div>(808) 207-1417 · jay-miller.com</div>
               <div>
                 Generated:{" "}
                 {new Date().toLocaleDateString("en-US", {

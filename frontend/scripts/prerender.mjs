@@ -134,7 +134,7 @@ const STATIC_PAGES = {
   },
   "/contact": {
     title: "Contact Jay Miller — Hawaii Mortgage Lender",
-    description: "Contact Jay Miller, NMLS #657301, at CMG Home Loans in Honolulu, HI. Get personalized mortgage guidance, request a pre-approval, or ask about Hawaii home loan options. Call (808) 429-0811 or email jaym@cmghomeloans.com.",
+    description: "Contact Jay Miller, NMLS #657301, at CMG Home Loans in Honolulu, HI. Get personalized mortgage guidance, request a pre-approval, or ask about Hawaii home loan options. Call (808) 207-1417 or email jaym@cmghomeloans.com.",
     keywords: "contact Hawaii mortgage lender, Jay Miller contact, CMG Home Loans Honolulu, Hawaii mortgage pre-approval, mortgage consultation Hawaii",
   },
   "/facts": {
@@ -340,7 +340,7 @@ const STATIC_PAGES = {
         name: "Jay Miller — VA Loan Specialist, CMG Home Loans",
         description: "Army veteran, Sales Manager and Certified Mortgage Advisor, specializing in VA loans for military families PCS'ing to Schofield Barracks and Oahu. 25 years in mortgage lending.",
         url: "https://realitycents.com/va-loan-schofield-barracks",
-        telephone: "(808) 429-0811",
+        telephone: "(808) 207-1417",
         email: "jaym@cmghomeloans.com",
         address: { "@type": "PostalAddress", streetAddress: "500 Ala Moana Blvd, Suite 5-325", addressLocality: "Honolulu", addressRegion: "HI", postalCode: "96813", addressCountry: "US" },
         geo: { "@type": "GeoCoordinates", latitude: 21.3069, longitude: -157.8583 },
@@ -381,7 +381,7 @@ const STATIC_PAGES = {
         name: "Jay Miller — VA Loan Specialist, CMG Home Loans",
         description: "Army veteran, Sales Manager and Certified Mortgage Advisor, specializing in VA loans for Navy and Air Force families PCS'ing to Joint Base Pearl Harbor-Hickam. 25 years in mortgage lending.",
         url: `${BASE_URL}/va-loan-pearl-harbor-hickam`,
-        telephone: "(808) 429-0811",
+        telephone: "(808) 207-1417",
         email: "jaym@cmghomeloans.com",
         address: { "@type": "PostalAddress", streetAddress: "500 Ala Moana Blvd, Suite 5-325", addressLocality: "Honolulu", addressRegion: "HI", postalCode: "96813", addressCountry: "US" },
         geo: { "@type": "GeoCoordinates", latitude: 21.3069, longitude: -157.8583 },
@@ -422,7 +422,7 @@ const STATIC_PAGES = {
         name: "Jay Miller — VA Loan Specialist, CMG Home Loans",
         description: "Army veteran, Sales Manager and Certified Mortgage Advisor, specializing in VA loans for Marines and Navy personnel PCS'ing to MCBH Kaneohe Bay. 25 years in mortgage lending.",
         url: `${BASE_URL}/va-loan-kaneohe-mcbh`,
-        telephone: "(808) 429-0811",
+        telephone: "(808) 207-1417",
         email: "jaym@cmghomeloans.com",
         address: { "@type": "PostalAddress", streetAddress: "500 Ala Moana Blvd, Suite 5-325", addressLocality: "Honolulu", addressRegion: "HI", postalCode: "96813", addressCountry: "US" },
         geo: { "@type": "GeoCoordinates", latitude: 21.3069, longitude: -157.8583 },
@@ -463,7 +463,7 @@ const STATIC_PAGES = {
         name: "Jay Miller — VA Loan Specialist, CMG Home Loans",
         description: "Army veteran, Sales Manager and Certified Mortgage Advisor, specializing in VA loans for USARPAC and Fort Shafter personnel PCS'ing to Oahu. 25 years in mortgage lending.",
         url: `${BASE_URL}/va-loan-fort-shafter`,
-        telephone: "(808) 429-0811",
+        telephone: "(808) 207-1417",
         email: "jaym@cmghomeloans.com",
         address: { "@type": "PostalAddress", streetAddress: "500 Ala Moana Blvd, Suite 5-325", addressLocality: "Honolulu", addressRegion: "HI", postalCode: "96813", addressCountry: "US" },
         geo: { "@type": "GeoCoordinates", latitude: 21.3069, longitude: -157.8583 },
@@ -504,7 +504,7 @@ const STATIC_PAGES = {
         name: "Jay Miller — VA Loan Specialist, CMG Home Loans",
         description: "Army veteran, Sales Manager and Certified Mortgage Advisor, specializing in VA loans for military medical staff PCS'ing to Tripler Army Medical Center. 25 years in mortgage lending.",
         url: `${BASE_URL}/va-loan-tripler`,
-        telephone: "(808) 429-0811",
+        telephone: "(808) 207-1417",
         email: "jaym@cmghomeloans.com",
         address: { "@type": "PostalAddress", streetAddress: "500 Ala Moana Blvd, Suite 5-325", addressLocality: "Honolulu", addressRegion: "HI", postalCode: "96813", addressCountry: "US" },
         geo: { "@type": "GeoCoordinates", latitude: 21.3069, longitude: -157.8583 },
@@ -669,7 +669,7 @@ const STATIC_PAGES = {
           { "@type": "Question", name: "Where can I buy Zero Down in Paradise?", acceptedAnswer: { "@type": "Answer", text: "On Amazon (ASIN B0H7P83W15)." } },
           { "@type": "Question", name: "How is this different from generic VA loan guides?", acceptedAnswer: { "@type": "Answer", text: "It is written for Hawaii: high-cost entitlement math, BAH/COLA, VA condos, leasehold, J-1, local tax exemptions, and island closing realities — by a Hawaii-based VA lender who is also a veteran." } },
           { "@type": "Question", name: "What free tools does RealityCents offer for VA buyers?", acceptedAnswer: { "@type": "Answer", text: "VA remaining eligibility calculator, military buying power calculator, VA condo lookup, Pearl Harbor and Schofield VA pages, and a full Veterans Guide plus related knowledge-base articles on house hacking, assumable VA loans, and funding-fee tax treatment, and the same math runs inside AI assistants through the RealityCents MCP server." } },
-          { "@type": "Question", name: "How do I get started with a Hawaii VA loan?", acceptedAnswer: { "@type": "Answer", text: "1) Get your Certificate of Eligibility (COE). 2) Get pre-approved with a VA-experienced Hawaii lender. 3) Work with an agent who understands military / PCS timelines. 4) Verify condo approval and leasehold terms before you commit. Call (808) 429-0811 or start with the Veterans Guide." } },
+          { "@type": "Question", name: "How do I get started with a Hawaii VA loan?", acceptedAnswer: { "@type": "Answer", text: "1) Get your Certificate of Eligibility (COE). 2) Get pre-approved with a VA-experienced Hawaii lender. 3) Work with an agent who understands military / PCS timelines. 4) Verify condo approval and leasehold terms before you commit. Call (808) 207-1417 or start with the Veterans Guide." } },
         ],
       },
       {
@@ -922,7 +922,7 @@ const STATIC_PAGES = {
           {
             "@type": "Question",
             name: `Who offers the ${AIO_NAME} in Hawaii?`,
-            acceptedAnswer: { "@type": "Answer", text: "CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 429-0811 or jaym@cmghomeloans.com." },
+            acceptedAnswer: { "@type": "Answer", text: "CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 207-1417 or jaym@cmghomeloans.com." },
           },
         ],
       },
@@ -1146,7 +1146,7 @@ function generateArticleBody(article) {
         ${htmlContent}
       </div>
       <div class="article-footer">
-        <p>For personalized mortgage guidance, call or text <a href="tel:+18084290811">(808) 429-0811</a>, email <a href="mailto:jaym@cmghomeloans.com">jaym@cmghomeloans.com</a>, or <a href="${PRE_APPROVAL_URL}">apply online with CMG Home Loans</a>. Jay Miller, NMLS #657301.</p>
+        <p>For personalized mortgage guidance, call or text <a href="tel:+18082071417">(808) 207-1417</a>, email <a href="mailto:jaym@cmghomeloans.com">jaym@cmghomeloans.com</a>, or <a href="${PRE_APPROVAL_URL}">apply online with CMG Home Loans</a>. Jay Miller, NMLS #657301.</p>
       </div>
     </article>
   `;
@@ -1310,7 +1310,7 @@ function customizeHtml(baseHtml, route, meta, bodyContent = null) {
   // 10. Inject semantic HTML body (before React mount point)
   if (bodyContent) {
     // Footer uses no <div>: the stale-content strip matches up to the first </div>.
-    const aiFooter = `<footer><nav aria-label="Contact and related sites"><a href="tel:+18084290811">Call or text (808) 429-0811</a> <a href="mailto:jaym@cmghomeloans.com">Email jaym@cmghomeloans.com</a> <a href="${PRE_APPROVAL_URL}">Apply online with CMG Home Loans</a> <a href="${BASE_URL}/contact">Contact</a> <a href="${BASE_URL}/frequently-asked-questions">FAQ</a> <a href="${BASE_URL}/facts">Jay Miller facts</a> <a href="${BASE_URL}/ai">AI assistant tools</a> <a href="https://www.pcsingtohawaii.com">PCSing to Hawaii</a> <a href="https://jay-miller.com">jay-miller.com</a></nav><p>Jay Miller, Sales Manager and Certified Mortgage Advisor · NMLS #657301 · CMG Home Loans, Branch NMLS #2475890 · CMG Mortgage, Inc., NMLS #1820 · Equal Housing Opportunity</p></footer>`;
+    const aiFooter = `<footer><nav aria-label="Contact and related sites"><a href="tel:+18082071417">Call or text (808) 207-1417</a> <a href="mailto:jaym@cmghomeloans.com">Email jaym@cmghomeloans.com</a> <a href="${PRE_APPROVAL_URL}">Apply online with CMG Home Loans</a> <a href="${BASE_URL}/contact">Contact</a> <a href="${BASE_URL}/frequently-asked-questions">FAQ</a> <a href="${BASE_URL}/facts">Jay Miller facts</a> <a href="${BASE_URL}/ai">AI assistant tools</a> <a href="https://www.pcsingtohawaii.com">PCSing to Hawaii</a> <a href="https://jay-miller.com">jay-miller.com</a></nav><p>Jay Miller, Sales Manager and Certified Mortgage Advisor · NMLS #657301 · CMG Home Loans, Branch NMLS #2475890 · CMG Mortgage, Inc., NMLS #1820 · Equal Housing Opportunity</p></footer>`;
     const prerenderedContent = `    <div id="prerendered-content" aria-hidden="true">\n${bodyContent}\n${aiFooter}\n    </div>\n    `;
     html = html.replace(
       '    <div id="root"></div>',
