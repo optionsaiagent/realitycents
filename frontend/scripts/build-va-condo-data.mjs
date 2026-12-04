@@ -118,7 +118,7 @@ const meta = {
     directory: `${SITE}/va-approved-condos-oahu`,
     guide: `${SITE}/knowledge-base/va-loans-hawaii-military`,
   },
-  publisher: { name: "RealityCents", url: SITE, contact: "Jay Miller, NMLS #657301, CMG Home Loans, (808) 429-0811" },
+  publisher: { name: "RealityCents", url: SITE, contact: "Jay Miller, NMLS #657301, CMG Home Loans, (808) 207-1417" },
   compliance: COMPLIANCE,
   schema: {
     va_id: "VA condo ID (developmentBusinessId), as shown in the VA condo report. Usually 6 digits; a few are alphanumeric (e.g. FHA294). Unique in this file.",

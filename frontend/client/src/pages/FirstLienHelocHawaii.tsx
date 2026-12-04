@@ -70,7 +70,7 @@ const FAQ: { q: string; a: string }[] = [
   },
   {
     q: `Who offers the ${AIO_NAME} in Hawaii?`,
-    a: "CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 429-0811 or jaym@cmghomeloans.com.",
+    a: "CMG Home Loans. In Honolulu, Jay Miller, Sales Manager and Certified Mortgage Advisor, NMLS #657301, can walk you through it: (808) 207-1417 or jaym@cmghomeloans.com.",
   },
 ];
 
