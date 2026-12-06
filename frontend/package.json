@@ -86,7 +86,7 @@
   },
   "pnpm": {
     "overrides": {
-      "dompurify": ">=3.4.17",
+      "dompurify": ">=3.5.0",
       "html2canvas": "npm:html2canvas-pro@^2.5.2",
       "browserslist": "^4.28.7",
       "source-map-js": "^1.2.2",
@@ -94,7 +94,7 @@
     }
   },
   "overrides": {
-    "dompurify": ">=3.4.17",
+    "dompurify": ">=3.5.0",
     "html2canvas": "npm:html2canvas-pro@^2.5.2",
     "browserslist": "^4.28.7",
     "source-map-js": "^1.2.2",
