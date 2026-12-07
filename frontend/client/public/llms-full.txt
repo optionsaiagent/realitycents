@@ -555,8 +555,8 @@ Your VA entitlement is the amount the VA guarantees to the lender. With **full e
 |---|---|---|
 | Honolulu (Oahu) | $1,249,125 | $312,281 |
 | Maui and Kalawao | $1,299,500 | $324,875 |
-| Kauai | $1,007,250 | $251,813 |
-| Hawaii (Big Island) | $862,500 | $215,625 |
+| Kauai | $1,249,125 | $312,281 |
+| Hawaii (Big Island) | $1,249,125 | $312,281 |
 
 *FHFA 2026 limits; they reset each January. The [VA Remaining Eligibility Calculator](/va-eligibility-calculator) runs this math for each county.*
 
