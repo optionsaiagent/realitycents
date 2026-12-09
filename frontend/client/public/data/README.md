@@ -1,6 +1,6 @@
 # VA-accepted condo projects on Oahu
 
-VA-accepted condo projects on Oahu from VA's condo list, last checked October 1, 2026. Approvals change; confirm current status with VA.
+VA-accepted condo projects on Oahu from VA's condo list, last checked December 8, 2026. Approvals change; confirm current status with VA.
 
 VA source: https://lgy.va.gov/lgyhub/condo-report
 VA API: https://lgy.va.gov/lgyhub/api/condos/search?stateCode=HI
@@ -10,8 +10,8 @@ Files:
 - CSV: https://realitycents.com/data/va-approved-condos-hawaii.csv
 
 Counts:
-- Total: 1,781
-- Without conditions: 1,536
+- Total: 1,790
+- Without conditions: 1,545
 - With conditions: 245
 
 Oahu is decided from ZIP, city, and county. VA's county field alone is unreliable.
