@@ -185,6 +185,21 @@ console.log(`[extract] Found ${allArticles.length} articles (${allArticles.lengt
 
 // Write full data (with content) for prerender
 const fullData = articles.map(({ _endPos, ...rest }) => rest);
+// Hand-maintained hub records (they carry a hubPath and have no entry in articles.ts, e.g. the
+// /first-lien-heloc-hawaii Q&A that generate-llms-full.mjs requires) must survive a regeneration.
+// Dropping them fails the production build, so carry them forward from the existing file.
+let carriedHubRecords = [];
+try {
+  const previous = JSON.parse(fs.readFileSync(outputFull, "utf-8"));
+  const slugs = new Set(fullData.map((a) => a.slug));
+  carriedHubRecords = previous.filter((r) => r && r.hubPath && !slugs.has(r.slug));
+} catch {
+  // No previous file (first run): nothing to carry forward.
+}
+fullData.push(...carriedHubRecords);
+if (carriedHubRecords.length) {
+  console.log(`[extract] Kept ${carriedHubRecords.length} hand-maintained hub record(s): ${carriedHubRecords.map((r) => r.slug).join(", ")}`);
+}
 fs.writeFileSync(outputFull, JSON.stringify(fullData, null, 2), "utf-8");
 console.log(`[extract] Wrote ${outputFull} (with content)`);
 

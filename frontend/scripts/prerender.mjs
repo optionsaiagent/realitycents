@@ -1127,7 +1127,9 @@ function escapeHtml(str) {
  */
 function generateArticleBody(article) {
   // Convert markdown to HTML
-  const htmlContent = marked(article.content);
+  // The template below emits the title as the page's single <h1>. Some article bodies also open with a
+  // markdown "# Heading" (sometimes after the byline line); demote any body-level H1 so each page has one.
+  const htmlContent = marked(article.content).replace(/<h1(\s[^>]*)?>/g, "<h2$1>").replace(/<\/h1>/g, "</h2>");
   const enh = articleEnhancements[article.slug];
   const readLabel = `${(article.readTime || '8 min').replace(/\s*read$/i, "")} read`;
   const leadHtml = enh && enh.intro
