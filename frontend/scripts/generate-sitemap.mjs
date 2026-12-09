@@ -33,11 +33,17 @@ const MONTH_MAP = {
 /** Sitemap lastmod must be YYYY-MM-DD. Prefer ISO lastUpdated, else article.date. */
 function toIsoLastmod(lastUpdated, date) {
   if (lastUpdated && /^\d{4}-\d{2}-\d{2}$/.test(lastUpdated)) return lastUpdated;
-  if (date && /^\d{4}-\d{2}-\d{2}$/.test(date)) return date;
+  // A "Month YYYY" lastUpdated is newer information than the original publish date, so it is
+  // checked before falling back to article.date (never earlier than the publish date).
   if (lastUpdated) {
     const m = String(lastUpdated).match(/^(\w+)\s+(\d{4})$/);
-    if (m && MONTH_MAP[m[1]]) return `${m[2]}-${MONTH_MAP[m[1]]}-01`;
+    if (m && MONTH_MAP[m[1]]) {
+      const monthStart = `${m[2]}-${MONTH_MAP[m[1]]}-01`;
+      const isoDate = date && /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : null;
+      return isoDate && isoDate > monthStart ? isoDate : monthStart;
+    }
   }
+  if (date && /^\d{4}-\d{2}-\d{2}$/.test(date)) return date;
   return TODAY;
 }
 

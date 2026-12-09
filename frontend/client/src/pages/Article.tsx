@@ -371,6 +371,9 @@ export default function Article() {
               <article className="prose prose-lg max-w-none prose-headings:font-display prose-headings:text-navy prose-headings:font-normal prose-p:text-muted-foreground prose-p:leading-relaxed prose-strong:text-navy prose-a:text-teal prose-a:no-underline hover:prose-a:underline">
                 <Streamdown
                   components={{
+                    // The hero above already renders the title as the page's single <h1>; a markdown
+                    // "# Heading" in the body is demoted so each article has exactly one H1.
+                    h1: ({ children, ...props }: React.HTMLAttributes<HTMLHeadingElement>) => <h2 {...props}>{children}</h2>,
                     a: ({ href, children, ...props }: React.AnchorHTMLAttributes<HTMLAnchorElement>) => {
                       // Internal path-relative links: use wouter Link for SPA navigation
                       if (href && typeof href === "string" && href.startsWith("/")) {
