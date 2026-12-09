@@ -1,10 +1,10 @@
 {
-  "lastUpdated": "2026-10-15",
+  "lastUpdated": "2026-12-08",
   "source": "VA LGY Hub (lgy.va.gov/lgyhub/condo-report)",
   "county": "HONOLULU",
   "state": "HI",
-  "totalApproved": 1784,
-  "withoutConditions": 1539,
+  "totalApproved": 1790,
+  "withoutConditions": 1545,
   "withConditions": 245,
   "neighborhoods": [
     "Aiea",
@@ -565,6 +565,20 @@
       "status": "Accepted Without Conditions",
       "reviewDate": "2026-09-23",
       "approvalRequestDate": "2026-08-15",
+      "neighborhood": "Wahiawa"
+    },
+    {
+      "id": 645637,
+      "vaId": "002442",
+      "name": "131 AND 133 WALKER AVENUE",
+      "address": "131 AND 133 WALKER AVENUE",
+      "city": "WAHIAWA",
+      "state": "HI",
+      "zipCode": "96786",
+      "county": "HONOLULU",
+      "status": "Accepted Without Conditions",
+      "reviewDate": "2026-10-30",
+      "approvalRequestDate": "2026-10-12",
       "neighborhood": "Wahiawa"
     },
     {
@@ -3746,6 +3760,20 @@
       "neighborhood": "Kailua"
     },
     {
+      "id": 645414,
+      "vaId": "002432",
+      "name": "55-431 IOSEPA STREET",
+      "address": "55-431 IOSEPA STREET",
+      "city": "LAIE",
+      "state": "HI",
+      "zipCode": "96762",
+      "county": "HONOLULU",
+      "status": "Accepted Without Conditions",
+      "reviewDate": "2026-10-26",
+      "approvalRequestDate": "2026-09-17",
+      "neighborhood": "Laie"
+    },
+    {
       "id": 631730,
       "vaId": "002090",
       "name": "550 HALEKOU",
@@ -4107,6 +4135,20 @@
       "status": "Accepted Without Conditions",
       "reviewDate": "2017-04-04",
       "approvalRequestDate": "2017-03-28",
+      "neighborhood": "Haleiwa/North Shore"
+    },
+    {
+      "id": 645694,
+      "vaId": "002444",
+      "name": "66-409 PAALAA RD",
+      "address": "66-409 PAALAA RD UNIT B",
+      "city": "HALEIWA",
+      "state": "HI",
+      "zipCode": "96712",
+      "county": "HONOLULU",
+      "status": "Accepted Without Conditions",
+      "reviewDate": "2026-10-27",
+      "approvalRequestDate": "2026-10-20",
       "neighborhood": "Haleiwa/North Shore"
     },
     {
@@ -13266,6 +13308,20 @@
       "neighborhood": "Waipahu"
     },
     {
+      "id": 645627,
+      "vaId": "002439",
+      "name": "KEOLU AT KOA RIDGE - PHASE II",
+      "address": "94-1645 KALANAOLA DRIVE",
+      "city": "WAIPAHU",
+      "state": "HI",
+      "zipCode": "96797",
+      "county": "HONOLULU",
+      "status": "Accepted Without Conditions",
+      "reviewDate": "2026-11-05",
+      "approvalRequestDate": "2026-10-09",
+      "neighborhood": "Waipahu"
+    },
+    {
       "id": 482665,
       "vaId": "001116",
       "name": "KEOLU SUMMIT",
@@ -16206,6 +16262,20 @@
       "neighborhood": "Waianae/Makaha"
     },
     {
+      "id": 645550,
+      "vaId": "002436",
+      "name": "MALAMA 'O PAUOA",
+      "address": "3090 BOOTH RD",
+      "city": "HONOLULU",
+      "state": "HI",
+      "zipCode": "96813",
+      "county": "HONOLULU",
+      "status": "Accepted Without Conditions",
+      "reviewDate": "2026-10-20",
+      "approvalRequestDate": "2026-10-01",
+      "neighborhood": "Downtown/Chinatown"
+    },
+    {
       "id": 341020,
       "vaId": "000892",
       "name": "MALANAI IKI",
@@ -17156,6 +17226,20 @@
       "reviewDate": null,
       "approvalRequestDate": null,
       "neighborhood": "Kaneohe"
+    },
+    {
+      "id": 645859,
+      "vaId": "002445",
+      "name": "MONEHA ESTATES",
+      "address": "91-837 MONEHA PLACE",
+      "city": "EWA BEACH",
+      "state": "HI",
+      "zipCode": "96706",
+      "county": "HONOLULU",
+      "status": "Accepted Without Conditions",
+      "reviewDate": "2026-11-25",
+      "approvalRequestDate": "2026-11-13",
+      "neighborhood": "Ewa Beach"
     },
     {
       "id": 321240,
