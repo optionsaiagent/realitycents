@@ -1187,13 +1187,13 @@ Want to run your numbers against specific properties before you write an offer? 
     category: "First-Time Buyers",
     readTime: "8 min",
     date: "2026-02-15",
-    lastUpdated: "March 2026",
+    lastUpdated: "December 2026",
     image: "/images/heroes/first-time-homebuyer-guide-hawaii.webp",
     content: `**The first step to buying a home in Hawaii is getting pre-approved for a mortgage — this establishes your budget and signals to sellers you're serious. Start preparing your credit, savings and debts 6 to 12 months ahead, and get the pre-approval itself when you are within about 60 to 90 days of shopping, because that is how long most letters last before they need a refresh.** Buying your first home in Hawaii is an exciting milestone, but it comes with unique challenges that mainland buyers rarely encounter. The Hawaiian real estate market operates differently from most U.S. markets, and understanding these differences is crucial to a successful purchase.
 
 ## Understanding Hawaii's Market
 
-Hawaii's real estate market is characterized by limited land supply, strong demand from both local and mainland buyers, and median home prices that significantly exceed the national average. As of early 2026, the median single-family home price on Oahu sits around $1,128,000, while the Big Island offers more accessible entry points near $585,000.
+Hawaii's real estate market is characterized by limited land supply, strong demand from both local and mainland buyers, and median home prices that significantly exceed the national average. In October 2026, the median single-family home on Oahu sold for $1,150,000 and the median condo for $499,000, according to the Honolulu Board of REALTORS. Hawaii Island (the Big Island) has generally offered lower single-family prices than Oahu.
 
 This doesn't mean homeownership is out of reach for first-time buyers. Several programs and strategies can help you get into your first Hawaii home.
 
@@ -1659,7 +1659,7 @@ Yes, where the programs allow it. One example is using HHFDC financing together 
     category: "First-Time Buyers",
     readTime: "4 min",
     date: "2026-01-05",
-    lastUpdated: "March 2026",
+    lastUpdated: "December 2026",
     image: "/images/heroes/gift-funds-home-purchase.webp",
     content: `Given Hawaii's high property values, many homebuyers receive financial help from family members to cover their down payment. Using gift funds is perfectly acceptable for most loan types, but there are specific rules and documentation requirements that must be followed carefully.
 
@@ -1689,7 +1689,7 @@ Never deposit cash gifts — always use checks or wire transfers that create a p
 
 ## Tax Implications
 
-For 2026, the annual gift tax exclusion is **$19,000 per person** (increased from $18,000 in 2025). Gifts above this amount may require the donor to file a gift tax return, though they likely won't owe any tax due to the lifetime exemption. Consult a tax professional for specific guidance.
+The annual gift tax exclusion is **$19,000 per recipient for 2025 and 2026, and $20,000 for 2027**. Gifts above this amount may require the donor to file a gift tax return, though they likely won't owe any tax due to the lifetime exemption. Consult a tax professional for specific guidance.
 
 ## Working With Your Lender
 
@@ -1917,7 +1917,7 @@ Review the Declaration of Condominium Property Regime, the bylaws, recent board 
     category: "Process & Tips",
     readTime: "5 min",
     date: "2025-12-10",
-    lastUpdated: "March 2026",
+    lastUpdated: "December 2026",
     image: "/images/heroes/home-inspection-tips-hawaii.webp",
     content: `A thorough home inspection is critical anywhere, but Hawaii's tropical environment creates unique challenges that require specialized attention. Understanding what to look for — and which additional inspections to request — can save you from costly surprises after closing.
 
@@ -1947,7 +1947,7 @@ If you're buying on the Big Island, understand the lava zone of your property an
 
 ## Flood Zone Considerations
 
-Many Hawaii properties, particularly those near the coast or in low-lying areas, are in designated flood zones. Flood zone properties require flood insurance, which can be a significant additional expense. Check the FEMA flood maps for your property's designation. For a detailed breakdown of the new flood zone changes taking effect in 2026, see our article on [FEMA's new Oahu flood zone maps](/knowledge-base/fema-oahu-flood-zone-maps-2026).
+Many Hawaii properties, particularly those near the coast or in low-lying areas, are in designated flood zones. A home in a high-risk flood zone with a federally backed mortgage must carry flood insurance, which can be a significant additional expense. Check the FEMA flood maps for your property's designation. Oahu's maps changed on June 10, 2026; see our article on [FEMA's updated Oahu flood zone maps](/knowledge-base/fema-oahu-flood-zone-maps-2026).
 
 ## Hurricane and Wind Resistance
 
@@ -1959,9 +1959,9 @@ Properties near the ocean are subject to salt air corrosion, which can affect me
 
 ## Choosing Your Inspector
 
-Select a Hawaii-licensed home inspector with experience in the specific type of property you're buying. Ask about their familiarity with Hawaii-specific issues like termites, tropical moisture, and lava zones. A good inspector will not only identify problems but also help you understand which issues are serious and which are normal for Hawaii properties.
+Hawaii does not license home inspectors, so the state will not screen one for you. Look for a recognized credential such as ASHI or InterNACHI certification, and choose an inspector with experience in the specific type of property you're buying. Ask about their familiarity with Hawaii-specific issues like termites, tropical moisture, and lava zones. A good inspector will not only identify problems but also help you understand which issues are serious and which are normal for Hawaii properties.
 
-For more on how flood zone designations affect your mortgage and insurance costs, read our detailed guide on [FEMA's new Oahu flood zone maps taking effect June 2026](/knowledge-base/fema-oahu-flood-zone-maps-2026).
+For more on how flood zone designations affect your mortgage and insurance costs, read our detailed guide on [FEMA's updated Oahu flood zone maps, in effect since June 10, 2026](/knowledge-base/fema-oahu-flood-zone-maps-2026).
 
 ## Frequently Asked Questions
 
@@ -2043,13 +2043,13 @@ Typically no, as long as you shop within a short window. Credit inquiries for mo
     category: "Process & Tips",
     readTime: "5 min",
     date: "2025-11-28",
-    lastUpdated: "March 2026",
+    lastUpdated: "December 2026",
     image: "/images/heroes/understanding-closing-costs-hawaii.webp",
     content: `Closing costs are the fees and expenses you pay to finalize your home purchase, above and beyond your down payment. In Hawaii, these costs typically range from 2-5% of the purchase price, and understanding them helps you budget accurately and avoid surprises at the closing table.
 
 ## Common Closing Costs for Hawaii Buyers
 
-**Lender Fees** include the loan origination fee (typically 0.5-1% of the loan amount), the appraisal fee ($500-$800 for standard properties, more for complex ones), the credit report fee ($30-$50), and underwriting and processing fees.
+**Lender Fees** include the loan origination fee (typically 0.5-1% of the loan amount), the appraisal fee (on Oahu, typically about $700 to $1,100 for a conventional loan; the VA's fee schedule is $950 for a single-family home or condo on Oahu and Hawaii Island as of May 2026), the credit report fee (which has risen sharply; a three-bureau report runs about $47 per applicant in 2026, and lenders often pull it more than once), and underwriting and processing fees.
 
 **Title and Escrow Fees** include the title search and title insurance, escrow fees (typically split between buyer and seller), and document preparation fees. In Hawaii, title insurance rates are regulated and based on the property's sale price.
 
@@ -2098,7 +2098,7 @@ Your lender must provide the Closing Disclosure at least three business days bef
     category: "Credit & Finance",
     readTime: "5 min",
     date: "2025-11-20",
-    lastUpdated: "March 2026",
+    lastUpdated: "December 2026",
     image: "/images/heroes/refinancing-hawaii-homeowners.webp",
     content: `Refinancing your mortgage can be a useful financial tool, but it's not always the right move. For Hawaii homeowners, understanding when refinancing makes sense — and when it doesn't — can save thousands of dollars over the life of your loan.
 
@@ -2155,6 +2155,7 @@ Only when the cash improves your financial position. A cash-out refinance lets y
     category: "Hawaii Specific",
     readTime: "9 min",
     date: "2026-03-15",
+    lastUpdated: "2026-12-11",
     image: "/images/heroes/hawaii-condo-insurance-crisis.webp",
     content: `Hawaii's condominium market is navigating one of its most significant challenges in decades. A convergence of rising reinsurance costs, insurer withdrawals, climate-related risk repricing, and deferred building maintenance has created what industry observers and state lawmakers describe as a property insurance crisis — one that directly affects mortgage lending, property values, HOA fees, and the ability of buyers to finance condo purchases across the islands.
 
@@ -2170,11 +2171,11 @@ Several factors have combined to create a "hard" insurance market in Hawaii, mea
 
 **Insurer Withdrawals:** Several major insurance carriers have reduced their Hawaii exposure or stopped writing new condominium master policies entirely. Those that remain often limit their hurricane coverage to $10–25 million per building — far below the full replacement cost for most high-rise buildings. This forces condo associations to fill the gap through surplus lines insurers, which charge higher, unregulated rates.
 
-**Deferred Maintenance:** Many of Hawaii's older condo buildings — particularly those built during the 1960s and 1970s construction boom — have fallen behind on critical maintenance such as plumbing replacement, electrical upgrades, and fire sprinkler installation. Insurers view these buildings as higher risk, resulting in steeper premiums or outright coverage denials. The 2017 Marco Polo high-rise fire, which killed four people and caused over $100 million in damage, led to 2023 state legislation requiring fire sprinkler retrofits in older high-rises, adding another financial burden for associations.
+**Deferred Maintenance:** Many of Hawaii's older condo buildings — particularly those built during the 1960s and 1970s construction boom — have fallen behind on critical maintenance such as plumbing replacement, electrical upgrades, and fire sprinkler installation. Insurers view these buildings as higher risk, resulting in steeper premiums or outright coverage denials. The 2017 Marco Polo high-rise fire, which killed four people and caused over $100 million in damage, led Honolulu to pass a city ordinance in 2018 requiring older high-rises to pass a life safety evaluation or install fire sprinklers. The ordinance has been amended several times; under the current version, an association must file its plan with the Honolulu Fire Department by May 3, 2030 and must pass the evaluation or have sprinklers by May 3, 2038. That is another cost for associations to fund.
 
 ## The Numbers Tell the Story
 
-The scale of premium increases has been staggering. According to Hawaii Business Magazine, many condo associations have experienced insurance premium increases of 300% to 600% over the past two years. In one widely cited example, a Waikiki building saw its master policy premium jump from $235,000 to over $1.2 million, while its deductible increased tenfold.
+The scale of premium increases has been staggering. According to Hawaii Business Magazine, many condo associations saw insurance premium increases of 300% to 600% within two years at the height of the crisis. In one widely cited example, a Waikiki building saw its master policy premium jump from $235,000 to over $1.2 million, while its deductible increased tenfold.
 
 The Hawaii Appleseed Center for Law and Economic Justice reported in December 2025 that homeowners across the state saw average premium increases of 12% between 2021 and 2024, while condominium associations faced even steeper increases averaging 16% during the same period. Statewide, homeowners' multiperil premiums rose 13.38% in 2024 alone, reaching $562.2 million.
 
@@ -2182,13 +2183,13 @@ These costs flow directly to unit owners through higher monthly HOA fees. Accord
 
 ## How the Crisis Affects Mortgage Lending
 
-The insurance crisis has created a direct and serious problem for mortgage lending. Fannie Mae and Freddie Mac — the government-sponsored enterprises that purchase approximately 70% of residential mortgages from primary lenders — require that condominium buildings carry master insurance policies providing 100% replacement cost coverage.
+The insurance crisis has created a direct and serious problem for mortgage lending. Fannie Mae and Freddie Mac — the government-sponsored enterprises that purchase approximately 70% of residential mortgages from primary lenders — require that condominium buildings carry master insurance policies providing 100% replacement cost coverage. In March 2026 both agencies eased some related rules: roofs may now be insured on an actual-cash-value basis, and a per-unit master deductible is capped at $50,000 for applications from July 1, 2026. The 100% replacement cost requirement itself, including hurricane coverage, did not change.
 
 When a building cannot obtain or afford full replacement coverage, the consequences cascade through the lending system. Lenders cannot sell those mortgages on the secondary market, which means they either stop lending on units in that building or impose significantly stricter terms. Buyers who want to purchase a unit in an underinsured building may find it impossible to obtain a conventional mortgage.
 
-As of mid-2024, approximately 400 condominium buildings in Hawaii carried less than 100% insurance coverage. Fannie Mae has also been maintaining a list of buildings with known insurance or structural deficiencies — sometimes called a "blacklist" — that further restricts lending. If a building appears on this list, obtaining a mortgage for any unit in that building becomes extremely difficult, which in turn depresses property values for all owners.
+A 2024 estimate put the number of Hawaii condominium buildings carrying less than 100% hurricane coverage at about 400, and the 2025 state law discussed below cites an industry estimate of 375 to 390. No newer official count has been published. Fannie Mae has also been maintaining a list of buildings with known insurance or structural deficiencies — sometimes called a "blacklist" — that further restricts lending. If a building appears on this list, obtaining a mortgage for any unit in that building becomes extremely difficult, which in turn depresses property values for all owners.
 
-The market data reflects this pressure. The Honolulu Board of Realtors reported that the median condo sales price on Oahu fell 4.4% from April 2024 to April 2025. The median number of days condos spent on the market before selling increased from 12 days in April 2022 to 43 days in April 2025. Available inventory expanded from 1.5 months to 6.8 months during the same period — a dramatic shift from a seller's market to a buyer's market for condos.
+The market data reflects this pressure. The Honolulu Board of Realtors reported that the median condo sales price on Oahu fell 4.4% from April 2024 to April 2025. The median number of days condos spent on the market before selling increased from 12 days in April 2022 to 43 days in April 2025. Available inventory expanded from 1.5 months to 6.8 months during the same period — a dramatic shift from a seller's market to a buyer's market for condos. The pressure has continued: in October 2026 the Board reported a median condo price of $499,000, down 6.7% from a year earlier, a median of 49 days on the market, and 2,506 active condo listings.
 
 ## The State's Legislative Response: SB 1044
 
@@ -2196,17 +2197,19 @@ Recognizing the severity of the crisis, Governor Green convened a Joint Executiv
 
 The legislation has several key components:
 
-**Hawaii Property Insurance Association (HPIA) Expansion:** HPIA, the state's insurer of last resort, is now authorized to write property insurance (excluding hurricane coverage) for eligible condominium buildings statewide. This provides a safety net for buildings that cannot obtain coverage in the private market. HPIA became operational for this expanded role in late 2025, with coverage limited to a maximum of 60 months per building.
+**Hawaii Property Insurance Association (HPIA) Expansion:** HPIA, the state's insurer of last resort, is now authorized to write property insurance (excluding hurricane coverage) for eligible condominium buildings statewide. This provides a safety net for buildings that cannot obtain coverage in the private market. The law limits this coverage to one five-year period per building. As of the last public update, in April 2026, HPIA's product for condo buildings was still in development and its rollout had been delayed, so ask your association's insurance agent whether it is available yet.
 
-**Hawaii Hurricane Relief Fund (HHRF) Reactivation:** The HHRF, which had been dormant, was reactivated and authorized to offer hurricane insurance policies to high-rise condominiums for the first time. The HHRF began accepting applications in mid-2025. To fund its operations, the HHRF can impose a temporary flat recording fee of up to $44 per property document and assess licensed property and casualty insurers.
+**Hawaii Hurricane Relief Fund (HHRF) Reactivation:** The HHRF, which had been dormant, was reactivated and authorized to offer hurricane insurance policies to high-rise condominiums for the first time. The HHRF began accepting applications on June 24, 2025. It sells hurricane-only coverage that sits above a building's primary hurricane policy, with a maximum limit of $140 million. It had 106 policies in force at its peak in May 2026 and 94 in October 2026, as private insurers won some accounts back. To fund its operations, the HHRF can impose a temporary flat recording fee of up to $44 per property document and assess licensed property and casualty insurers.
 
-**Condominium Loan Program:** SB 1044 created a new loan program administered by the Hawaii Green Infrastructure Authority, providing low-cost financing for critical building repairs such as pipe replacement, fire sprinklers, and roofing. The program is backed by $20 million in general obligation bonds and $5 million transferred from the HHRF. Additionally, C-PACER (Commercial Property Assessed Clean Energy and Resilience) loans were authorized for condo associations to fund resilience improvements.
+**Condominium Loan Program:** SB 1044 created a new loan program administered by the Hawaii Green Infrastructure Authority, providing low-cost financing for critical building repairs such as pipe replacement, fire sprinklers, and roofing. The program is backed by $20 million in general obligation bonds and $5 million transferred from the HHRF. The program launched on May 11, 2026, but as of December 2026 its page lists it as on hold, and the law allows no new loans after June 30, 2027. Additionally, C-PACER (Commercial Property Assessed Clean Energy and Resilience) loans were authorized for condo associations to fund resilience improvements.
 
-**Insurance Market Study:** The legislation directs the Insurance Commissioner to conduct a comprehensive study on long-term strategies to stabilize Hawaii's property insurance market, with reports due in phases during 2026 and 2027.
+**Insurance Market Study:** The legislation directs the Insurance Commissioner to conduct a comprehensive study on long-term strategies to stabilize Hawaii's property insurance market, with reports due before the 2026 and 2027 legislative sessions. The interim report, filed in December 2025, said rates were decreasing but that it was too soon to judge whether the law's measures were working. The final report is due before the 2027 session.
 
 ## Early Signs of Relief
 
-By late 2025, there were encouraging signs that the legislative response was beginning to have its intended effect. Hawaii News Now reported in December 2025 that condo owners were seeing significant reductions in insurance premiums as the state-run insurance products created new competition in the market. The availability of HPIA and HHRF as backstop options appears to be giving private insurers more confidence to remain in or re-enter the Hawaii market, which in turn is putting downward pressure on premiums.
+By late 2025, there were encouraging signs that the legislative response was beginning to have its intended effect. Hawaii News Now reported in December 2025 that condo owners were seeing significant reductions in insurance premiums as the state-run insurance products created new competition in the market. The availability of a state backstop appears to be giving private insurers more confidence to remain in or re-enter the Hawaii market, which in turn is putting downward pressure on premiums.
+
+The easing continued through 2026. At an April 2026 legislative briefing, hurricane coverage that had cost some buildings more than $1 per $100 of insured value at the peak was reported at 20 to 30 cents for some buildings, compared with roughly 8 to 9 cents before the 2023 Lahaina fire. In November 2026 the hurricane fund's board noted that the private surplus-lines market had softened substantially and that the fund was losing renewals to private insurers. Premiums are coming down, but they remain well above where they were before 2023.
 
 However, the recovery is uneven. Buildings that have addressed deferred maintenance and can demonstrate good risk management are seeing the most improvement. Older buildings with significant deferred maintenance or structural issues continue to face challenging insurance conditions.
 
@@ -2226,7 +2229,7 @@ If you are considering purchasing a condo in Hawaii, the insurance landscape dem
 
 **Budget for Insurance Costs:** Factor in both your share of the master policy (through HOA fees) and your personal HO-6 unit-owners policy. Standard HO-6 policies in Hawaii typically do not cover floods or earthquakes, and hurricane coverage often carries a separate, higher deductible (typically 2–5% of coverage). Consider additional loss assessment coverage, which protects you if the association levies a special assessment after a disaster that exceeds the master policy limits.
 
-**Note the New Flood Maps:** FEMA released updated Flood Insurance Rate Maps for Oahu, with new maps scheduled to take effect on April 29, 2026. Properties newly placed in flood zones with federally backed mortgages will be required to carry flood insurance. If you are buying in an area that may be affected, factor this additional cost into your budget.
+**Check the Flood Maps:** FEMA's updated Flood Insurance Rate Maps for Oahu took effect on June 10, 2026. Properties newly placed in high-risk flood zones must carry flood insurance when they have a federally backed mortgage. Look up the building before you make an offer and factor any flood premium into your budget.
 
 ## What Current Condo Owners Should Do
 
@@ -2246,7 +2249,7 @@ From a lending standpoint, the condo insurance crisis underscores the importance
 
 If you are considering a condo purchase or refinance and have questions about how insurance conditions might affect your specific situation, I am happy to review the details with you and provide guidance tailored to your circumstances.
 
-For details on your personal unit-owners policy, read our guide to [HO-6 insurance for Hawaii condos](/knowledge-base/ho6-insurance-hawaii-condos). And with FEMA releasing updated flood maps for Oahu in 2026, understand how [the new flood zone designations](/knowledge-base/fema-oahu-flood-zone-maps-2026) could further affect your insurance costs and mortgage qualification.
+For details on your personal unit-owners policy, read our guide to [HO-6 insurance for Hawaii condos](/knowledge-base/ho6-insurance-hawaii-condos). And because FEMA's updated Oahu flood maps took effect on June 10, 2026, understand how [the new flood zone designations](/knowledge-base/fema-oahu-flood-zone-maps-2026) can affect your insurance costs and mortgage qualification.
 
 ## Key Takeaways
 
@@ -2629,7 +2632,7 @@ Hawaii's condo insurance crisis, which we cover in detail in our companion artic
 
 **Consider an umbrella policy.** If you want liability coverage beyond the $300,000-$500,000 available on your HO-6, a personal umbrella policy provides an additional $1 million or more in liability protection for a relatively modest premium.
 
-**Understand your flood and earthquake exposure.** Standard HO-6 policies do not cover flood or earthquake damage. If your building is in a flood zone (check FEMA's updated maps, with new Oahu maps taking effect April 29, 2026), you may need separate flood insurance. Earthquake coverage is available as an endorsement or separate policy.
+**Understand your flood and earthquake exposure.** Standard HO-6 policies do not cover flood or earthquake damage. If your building is in a flood zone (check FEMA's updated Oahu maps, in effect since June 10, 2026), you may need separate flood insurance. Earthquake coverage is available as an endorsement or separate policy.
 
 **Review your policy annually.** As your building's master policy changes and as you make improvements to your unit, your HO-6 coverage needs may change. Review your policy each year at renewal time.
 
@@ -2649,7 +2652,7 @@ Before purchasing a condo, review the building's master policy type, understand 
 
 If you have questions about how insurance costs affect your mortgage qualification or want to discuss the insurance landscape for a specific building you are considering, I am happy to help you work through the details.
 
-For a broader view of the insurance challenges facing Hawaii condos, read our in-depth guide to [Hawaii's condo insurance crisis](/knowledge-base/hawaii-condo-insurance-crisis). And with FEMA updating Oahu's flood maps in 2026, check our article on [the new flood zone designations](/knowledge-base/fema-oahu-flood-zone-maps-2026) to understand how they may affect your building's insurance costs.
+For a broader view of the insurance challenges facing Hawaii condos, read our in-depth guide to [Hawaii's condo insurance crisis](/knowledge-base/hawaii-condo-insurance-crisis). FEMA's updated Oahu flood maps took effect on June 10, 2026, so check our article on [the new flood zone designations](/knowledge-base/fema-oahu-flood-zone-maps-2026) to understand how they may affect your building's insurance costs.
 
 ## Frequently Asked Questions
 
@@ -3255,90 +3258,88 @@ For more on how lenders evaluate your income and debts, read our guide on [how l
   },
   {
     slug: "fema-oahu-flood-zone-maps-2026",
-    title: "FEMA's New Oahu Flood Zone Maps Take Effect June 10: What Every Hawaii Buyer and Homeowner Needs to Know",
-    excerpt: "On June 10, 2026, FEMA's updated Flood Insurance Rate Maps take effect for Oahu, placing over 3,400 properties into high-risk flood zones for the first time. Here is exactly how this impacts your mortgage, your monthly payment, and what you need to do right now.",
+    title: "FEMA's Oahu Flood Zone Maps Changed on June 10, 2026: What Hawaii Buyers and Homeowners Need to Know",
+    excerpt: "FEMA's updated Flood Insurance Rate Maps for Oahu took effect June 10, 2026 and placed roughly 3,500 parcels into high-risk flood zones for the first time. Here is how that affects your mortgage and monthly payment, how to check a property, and how the Newly Mapped discount works before its June 10, 2027 deadline.",
     category: "Hawaii Specific",
     readTime: "6 min read",
     date: "2026-04-13",
-    lastUpdated: "April 2026",
+    lastUpdated: "2026-12-11",
     featured: true,
     image: "/images/heroes/fema-oahu-flood-zone-maps-2026.webp",
-    content: `# FEMA's New Oahu Flood Zone Maps Take Effect June 10: What Every Hawaii Buyer and Homeowner Needs to Know
+    content: `*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise](/zero-down-in-paradise) · Updated December 11, 2026*
 
-If you are buying a home on Oahu right now, or if you already own one near a stream or canal, you need to pay close attention to the calendar.
+# FEMA's Oahu Flood Zone Maps Changed on June 10, 2026: What Hawaii Buyers and Homeowners Need to Know
 
-On **June 10, 2026**, the Federal Emergency Management Agency (FEMA) is officially rolling out its updated Flood Insurance Rate Maps (FIRM) for the City and County of Honolulu. These new maps are redrawing flood zones along nearly 100 miles of Oahu streams.
+FEMA's updated Flood Insurance Rate Maps for the City and County of Honolulu took effect on **June 10, 2026**. The update redrew flood zones along nearly 100 miles of Oahu streams and placed roughly **3,500 parcels** into a Special Flood Hazard Area (SFHA) for the first time. The city's count was 3,492, and later reports ranged up to about 4,000. The city lists Laie, Kaneohe, Waianae and East Honolulu among the most affected areas.
 
-The result? Approximately **3,492 parcels are being placed into a Special Flood Hazard Area (SFHA) for the very first time.**
-
-As a mortgage lender here in Hawaii, I want to make sure buyers under contract and current homeowners are aware of this change before it takes effect — because a shift in flood zone designation has direct, real consequences for your mortgage and your monthly housing costs.
-
-Here is exactly what these new maps mean for your Hawaii mortgage, how to check if your property is affected, and the steps you need to take before the June 10 deadline.
+If you are buying on Oahu, or you own a home near a stream or canal, these are the maps your lender uses today. Here is what they mean for your mortgage, how to check a property, and what to do if a home was newly mapped into a high-risk zone.
 
 ## How Flood Zones Dictate Your Mortgage Requirements
 
-When you take out a mortgage to buy a home, the property serves as the collateral for that loan. Because of this, lenders are required by federal law to ensure that the collateral is protected against catastrophic damage.
+When you take out a mortgage, the property is the collateral for the loan. Federal law requires lenders to make sure that collateral is insured against flood when it sits in a high-risk area.
 
-If your property is located in a low-to-moderate risk flood zone (typically designated as Zone X), flood insurance is entirely optional. However, if FEMA maps your property into a Special Flood Hazard Area (typically Zones A, AE, V, or VE), the rules change completely.
+If a property is in a low-to-moderate risk flood zone (typically Zone X), flood insurance is optional. If FEMA maps it into a Special Flood Hazard Area (typically Zones A, AE, V, or VE), the rules change.
 
-**Any federally backed mortgage — which includes conventional loans (Fannie Mae/Freddie Mac), FHA loans, VA loans, and USDA loans — legally requires you to carry a qualified flood insurance policy if the home sits in an SFHA.**
+**Any federally backed mortgage, which includes conventional loans (Fannie Mae/Freddie Mac), FHA loans, VA loans, and USDA loans, requires a flood insurance policy if the home sits in an SFHA.**
 
-This is not a lender overlay or a bank-specific rule; it is a strict federal mandate. If you are buying a home that is moving into a high-risk zone on June 10, your lender will not be able to clear your loan to close without proof of flood insurance. If you already own a home with a mortgage and your property is newly mapped into an SFHA, your current loan servicer will require you to purchase a policy.
+This is not a lender overlay or a bank-specific rule. It is a federal requirement. If you are buying a home that is now in a high-risk zone, your lender cannot clear the loan to close without proof of flood insurance.
 
-## The Cost of Waiting: Force-Placed Insurance
+## If You Already Own and Your Home Was Newly Mapped
 
-For current homeowners, the transition to the new maps is where things can get incredibly expensive if you ignore the warnings.
+Loan servicers check their portfolios against new maps. If your home is now in a high-risk zone and you do not have flood insurance, your servicer will send a notice giving you 45 days to obtain a policy.
 
-When the new maps take effect on June 10, loan servicers will run portfolio checks. If your home is now in a high-risk zone and you do not have flood insurance, your servicer will send you a notice giving you 45 days to obtain a policy.
+If you do not buy your own policy within those 45 days, the servicer can buy one for you and add the premium to your monthly mortgage payment. This is called **force-placed insurance**. A force-placed policy usually costs more than one you buy yourself, and it typically protects only the lender's interest in the structure, not your belongings. If you received a notice, call an insurance agent before the 45 days run out.
 
-If you fail to secure your own flood insurance within that 45-day window, the lender will automatically purchase a policy on your behalf and add the premium to your monthly mortgage payment. This is known as **force-placed insurance**.
+## How to Check an Oahu Property
 
-You want to avoid force-placed insurance at all costs. These policies are notoriously expensive — often double or triple the cost of a policy you could secure on your own — and they typically only protect the lender's financial interest in the structure, offering zero coverage for your personal belongings inside the home.
+You do not need to wait for a letter. It takes a minute to look up an address:
 
-## How to Check Your Oahu Property's Status
+- The City and County of Honolulu's **Resilient Oahu** pages at [resilientoahu.org/firm-update](https://resilientoahu.org/firm-update) and [resilientoahu.org/getfloodready](https://www.resilientoahu.org/getfloodready) show the maps now in effect and explain what changed.
+- The [FEMA Flood Map Service Center](https://msc.fema.gov) is the national repository of official flood maps.
 
-You do not need to wait for a letter in the mail to find out if your property is affected. The City and County of Honolulu has made it incredibly easy to check your status right now.
+## The Newly Mapped Discount: The Window Closes June 10, 2027
 
-I highly recommend visiting the **Resilient Oahu** website at [resilientoahu.org/getfloodready](https://www.resilientoahu.org/getfloodready). They have built an interactive map with a side-by-side slider tool. You simply type in your property address, and you can slide back and forth between the *current* flood zone map and the *new* map taking effect on June 10. It takes less than thirty seconds to see if your designation is changing.
+If your primary residence moved from a low-or-moderate-risk zone into a high-risk zone, the National Flood Insurance Program (NFIP) offers a **Newly Mapped discount**. For the Oahu map change, FEMA's flyer, which the Hawaii Insurance Commissioner attached to Memorandum 2026-3A, lists the discount as 70% on the first $35,000 of building coverage and the first $10,000 of contents coverage.
 
-You can also verify the official data through the national repository at the [FEMA Flood Map Service Center](https://msc.fema.gov).
+Timing matters. To get the discount, the policy generally has to be purchased within 12 months of the maps' effective date, which means by **June 10, 2027**, or within 45 days of a lender's notice if that notice comes within 24 months of the effective date. After the first year, the premium steps up toward the full-risk rate, and FEMA limits most annual increases to 18%. The discount applies to NFIP policies, not private flood policies. (The older Preferred Risk Policy that some guides still mention is no longer offered.)
 
-## The "Newly Mapped" Discount and the 30-Day Rule
+Two more things to ask your insurance agent:
 
-If you discover that your property is moving into a high-risk flood zone, do not panic, but do act quickly. FEMA offers a financial cushion for homeowners caught in this exact situation, but timing is everything.
-
-Through the National Flood Insurance Program (NFIP), FEMA offers a **"Newly Mapped" discount**. If your property is newly identified as being in a high-risk area, you can secure a policy at a lower Preferred Risk Policy rate for the first 12 months. After the first year, the premium will gradually increase each year until it reaches the full risk rate, giving you time to adjust your budget rather than hitting you with a massive bill all at once.
-
-However, there is a massive catch that many buyers and homeowners miss: **The NFIP has a standard 30-day waiting period before a new flood insurance policy takes effect.**
-
-If you wait until late May to buy your policy, it will not be active by the June 10 deadline. This could delay your closing if you are buying a home, or trigger that dreaded 45-day force-placement clock if you already own one. The time to call your insurance agent and lock in your policy is right now.
+- **The waiting period.** The standard NFIP waiting period before a new policy takes effect is 30 days. There are exceptions, including coverage bought in connection with a mortgage closing, so ask which waiting period applies to you.
+- **Whether the NFIP is writing new policies.** The program can sell new policies only while Congress has it authorized. When this article was updated, the authorization ran through December 11, 2026, and an extension was pending in Congress. If you have a closing date, ask your agent about the program's status and about private flood coverage as a backup.
 
 ## What This Means for Hawaii Homebuyers
 
-If you are currently shopping for a home on Oahu, these new maps need to be factored into your budget immediately.
+When we calculate your debt-to-income (DTI) ratio, we include the monthly cost of property taxes, homeowners insurance, and, where it is required, flood insurance. A flood premium raises the payment you have to qualify for, and in Hawaii's price range that can change which home fits.
 
-When we calculate your debt-to-income (DTI) ratio to determine how much home you can afford, we have to include the estimated monthly cost of your property taxes, homeowners insurance, and, if applicable, flood insurance.
+Before you make an offer, look up the address. If the home is in a Special Flood Hazard Area, get a flood insurance quote during your inspection period and send it to your lender, so your payment and your approval reflect it. Do not rely on what the seller paid or on an older listing: a home that was newly mapped in June 2026 may never have carried flood insurance before.
 
-A new flood insurance premium can easily add several hundred dollars to your monthly housing expense. In Hawaii's high-priced real estate market, that extra monthly cost could be the difference between qualifying for your dream home and having your loan denied.
+## Frequently Asked Questions
 
-Before you make an offer on a property, check the Resilient Oahu map. If the home is moving into a flood zone, talk to your insurance agent to get a premium quote, and then call me so we can run the numbers and ensure you still comfortably qualify for the mortgage.
+**When did FEMA's new Oahu flood maps take effect?**
+June 10, 2026. FEMA issued its Letter of Final Determination on December 10, 2025, and the revised Flood Insurance Rate Maps for the City and County of Honolulu became effective six months later. The update covers stream flooding along nearly 100 miles of Oahu streams and added roughly 3,500 parcels to Special Flood Hazard Areas.
 
-## Let's Navigate This Together
+**Do I need flood insurance if my Oahu home is in a flood zone?**
+If the home is in a Special Flood Hazard Area (typically Zones A, AE, V or VE) and you have a federally backed mortgage, yes. That covers conventional, FHA, VA and USDA loans. In a low-to-moderate risk zone, typically Zone X, flood insurance is optional. If a required policy is not in place, the servicer can force-place one after a 45-day notice.
 
-Navigating flood zones, insurance requirements, and mortgage guidelines can feel overwhelming, especially when the rules are changing mid-stream. But you do not have to figure this out on your own.
+**How do I check whether an Oahu property is in a flood zone?**
+Look up the address on the city's Resilient Oahu pages (resilientoahu.org/firm-update) or the FEMA Flood Map Service Center (msc.fema.gov). Both show the maps that took effect June 10, 2026. Check before you make an offer, because flood insurance counts in your debt-to-income ratio.
 
-Whether you are a first-time buyer trying to understand how a flood zone impacts your pre-approval, or a current homeowner looking to refinance before the new maps take effect, I am here to help you run the numbers and make the best financial decision for your family.
+**What is the Newly Mapped discount, and how long do I have to use it?**
+It is an NFIP discount for a primary residence newly mapped into a high-risk zone. For the Oahu change, FEMA lists it as 70% on the first $35,000 of building coverage and the first $10,000 of contents coverage. The policy generally must be bought by June 10, 2027, or within 45 days of a lender's notice. After the first year the premium rises toward the full-risk rate, with most annual increases limited to 18%.
 
-**Ready to see exactly what you qualify for in today's market?** Let's get your pre-approval started.
+---
+
+If you are buying a condo on Oahu, see how insurance affects financing in our guides to [Hawaii's condo insurance crisis](/knowledge-base/hawaii-condo-insurance-crisis) and [HO-6 insurance for condo buyers](/knowledge-base/ho6-insurance-hawaii-condos). For inspections, our [home inspection tips for Hawaii properties](/knowledge-base/home-inspection-tips-hawaii) covers flood zones alongside termites, mold and hurricane readiness. To see what a flood premium does to your payment, use the [mortgage calculator](/calculator). Military buyers can start with [how to buy a house in Hawaii with a VA loan](/knowledge-base/va-loans-hawaii-military).
 
 [**Get Pre-Approved with Jay Miller at CMG Home Loans**](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true)
 
-*Have questions about how these new flood maps affect your specific situation? Contact Jay Miller at RealityCents for personalized, Hawaii-specific mortgage guidance.*
-
-If you are buying a condo on Oahu, understand how the insurance crisis compounds flood risk by reading our guide to [Hawaii's condo insurance crisis](/knowledge-base/hawaii-condo-insurance-crisis) and [what every condo buyer needs to know about HO-6 insurance](/knowledge-base/ho6-insurance-hawaii-condos). For buyers scheduling property inspections, our [home inspection tips for Hawaii properties](/knowledge-base/home-inspection-tips-hawaii) covers flood zone considerations alongside termite, mold, and hurricane assessments.
-
 ---
-*Last Updated: April 2026*`,
+*Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
+
+*Equal Housing Opportunity. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. Flood zones, NFIP rules and discounts change; confirm a property's zone on the official maps and confirm coverage terms with a licensed insurance agent.*
+
+*Last Updated: December 11, 2026*`,
   },
   {
     slug: "income-needed-buy-home-hawaii-2026",
@@ -3347,10 +3348,10 @@ If you are buying a condo on Oahu, understand how the insurance crisis compounds
     category: "First-Time Buyers",
     readTime: "10 min",
     date: "2026-04-26",
-    lastUpdated: "April 2026",
+    lastUpdated: "December 2026",
     featured: true,
     image: "/images/heroes/income-needed-buy-home-hawaii-2026.webp",
-    content: `If you spend any time on r/Hawaii, you have seen the posts. "How are we supposed to live here?" "Who can actually afford to buy?" The frustration is real, and the numbers behind it are sobering. The median single-family home on Oahu hit $1,199,500 in March 2026 — and even condos sit around $510,000.
+    content: `If you spend any time on r/Hawaii, you have seen the posts. "How are we supposed to live here?" "Who can actually afford to buy?" The frustration is real, and the numbers behind it are sobering. The median single-family home on Oahu sold for $1,150,000 in October 2026, and the median condo for $499,000, according to the Honolulu Board of REALTORS.
 
 But here is the thing: the question is not really "can anyone afford it?" The question is "what does it actually take?" And once you see the real math — broken down by price point, loan type, and DTI threshold — the picture becomes clearer. Not necessarily easier, but clearer.
 
@@ -3482,7 +3483,7 @@ Some Hawaii employers — particularly in healthcare, education, and government 
 
 Here is what this data shows.
 
-The median household income in Honolulu is roughly $110,000. At the example rate, that means a typical household can qualify for somewhere around a $660,000-$690,000 home with 20% down, conventional financing and no other debt. The median single-family home at $1.2 million is out of reach for most individual households without significant savings, dual high incomes, or military benefits.
+The median household income in Honolulu is roughly $110,000. At the example rate, that means a typical household can qualify for somewhere around a $660,000-$690,000 home with 20% down, conventional financing and no other debt. The median single-family home at about $1.15 million is out of reach for most individual households without significant savings, dual high incomes, or military benefits.
 
 But that does not mean homeownership is impossible. It means you need a strategy:
 
@@ -3492,7 +3493,7 @@ But that does not mean homeownership is impossible. It means you need a strategy
 
 **Reduce other debt first.** Paying off a $500/month car loan before applying is equivalent to earning $14,000 more per year in terms of buying power.
 
-**Consider all islands.** The Big Island and Maui County have lower median prices than Oahu. A $600,000 single-family home is realistic in many neighbor island communities.
+**Consider Hawaii Island.** The Big Island has had much lower median single-family prices than Oahu, and a $600,000 single-family home is realistic in many communities there. Maui and Kauai medians have been at or above Oahu's.
 
 **Use the right tools.** Run your actual numbers through our [Mortgage Calculator](/calculator) or [Military Buying Power Calculator](/military-calculator) before you start shopping. Knowing your real budget prevents heartbreak.
 
@@ -3839,14 +3840,14 @@ For buyers, this means your insurance quote today may be 15-20% higher by your s
 
 ### The FEMA Flood Map Change (June 2026)
 
-This is the sleeper issue that could affect your purchase decision *right now*:
+This is the sleeper issue that can affect your purchase decision:
 
-- Updated FEMA flood maps take effect on Oahu in **June 2026**
-- **3,700 net new parcels** will be added to Special Flood Hazard Areas
-- That's **25% more property owners** who will need flood insurance
+- Updated FEMA flood maps took effect on Oahu on **June 10, 2026**
+- Roughly **3,500 to 4,000 parcels** were added to Special Flood Hazard Areas
+- Those owners need flood insurance if they have a federally backed mortgage
 - Flood insurance is **required** for federally backed mortgages (FHA, VA, conventional with <20% down) in these zones
 
-**The "so what":** If you're buying a property that's being newly mapped into a flood zone, your lender will require flood insurance — typically $1,500-$3,000/year on Oahu. That wasn't in the seller's disclosure because it wasn't required when they bought. Check FEMA's updated maps before making an offer on any property near streams, gulches, or low-lying areas. See our [FEMA flood zone guide](/knowledge-base/fema-oahu-flood-zone-maps-2026) for the full breakdown.
+**The "so what":** If you're buying a property that was newly mapped into a flood zone, your lender will require flood insurance, and the premium counts in your debt-to-income ratio. The seller may never have carried it, because it wasn't required when they bought. Check FEMA's updated maps before making an offer on any property near streams, gulches, or low-lying areas. See our [FEMA flood zone guide](/knowledge-base/fema-oahu-flood-zone-maps-2026) for the full breakdown.
 
 ## Days on Market: The Leverage Signal
 
@@ -3900,7 +3901,7 @@ Any condo listed 30+ days is a negotiation opportunity. Ask for a [seller-funded
 
 ### 4. Check the June 2026 FEMA maps before buying
 
-Properties newly mapped into flood zones will face mandatory flood insurance requirements. This is a cost that wasn't priced into the market yet. It could create buying opportunities (sellers who don't want to deal with it) or hidden costs (if you don't check before closing). Read our [full FEMA flood zone analysis](/knowledge-base/fema-oahu-flood-zone-maps-2026).
+Properties newly mapped into flood zones now face mandatory flood insurance requirements. That cost is not always reflected in the asking price. It could create buying opportunities (sellers who don't want to deal with it) or hidden costs (if you don't check before closing). Read our [full FEMA flood zone analysis](/knowledge-base/fema-oahu-flood-zone-maps-2026).
 
 ### 5. Consider Hawaii County if income is the constraint
 
@@ -4830,16 +4831,16 @@ Whether Hale Kamaʻāina is the right fit or another structure wins at your pric
   {
     slug: "fannie-mae-condo-guidelines-2026-hawaii",
     title: "Fannie Mae's New Condo Lending Rules Are Changing in 2026 — What Hawaii Buyers Need to Know Before They Make an Offer",
-    excerpt: "Starting August 2026, every conventional condo purchase requires a full project review. By January 2027, associations must reserve 15% of their budget — up from 10%. Here is what is changing, what it means for Hawaii buyers, and how to get ahead of it.",
+    excerpt: "Since August 3, 2026, every conventional condo purchase in an established project needs a full project review. From January 4, 2027, associations must reserve 15% of their budget, up from 10%. Here is what changed, what it means for Hawaii buyers, and how to get ahead of it.",
     category: "Hawaii Specific",
     readTime: "10 min",
     date: "2026-05-17",
-    lastUpdated: "May 2026",
+    lastUpdated: "December 2026",
     featured: true,
     image: "/images/heroes/fannie-mae-condo-guidelines-2026-hawaii.webp",
-    content: `Most buyers shopping for a condo in Hawaii right now have no idea that the financing rules are about to change underneath them. Most agents don't either. And by the time the changes take full effect, some buildings that are perfectly financeable today will no longer qualify for a conventional mortgage.
+    content: `Most buyers shopping for a condo in Hawaii have no idea that the financing rules changed underneath them in 2026, and that the last piece arrives January 4, 2027. Many agents don't either. Once the changes are fully in effect, some buildings that were financeable a year ago will no longer qualify for a conventional mortgage.
 
-This is not a distant policy abstraction. Fannie Mae issued Lender Letter LL-2026-03 on March 18, 2026, announcing sweeping changes to how lenders evaluate condominium projects. Freddie Mac issued identical guidance the same day in Bulletin 2026-C. The changes phase in across three dates — some are already in effect, others arrive August 3, 2026, and the final wave hits January 4, 2027.
+This is not a distant policy abstraction. Fannie Mae issued Lender Letter LL-2026-03 on March 18, 2026, announcing sweeping changes to how lenders evaluate condominium projects. Freddie Mac issued identical guidance the same day in Bulletin 2026-C. The changes phase in across several dates: some took effect immediately, the insurance deductible rules became mandatory July 1, 2026, the review changes took effect August 3, 2026, and the final piece, the higher reserve minimum, arrives January 4, 2027.
 
 Here is what is actually changing, why it matters disproportionately in Hawaii, and what you should do about it before you make an offer on a condo.
 
@@ -4851,13 +4852,13 @@ Hawaii has one of the highest concentrations of condominium housing in the Unite
 
 The combination of eliminated limited reviews and higher reserve requirements means that every one of these buildings will now face full financial scrutiny from lenders. Buildings that have been coasting on minimal documentation and thin reserves will be exposed. And when a building loses its ability to be financed conventionally, property values in that building decline — often sharply — because buyers are limited to cash purchases or non-conforming loans with higher rates and larger down payments.
 
-This is not theoretical. It already happened during the condo insurance crisis, when buildings that lost adequate coverage were effectively blacklisted by Fannie Mae. Values in those buildings dropped while neighboring buildings with proper coverage held steady. The same dynamic is about to play out again — this time driven by reserve funding rather than insurance.
+This is not theoretical. It already happened during the condo insurance crisis, when buildings that lost adequate coverage were effectively blacklisted by Fannie Mae. Values in those buildings dropped while neighboring buildings with proper coverage held steady. The same dynamic is playing out again — this time driven by reserve funding rather than insurance.
 
 ## Change #1: No More Limited Reviews (Effective August 3, 2026)
 
-Until now, many condo purchases could proceed with a "limited review" — a streamlined process where the lender verified basic eligibility without digging deeply into the association's finances, reserves, or governance. This was the path of least resistance for most established condo buildings, and it kept transactions moving quickly.
+Until August 2026, many condo purchases could proceed with a "limited review" — a streamlined process where the lender verified basic eligibility without digging deeply into the association's finances, reserves, or governance. This was the path of least resistance for most established condo buildings, and it kept transactions moving quickly.
 
-Starting August 3, 2026, the limited review process is retired entirely. Every conventional condo purchase in an established project must now go through either a Full Review or qualify for a Waiver of Project Review.
+As of August 3, 2026, the limited review process is retired entirely. Every conventional condo purchase in an established project must now go through either a Full Review or qualify for a Waiver of Project Review.
 
 ### What a Full Review Requires
 
@@ -4879,7 +4880,7 @@ What the elimination of limited reviews does change is timing. Getting condo doc
 
 ## Change #2: Reserve Requirement Increases to 15% (Effective January 4, 2027)
 
-Currently, Fannie Mae requires that a condo association allocate at least 10% of its annual budgeted assessment income to replacement reserves. Starting January 4, 2027, that minimum increases to 15%.
+Through January 3, 2027, Fannie Mae requires that a condo association allocate at least 10% of its annual budgeted assessment income to replacement reserves. For loan applications on or after January 4, 2027, that minimum is 15%.
 
 This sounds like a modest 5-percentage-point increase. In practice, it will disqualify a significant number of Hawaii condo buildings from conventional financing overnight.
 
@@ -4922,19 +4923,22 @@ For a complete guide to VA loan condo requirements in Hawaii, see our [VA Loans 
 - Investor concentration limit (50%) retired for established projects
 - Lenders may voluntarily implement all changes early
 
-**August 3, 2026:**
+**Also effective March 18, 2026 (insurance):**
+- Roofs may be insured on an actual-cash-value basis; the rest of the building still needs 100% replacement cost coverage
+- Inflation guard requirement retired
+
+**July 1, 2026 (insurance, in effect):**
+- $50,000 per-unit maximum deductible for master property insurance
+- The borrower must carry an HO-6 policy when the master policy does not cover unit interiors or has a per-unit deductible
+
+**August 3, 2026 (in effect):**
 - Limited Review process fully retired — all loans must use Full Review or Waiver
-- Enhanced reserve study requirements take effect (no more baseline/cash flow method)
+- Enhanced reserve study requirements in effect (no more baseline/cash flow method)
 - Lenders must verify highest recommended reserve allocation in any reserve study used
 
 **January 4, 2027:**
 - Minimum reserve allocation increases from 10% to 15% of annual budgeted income
 - Buildings not meeting 15% must demonstrate compliance via reserve study at highest recommended level
-
-**July 1, 2026 (Insurance):**
-- New $50,000 per-unit maximum deductible for master property insurance
-- 100% replacement cost coverage required (but roofs no longer need replacement cost basis)
-- Inflation guard requirement retired
 
 ## What Buyers Should Do Right Now
 
@@ -4948,7 +4952,7 @@ For a complete guide to VA loan condo requirements in Hawaii, see our [VA Loans 
 
 **5. Verify insurance coverage.** The building needs 100% replacement cost coverage with a deductible no higher than $50,000 per unit. Given Hawaii's ongoing [condo insurance challenges](/knowledge-base/hawaii-condo-insurance-crisis), this is not a given. Ask for the current Certificate of Insurance.
 
-**6. Build in extra time.** If you are buying a condo with conventional financing after August 3, 2026, plan for a longer closing timeline. The full review process requires more documentation and more back-and-forth between your lender and the association's management company.
+**6. Build in extra time.** If you are buying a condo with conventional financing, plan for a longer closing timeline than buyers had before August 3, 2026. The full review process requires more documentation and more back-and-forth between your lender and the association's management company.
 
 **7. Work with a lender who knows Hawaii condos.** Not all lenders have equal experience navigating full project reviews in Hawaii's unique market. A lender who has relationships with local management companies and understands Hawaii-specific issues (cash flow plans, leasehold, insurance challenges) can be the difference between a smooth closing and a failed transaction.
 
@@ -4974,7 +4978,7 @@ Fannie Mae's message is clear: if a condo association is not properly reserving 
 
 For Hawaii — where condos are not a niche product but a primary housing type, where buildings are aging, where insurance costs have already stressed association budgets, and where many boards have relied on cash flow plans to keep dues artificially low — the impact will be outsized compared to the mainland.
 
-The buyers who will navigate this successfully are the ones who do their homework now, before the August and January deadlines arrive. The ones who will get caught are the ones who assume that because a building was financeable last year, it will be financeable next year.
+The buyers who will navigate this successfully are the ones who do their homework now, before the January 4, 2027 reserve change arrives. The ones who will get caught are the ones who assume that because a building was financeable last year, it will be financeable next year.
 
 Do not be in the second group.
 
@@ -5001,7 +5005,7 @@ Check the association's reserves first. Ask what percentage of assessment income
 ---
 *Sources: Fannie Mae Lender Letter LL-2026-03 (March 18, 2026), Freddie Mac Bulletin 2026-C (March 18, 2026), Ekimoto & Morris — Hawaii Condo Law (March 2026), Hirzel Law — Michigan Community Association Law Blog (May 2026), RealManage (2026), Hawaii Revised Statutes §514B-148*
 
-*Last Updated: May 2026*`,
+*Last Updated: December 2026*`,
   },
   {
     slug: "down-payment-myth-hawaii-pmi-vs-appreciation",
