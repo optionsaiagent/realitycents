@@ -5166,7 +5166,7 @@ Whether you are a military buyer looking to use your 0% down VA benefit or a fir
   {
     slug: "adjustable-rate-mortgage-hawaii",
     title: "Why an ARM Isn't a Gamble in Hawaii — It's a Timeline Tool",
-    excerpt: "Many Hawaii buyers are asking about adjustable-rate mortgages. Here's how 5-year and 7-year ARMs work, how the 5/1/5 cap structure limits adjustments, and how a VA 5-year ARM can fit a PCS timeline. All rates shown are examples, not quotes.",
+    excerpt: "Many Hawaii buyers are asking about adjustable-rate mortgages. Here's how 5-year and 7-year ARMs work, how rate caps limit adjustments (2/1/5 on a conventional 5-year ARM, 5/1/5 on a 7-year), and how a VA 5-year ARM can fit a PCS timeline. All rates shown are examples, not quotes.",
     category: "Loan Types",
     readTime: "6 min",
     date: "2026-06-01",
@@ -5197,7 +5197,7 @@ On a $900,000 loan, that half-point difference saves you roughly **$285 a month*
 
 But here is what sets the VA ARM apart from conventional ARMs: the cap structure is more conservative. After the 5-year fixed period ends, the VA ARM can only adjust by a **maximum of 1% per year**, and it can never increase more than **5% over the life of the loan**.
 
-Compare that to a conventional ARM, which can jump by up to 5% at the very first adjustment. The VA ARM's 1% annual cap means your payment increases gradually and predictably, not in a single shock.
+Compare that to conventional ARMs: a 5-year can rise by up to 2% at its first adjustment and then by up to 1% every six months, and a 7-year can rise by up to 5% at its first adjustment. The VA ARM's 1% annual cap means your payment increases gradually and predictably, not in a single shock.
 
 ### The VA ARM Math for a PCS Buyer
 
@@ -5238,11 +5238,13 @@ Example rates used in this article (illustration only, not a quote or today's pr
 
 ### The Cap Structure: What Limits How High Your Rate Can Go
 
-Most conventional ARMs today use a **5/1/5 cap structure**:
+Caps are written as three numbers: initial / periodic / lifetime. The standard conventional ARMs that lenders sell to Fannie Mae and Freddie Mac use **2/1/5 caps on a 5-year ARM** and **5/1/5 caps on 7-year and 10-year ARMs**:
 
-- **Initial Cap (5%):** The maximum your rate can increase at the very first adjustment after the fixed period ends. This is the number that surprises most buyers.
+- **Initial Cap (2% on a 5-year ARM, 5% on a 7-year or 10-year):** The maximum your rate can increase at the very first adjustment after the fixed period ends.
 - **Periodic Cap (1%):** The maximum your rate can increase at any subsequent 6-month adjustment.
 - **Lifetime Cap (5%):** The absolute maximum your rate can increase over the entire 30-year life of the loan.
+
+Your own caps are printed in your loan documents. Confirm them with your lender before you choose an ARM, because some loan programs use different caps.
 
 ### The Worst-Case Scenario for a Conventional 5-Year ARM
 
@@ -5251,10 +5253,14 @@ Say you take a 5-year ARM at an example rate of **6.0%**.
 | Period | Rate | Monthly Payment (on $900K loan) | Notes |
 |--------|------|----------------------------------|-------|
 | Years 1 to 5 (fixed) | 6.000% (example) | ~$5,396 | Fixed for years 1 to 5 |
-| Year 6 (worst case, +5%) | 11.000% | ~$8,208 | Initial cap hit |
-| Year 6.5+ | 11.000% | ~$8,208 | Already at lifetime cap |
+| Year 6 (worst case, +2%) | 8.000% | ~$6,464 | Initial cap hit |
+| Year 6.5 (worst case, +1%) | 9.000% | ~$7,021 | Periodic cap |
+| Year 7 (worst case, +1%) | 10.000% | ~$7,590 | Periodic cap |
+| Year 7.5 (worst case, +1%) | 11.000% | ~$8,168 | Lifetime cap reached |
 
-That initial 5% cap is the critical number. If rates spike dramatically between now and year 6, your payment could jump by about $2,800 a month at the first adjustment. This is not a theoretical risk — it is the exact scenario that burned thousands of borrowers during the 2008 financial crisis.
+In the worst case, the payment rises by about $1,070 a month at the first adjustment and by about $2,770 a month within 18 months of it. The six-month adjustments are what make a conventional ARM climb faster than a VA ARM once the fixed period ends.
+
+A 7-year ARM has a different shape. You get two more fixed years, but its first adjustment alone can be the full 5%. On this article's 6.125% example, that worst case would take the payment from about $5,468 to about $8,133 in year 8. Payment shock at adjustment is what hurt many ARM borrowers during the 2008 financial crisis.
 
 This is why **planning matters more with an ARM than with any other loan product**. You need to know your exit before you sign.
 
