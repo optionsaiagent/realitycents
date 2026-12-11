@@ -282,7 +282,7 @@ export default function VALoanBasePage({ data }: { data: BasePageData }) {
             Neighborhoods Near {data.installationName}: Commute, Housing, and Price
           </h2>
           <p className="text-foreground/70 font-body mb-8">
-            These are the areas where I see most {data.branch} families buying near {data.installationName}. Each has trade-offs — here's the honest breakdown:
+            These are the areas where I see most {data.branch} families buying near {data.installationName}. Each has trade-offs — here's the breakdown:
           </p>
 
           <div className="space-y-6">

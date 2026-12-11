@@ -10,8 +10,11 @@ import PageHero from "@/components/PageHero";
 import SEO from "@/components/SEO";
 import ContactActions from "@/components/ContactActions";
 import {
-  HAWAII_COUNTY_CONFORMING_LIMITS_2026,
-  HONOLULU_CONFORMING_LIMIT_2026,
+  HONOLULU_LIMIT_BOTH_YEARS,
+  conformingLimitYear,
+  currentHawaiiCountyConformingLimits,
+  currentHonoluluConformingLimit,
+  type HawaiiCountyId,
   IMAGES,
   LENDER,
   SITE,
@@ -29,15 +32,16 @@ function fmt(n: number): string {
 }
 
 export default function VAEligibilityCalculator() {
-  const [countyId, setCountyId] = useState<(typeof HAWAII_COUNTY_CONFORMING_LIMITS_2026)[number]["id"]>(
+  const [countyId, setCountyId] = useState<HawaiiCountyId>(
     "honolulu"
   );
   const [entitlementInUse, setEntitlementInUse] = useState(0);
-  const [purchasePrice, setPurchasePrice] = useState(HONOLULU_CONFORMING_LIMIT_2026);
+  const [purchasePrice, setPurchasePrice] = useState(() => currentHonoluluConformingLimit());
 
-  const county =
-    HAWAII_COUNTY_CONFORMING_LIMITS_2026.find((c) => c.id === countyId) ??
-    HAWAII_COUNTY_CONFORMING_LIMITS_2026[0];
+  // Limits switch from the 2026 to the 2027 FHFA figures on January 1, 2027.
+  const countyLimits = currentHawaiiCountyConformingLimits();
+  const limitYear = conformingLimitYear();
+  const county = countyLimits.find((c) => c.id === countyId) ?? countyLimits[0];
 
   const result = useMemo(() => {
     const countyLimit = county.limit;
@@ -64,7 +68,7 @@ export default function VAEligibilityCalculator() {
     <Layout>
       <SEO
         title="VA Remaining Eligibility Calculator — Hawaii 2026"
-        description={`Estimate remaining VA $0-down capacity in Hawaii. Honolulu County's 2026 single-family conforming limit is $${HONOLULU_CONFORMING_LIMIT_2026.toLocaleString("en-US")}. Educational tool by Jay Miller, NMLS #657301.`}
+        description={`Estimate remaining VA $0-down capacity in Hawaii. Honolulu County's single-family conforming limit is ${HONOLULU_LIMIT_BOTH_YEARS}. Educational tool by Jay Miller, NMLS #657301.`}
         url="/va-eligibility-calculator"
         keywords="VA remaining eligibility calculator, VA entitlement Hawaii, Honolulu conforming limit 2026, VA remaining entitlement, zero down VA Hawaii"
         schema={[
@@ -84,7 +88,7 @@ export default function VAEligibilityCalculator() {
 
       <PageHero
         title="VA Remaining Eligibility Calculator"
-        subtitle={`Estimate remaining $0-down capacity when entitlement is reduced. Honolulu County 2026 single-family conforming limit: $${HONOLULU_CONFORMING_LIMIT_2026.toLocaleString("en-US")}.`}
+        subtitle={`Estimate remaining $0-down capacity when entitlement is reduced. Honolulu County single-family conforming limit: ${HONOLULU_LIMIT_BOTH_YEARS}.`}
         image={IMAGES.heroZeroDown}
         compact
       />
@@ -100,11 +104,11 @@ export default function VAEligibilityCalculator() {
                 <select
                   value={countyId}
                   onChange={(e) =>
-                    setCountyId(e.target.value as (typeof HAWAII_COUNTY_CONFORMING_LIMITS_2026)[number]["id"])
+                    setCountyId(e.target.value as HawaiiCountyId)
                   }
                   className="w-full px-3 py-2.5 rounded-md border border-border bg-white text-navy text-sm focus:outline-none focus:ring-2 focus:ring-teal/30 focus:border-teal"
                 >
-                  {HAWAII_COUNTY_CONFORMING_LIMITS_2026.map((c) => (
+                  {countyLimits.map((c) => (
                     <option key={c.id} value={c.id}>
                       {c.name} — {fmt(c.limit)}
                     </option>
@@ -236,8 +240,8 @@ export default function VAEligibilityCalculator() {
                 </div>
                 <div className="bg-teal/5 px-6 py-3 border-t border-teal/20">
                   <p className="text-xs text-navy/60 leading-relaxed">
-                    <strong className="text-navy/80">Honolulu County 2026 (1-unit):</strong>{" "}
-                    {fmt(HONOLULU_CONFORMING_LIMIT_2026)}. Full entitlement = no VA loan-limit cap. Jay
+                    <strong className="text-navy/80">Honolulu County {limitYear} (1-unit):</strong>{" "}
+                    {fmt(currentHonoluluConformingLimit())}. Full entitlement = no VA loan-limit cap. Jay
                     Miller, NMLS #{LENDER.nmls}.
                   </p>
                 </div>

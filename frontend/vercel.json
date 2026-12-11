@@ -1,5 +1,5 @@
 {
-  "buildCommand": "node scripts/build-va-condo-data.mjs && node scripts/generate-llms-full.mjs && node scripts/generate-sitemap.mjs && pnpm run build && node scripts/prerender.mjs",
+  "buildCommand": "node scripts/build-va-condo-data.mjs && node scripts/generate-llms-full.mjs && node scripts/generate-sitemap.mjs && pnpm run build && node scripts/prerender.mjs && node scripts/indexnow-submit.mjs",
   "outputDirectory": "dist",
   "trailingSlash": false,
   "cleanUrls": true,

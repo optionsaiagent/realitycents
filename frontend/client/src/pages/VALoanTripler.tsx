@@ -339,8 +339,8 @@ export default function VALoanTripler() {
             <QuarterlyBadge label="Rate-dependent · Q1 2026" />
           </div>
           <p className="text-foreground/70 font-body mb-2">
-            With full entitlement, there is no VA loan limit for a $0-down purchase; how much you can borrow depends on your income, debts, residual income, and lender approval. Honolulu County's 2026 single-family
-            conforming limit of <strong className="text-foreground">$1,249,125</strong> applies
+            With full entitlement, there is no VA loan limit for a $0-down purchase; how much you can borrow depends on your income, debts, residual income, and lender approval. Honolulu County's single-family
+            conforming limit of <strong className="text-foreground">$1,283,100</strong> from January 1, 2027 ($1,249,125 in 2026) applies
             only with reduced entitlement. Here's how BAH maps to realistic scenarios by rank.
           </p>
           <div className="flex items-center gap-2 mb-6">

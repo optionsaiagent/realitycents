@@ -118,7 +118,7 @@ export const STATIC_PAGE_BODIES = {
         <h2>Hawaii Mortgage FAQ</h2>
         <dl>
           <dt>What is the conforming loan limit in Hawaii?</dt>
-          <dd>Hawaii is a high-cost state. For 2026, the conforming loan limit for a single-family home in Honolulu County is $1,249,125 — significantly higher than the national baseline of $832,750.</dd>
+          <dd>Hawaii is a high-cost state. The conforming loan limit for a single-family home in Honolulu County is $1,283,100 from January 1, 2027 ($1,249,125 in 2026) — significantly higher than the national baseline of $855,400 ($832,750 in 2026).</dd>
           <dt>What is the minimum down payment for a home in Hawaii?</dt>
           <dd>VA loans require 0% down. FHA loans require 3.5% down with a 580+ credit score. Conventional loans can go as low as 3% down for first-time buyers.</dd>
           <dt>Can I use a VA loan to buy a condo in Hawaii?</dt>
@@ -274,7 +274,7 @@ export const STATIC_PAGE_BODIES = {
       </section>
       <section>
         <h2>Hawaii Mortgage Considerations</h2>
-        <p>Hawaii has some of the lowest property tax rates in the nation but higher home prices and insurance costs. HOA fees for condos typically range from $400–$1,200/month. The 2026 conforming loan limit for Honolulu County is $1,249,125.</p>
+        <p>Hawaii has some of the lowest property tax rates in the nation but higher home prices and insurance costs. HOA fees for condos typically range from $400–$1,200/month. The conforming loan limit for Honolulu County is $1,283,100 from January 1, 2027 ($1,249,125 in 2026).</p>
       </section>
       ${LICENSE_CALC}
     </main>
@@ -287,10 +287,10 @@ export const STATIC_PAGE_BODIES = {
       <section>
         <h2>Loan Types Compared</h2>
         <ul>
-          <li><strong>Conventional:</strong> 3–20% down, PMI required below 20%, conforming limit $1,249,125 in Hawaii</li>
+          <li><strong>Conventional:</strong> 3–20% down, PMI required below 20%, Honolulu County conforming limit $1,283,100 from January 1, 2027 ($1,249,125 in 2026)</li>
           <li><strong>VA:</strong> 0% down for eligible veterans/military, no PMI, VA funding fee (2.15% first use)</li>
           <li><strong>FHA:</strong> 3.5% down minimum, upfront MIP (1.75%) plus annual MIP (0.55%)</li>
-          <li><strong>Jumbo:</strong> For loans above $1,249,125, typically 10–20% down required</li>
+          <li><strong>Jumbo:</strong> For loans above the conforming limit, typically 10–20% down required</li>
         </ul>
       </section>
       ${LICENSE_CALC}
@@ -346,7 +346,7 @@ export const STATIC_PAGE_BODIES = {
       <section>
         <h2>How Military Income Qualifies</h2>
         <p>VA lenders count multiple income sources for qualification: base pay, BAH (Basic Allowance for Housing), BAS (Basic Allowance for Subsistence), COLA, flight pay, hazardous duty pay, and more. Since BAH and BAS are tax-free, many lenders gross them up by up to 25% for qualification (lender policy, not a VA rule), significantly increasing your buying power.</p>
-        <p>For Honolulu County in 2026, BAH with dependents ranges from $3,663/month (E-5) to $5,001/month (O-6). Combined with base pay and the 25% gross-up, most military families qualify for more home than they expect.</p>
+        <p>For Honolulu County, BAH with dependents ranges from $3,705/month (E-5) to $5,223/month (O-6) from January 1, 2027 ($3,663 to $5,001 in 2026). Combined with base pay and the 25% gross-up, most military families qualify for more home than they expect.</p>
       </section>
       ${LICENSE_CALC}
     </main>
@@ -417,7 +417,7 @@ export const STATIC_PAGE_BODIES = {
       </section>
       <section>
         <h2>Is there a VA loan limit in Hawaii?</h2>
-        <p><strong>With full entitlement, there is no VA loan limit for a $0-down purchase</strong>; how much you can borrow depends on your income, debts, residual income, and lender approval. With reduced entitlement (for example, an existing VA loan still outstanding), county conforming limits apply. For Honolulu County, the 2026 single-family conforming limit referenced in our Veterans Guide is <strong>$1,249,125</strong>; always confirm the current FHFA/VA figures for the county where you are buying.</p>
+        <p><strong>With full entitlement, there is no VA loan limit for a $0-down purchase</strong>; how much you can borrow depends on your income, debts, residual income, and lender approval. With reduced entitlement (for example, an existing VA loan still outstanding), county conforming limits apply. For Honolulu County, the single-family conforming limit is <strong>$1,283,100</strong> from January 1, 2027 ($1,249,125 in 2026); always confirm the current FHFA/VA figures for the county where you are buying.</p>
         <p>If you are unsure how much entitlement you have left, use the <a href="${BASE_URL}/va-eligibility-calculator">VA Remaining Eligibility Calculator</a> and read the entitlement section of the <a href="${BASE_URL}/knowledge-base/va-loans-hawaii-military">Veterans Guide</a>.</p>
       </section>
       <section>
@@ -448,7 +448,7 @@ export const STATIC_PAGE_BODIES = {
       <section>
         <h2>Hawaii VA tools that pair with the book</h2>
         <ul>
-          <li><a href="${BASE_URL}/va-eligibility-calculator">VA Remaining Eligibility Calculator</a> — estimate remaining $0-down capacity using Honolulu County’s 2026 conforming limit of $1,249,125</li>
+          <li><a href="${BASE_URL}/va-eligibility-calculator">VA Remaining Eligibility Calculator</a> — estimate remaining $0-down capacity using Honolulu County’s conforming limit of $1,283,100 from January 1, 2027 ($1,249,125 in 2026)</li>
           <li><a href="${BASE_URL}/military-calculator">Military Buying Power Calculator</a> — BAH, BAS, COLA, and qualifying income framing</li>
           <li><a href="${BASE_URL}/va-approved-condos-oahu">VA Condo Lookup</a> — ${CONDO_BLURB}</li>
           <li><a href="${BASE_URL}/ai">Use these VA calculators inside ChatGPT or Claude</a></li>
@@ -489,7 +489,7 @@ export const STATIC_PAGE_BODIES = {
           <dt>Can I use a VA loan to buy in Hawaii with zero down?</dt>
           <dd>Yes, if you are eligible and have full entitlement, and you meet lender credit, income, and property requirements. There is no PMI on VA loans. Lender maximums for $0-down amounts may still apply.</dd>
           <dt>Is there a VA loan limit in Hawaii?</dt>
-          <dd>With full entitlement, no VA loan limit for $0 down. With reduced entitlement, county conforming limits apply. Honolulu County's 2026 single-family conforming limit is $1,249,125.</dd>
+          <dd>With full entitlement, no VA loan limit for $0 down. With reduced entitlement, county conforming limits apply. Honolulu County's single-family conforming limit is $1,283,100 from January 1, 2027 ($1,249,125 in 2026).</dd>
           <dt>Are Hawaii condos VA-approved?</dt>
           <dd>Not automatically. Many Hawaii condos are VA-approved, but you must verify the specific project before writing an offer. Use RealityCents’ <a href="${BASE_URL}/va-approved-condos-oahu">VA condo lookup</a> and have your lender confirm.</dd>
           <dt>Can VA loans be used on Hawaii leasehold property?</dt>
@@ -520,20 +520,20 @@ export const STATIC_PAGE_BODIES = {
   "/va-eligibility-calculator": `
     <main>
       <h1>VA Remaining Eligibility Calculator — Hawaii 2026</h1>
-      <p>Estimate remaining VA $0-down capacity when entitlement is reduced. Honolulu County’s 2026 single-family conforming limit is <strong>$1,249,125</strong>. Educational tool by Jay Miller, NMLS #657301. Not a commitment to lend.</p>
+      <p>Estimate remaining VA $0-down capacity when entitlement is reduced. Honolulu County’s single-family conforming limit is <strong>$1,283,100</strong> from January 1, 2027 ($1,249,125 in 2026). Educational tool by Jay Miller, NMLS #657301. Not a commitment to lend.</p>
       <section>
         <h2>How remaining entitlement works</h2>
         <p>With full entitlement, there is no VA loan limit for a $0-down purchase; how much you can borrow depends on your income, debts, residual income, and lender approval. With reduced entitlement (for example, a prior VA loan whose entitlement has not been restored), county conforming limits apply.</p>
         <p>Remaining entitlement is estimated as 25% of the county conforming limit minus your VA entitlement in use (based on the original loan amount of any VA loan not yet restored; your Certificate of Eligibility shows the exact figure). Your $0-down capacity is about four times the remaining entitlement. If the purchase price exceeds that capacity, a 25% down payment applies on the difference only.</p>
       </section>
       <section>
-        <h2>2026 Hawaii county conforming limits (1-unit)</h2>
+        <h2>Hawaii county conforming limits (1-unit), 2027 and 2026</h2>
         <ul>
-          <li>Honolulu County (Oahu): $1,249,125</li>
-          <li>Maui County: $1,299,500</li>
-          <li>Kalawao County: $1,299,500</li>
-          <li>Kauai County: $1,249,125</li>
-          <li>Hawaii County (Big Island): $1,249,125</li>
+          <li>Honolulu County (Oahu): $1,283,100 from January 1, 2027 ($1,249,125 in 2026)</li>
+          <li>Maui County: $1,299,500 in both years</li>
+          <li>Kalawao County: $1,299,500 in both years</li>
+          <li>Kauai County: $1,283,100 from January 1, 2027 ($1,249,125 in 2026)</li>
+          <li>Hawaii County (Big Island): $1,283,100 from January 1, 2027 ($1,249,125 in 2026)</li>
         </ul>
         <p>Always confirm current FHFA/VA figures for the county where you are buying. Pair this tool with the <a href="${BASE_URL}/military-calculator">Military Buying Power Calculator</a> and the <a href="${BASE_URL}/zero-down-in-paradise">Zero Down in Paradise</a> playbook.</p>
         <p><a href="${BASE_URL}/ai">Run this VA entitlement calculator in your AI assistant</a></p>
@@ -556,7 +556,7 @@ export const STATIC_PAGE_BODIES = {
       </section>
       <section>
         <h2>Free Download: Conventional vs. FHA vs. VA vs. USDA (Hawaii Agent Cheat Sheet)</h2>
-        <p>A one-page comparison of the four main purchase loan programs for Hawaii real estate agents: minimum down payment, credit score, mortgage insurance and funding fees, 2026 loan limits by county (Honolulu $1,249,125 conforming / $828,000 FHA), condo approval rules, seller-concession caps, appraisal and property condition, and best fit, plus Hawaii-specific agent tips. Figures as of October 2026. <a href="https://realitycents.com/files/guides/loan-comparison-cheat-sheet.pdf">Download the PDF</a>.</p>
+        <p>A one-page comparison of the four main purchase loan programs for Hawaii real estate agents: minimum down payment, credit score, mortgage insurance and funding fees, loan limits by county (Honolulu conforming $1,249,125 in 2026 and $1,283,100 from January 1, 2027; FHA $828,000 in 2026 and 2027), condo approval rules, seller-concession caps, appraisal and property condition, and best fit, plus Hawaii-specific agent tips. Figures as of October 2026. <a href="https://realitycents.com/files/guides/loan-comparison-cheat-sheet.pdf">Download the PDF</a>.</p>
       </section>
       <section>
         <h2>Watch: Build the Equity, Then Use It: The All In One Loan™ for Real Estate Agents</h2>
@@ -670,7 +670,7 @@ export const STATIC_PAGE_BODIES = {
         <p>With a first-lien HELOC that has built-in sweep checking, such as the All In One Loan™, your checking account and mortgage are the same account. Every paycheck immediately reduces the balance that daily interest accrues on. As you pay bills during the month, the balance rises back up — but the surplus you don't spend becomes a permanent principal paydown each month. Because interest is calculated on the average daily balance, even money that sits in the account for two weeks before being spent reduces your interest cost.</p>
       </section>
       <section>
-        <h2>The Honest Math</h2>
+        <h2>The Real Math</h2>
         <p>The strategy only works with positive monthly cash flow. If your monthly surplus is smaller than the monthly interest on your balance, the balance grows instead of shrinking. First-lien HELOC rates often start above 30-year fixed rates, so compare total interest, not rates. A disciplined borrower making the same extra principal payments on a traditional mortgage often comes out ahead. The calculator shows both trajectories so you can see exactly where the crossover is for your numbers.</p>
       </section>
       <section>
@@ -874,14 +874,14 @@ export const STATIC_PAGE_BODIES = {
         <p>Your BAH is designed to cover housing costs. If you rent, 100% of that BAH goes to a landlord and you build zero equity. If you buy with a VA loan ($0 down), your BAH covers the mortgage payment and you build equity through both principal paydown and appreciation. After a 3-year tour, you can keep the home as a rental — Oahu's strong rental market often covers the full mortgage payment.</p>
       </section>
       <section>
-        <h2>2026 BAH Rates — Honolulu County (With Dependents)</h2>
+        <h2>BAH Rates — Honolulu County (With Dependents), 2027 and 2026</h2>
         <ul>
-          <li>E-5: $3,663/mo</li>
-          <li>E-6: $3,912/mo</li>
-          <li>E-7: $4,098/mo</li>
-          <li>O-3: $4,428/mo</li>
-          <li>O-4: $4,737/mo</li>
-          <li>O-5: $4,959/mo</li>
+          <li>E-5: $3,705/mo in 2027 ($3,663 in 2026)</li>
+          <li>E-6: $4,032/mo in 2027 ($3,912 in 2026)</li>
+          <li>E-7: $4,212/mo in 2027 ($4,098 in 2026)</li>
+          <li>O-3: $4,530/mo in 2027 ($4,428 in 2026)</li>
+          <li>O-4: $4,908/mo in 2027 ($4,737 in 2026)</li>
+          <li>O-5: $5,178/mo in 2027 ($4,959 in 2026)</li>
         </ul>
       </section>
       ${LICENSE_CALC}
@@ -1032,7 +1032,7 @@ const VA_BASES = {
     neighborhoods: ["Mililani (10–12 min, $400K–$1.8M)", "Wahiawa (5–10 min, $600K–$900K)", "Royal Kunia (~15 min, $750K–$1.1M)", "Waikele/Waipahu (15–20 min, $400K–$1.4M)", "Kapolei (20–30 min, $400K–$1.2M)"],
     faqs: [
       { q: "Can I use my VA loan for a 3-year tour at Schofield?", a: "Yes. VA requires you to occupy the home as your primary residence for 12 months. After occupancy is met, you can rent it when you PCS out." },
-      { q: "Is there a VA loan limit for Oahu in 2026?", a: "With full entitlement, there is no VA loan limit; how much you can borrow with $0 down depends on your income, debts, residual income, and lender approval. The $1,249,125 conforming loan limit only matters if you have reduced entitlement." },
+      { q: "Is there a VA loan limit for Oahu in 2026?", a: "With full entitlement, there is no VA loan limit; how much you can borrow with $0 down depends on your income, debts, residual income, and lender approval. The county conforming loan limit ($1,283,100 from January 1, 2027 ($1,249,125 in 2026) in Honolulu County) only matters if you have reduced entitlement." },
       { q: "Should I buy a house or a condo near Schofield?", a: "Depends on your rank and family size. E-5 and below often find condos/townhomes more realistic in the $400K–$800K range. E-6+ can stretch into single-family homes." },
     ],
   },
@@ -1103,11 +1103,11 @@ for (const [route, data] of Object.entries(VA_BASES)) {
         </ul>
       </section>
       <section>
-        <h2>2026 BAH Rates — Honolulu County (With Dependents)</h2>
+        <h2>BAH Rates — Honolulu County (With Dependents), 2027 and 2026</h2>
         <p>All Oahu military receive the same Honolulu County BAH rates regardless of installation:</p>
         <ul>
-          <li>E-5: $3,663/mo | E-6: $3,912/mo | E-7: $4,098/mo</li>
-          <li>O-1: $3,702/mo | O-3: $4,428/mo | O-5: $4,959/mo</li>
+          <li>2027 (from January 1): E-5 $3,705/mo | E-6 $4,032/mo | E-7 $4,212/mo | O-1 $3,750/mo | O-3 $4,530/mo | O-5 $5,178/mo</li>
+          <li>2026: E-5 $3,663/mo | E-6 $3,912/mo | E-7 $4,098/mo | O-1 $3,702/mo | O-3 $4,428/mo | O-5 $4,959/mo</li>
         </ul>
         <p>With VA's $0 down payment and tax-free BAH (which many lenders gross up by up to 25%), most service members qualify for more home than they expect.</p>
       </section>

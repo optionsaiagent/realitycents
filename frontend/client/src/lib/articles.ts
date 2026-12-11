@@ -6,6 +6,8 @@
 // would be published as source text. Keep FHA in sync with HONOLULU_FHA_LIMIT_2026
 // (lib/constants.ts, $828,000). Other HUD CY2026 1-unit limits: Maui and Kalawao
 // $1,299,500, Kauai $1,110,900, Hawaii County $586,500. National floor $541,287.
+// HUD CY2027 (lookup run 2026-12-10): Honolulu $828,000 and Maui/Kalawao $1,299,500 unchanged,
+// Kauai $1,121,250, Hawaii County $638,250, national floor $556,010, ceiling $1,283,100.
 // Keep BAH in sync with militaryPayData.getBAH. E-1..E-3 match E-4, so "E-4 and below" is accurate.
 
 export interface Article {
@@ -66,14 +68,14 @@ The reason most people sell anyway is qualifying: carrying two full payments rar
 
 Your VA entitlement is the amount the VA guarantees to the lender. With **full entitlement** — no VA loan currently open — there is no VA loan limit: you can buy at any price a lender approves with no down payment. The moment a VA loan is open, you have **reduced entitlement**, and the county conforming limit comes back into play. The VA guarantees 25% of that limit; what you have left after your first loan is your **remaining entitlement**, and four times that figure is your $0-down ceiling on the next home.
 
-| County | 2026 conforming limit | VA maximum guaranty (25%) |
-|---|---|---|
-| Honolulu (Oahu) | $1,249,125 | $312,281 |
-| Maui and Kalawao | $1,299,500 | $324,875 |
-| Kauai | $1,007,250 | $251,813 |
-| Hawaii (Big Island) | $862,500 | $215,625 |
+| County | 2026 conforming limit | 2027 conforming limit | VA maximum guaranty (25%), 2026 / 2027 |
+|---|---|---|---|
+| Honolulu (Oahu) | $1,249,125 | $1,283,100 | $312,281 / $320,775 |
+| Kauai | $1,249,125 | $1,283,100 | $312,281 / $320,775 |
+| Hawaii (Big Island) | $1,249,125 | $1,283,100 | $312,281 / $320,775 |
+| Maui and Kalawao | $1,299,500 | $1,299,500 | $324,875 / $324,875 |
 
-*FHFA 2026 limits; they reset each January. The [VA Remaining Eligibility Calculator](/va-eligibility-calculator) runs this math for each county.*
+*FHFA limits; the 2027 figures take effect January 1, 2027. The [VA Remaining Eligibility Calculator](/va-eligibility-calculator) runs this math for each county.*
 
 ### A Hawaii example
 
@@ -254,7 +256,7 @@ For non-VA buyers, Hawaii offers assistance programs that can meaningfully lower
 
 **HHFDC Hale Kamaʻaina Mortgage Program:** Relaunched in December 2025 by the Hawaii Housing Finance and Development Corporation (this is the old Hula Mae program, revived after 12 years dormant), Hale Kamaʻaina's headline benefit is a **below-market 30-year fixed rate**. Rates are set by HHFDC and change over time. See [HHFDC](https://dbedt.hawaii.gov/hhfdc/) for current program terms.
 
-An honest note on its down payment assistance option: under the program's current rules, the DPA loan requires the buyer to contribute 5% down from their own funds — so today, Hale Kamaʻaina is primarily a *payment-lowering* tool rather than a *cash-eliminating* tool. Legislation has been proposed to reduce the buyer contribution requirement, so this may improve. Even without the DPA, a rate more than a point below market can cut hundreds of dollars off your monthly payment — which often matters more than the down payment itself.
+A note on its down payment assistance option: under the program's current rules, the DPA loan requires the buyer to contribute 5% down from their own funds — so today, Hale Kamaʻaina is primarily a *payment-lowering* tool rather than a *cash-eliminating* tool. Legislation has been proposed to reduce the buyer contribution requirement, so this may improve. Even without the DPA, a rate more than a point below market can cut hundreds of dollars off your monthly payment — which often matters more than the down payment itself.
 
 Eligibility basics: first-time buyers (generally, no home ownership in the past three years, with exceptions for targeted census tracts), Hawaii residents, owner-occupants, income limits that vary by household size — larger households can earn well into six figures and still qualify. Details and participating lenders at HHFDC's program page.
 
@@ -339,7 +341,7 @@ Zero down doesn't mean zero cost. It means the costs are structured differently.
 
 **Less equity cushion.** If the market dips, a zero-down buyer is underwater faster than someone who put 20% down. In Hawaii's historically appreciating market this has rarely been a long-term problem, but it's a real short-term risk if you might need to sell within 2–3 years.
 
-**The honest assessment:** for most Hawaii buyers, the alternative to buying with zero down isn't buying with 20% down — it's not buying at all and continuing to rent while prices appreciate. Every year you spend saving toward a bigger down payment is a year the target can move further away.
+**The plain assessment:** for most Hawaii buyers, the alternative to buying with zero down isn't buying with 20% down — it's not buying at all and continuing to rent while prices appreciate. Every year you spend saving toward a bigger down payment is a year the target can move further away.
 
 ---
 
@@ -481,7 +483,7 @@ In a traditional setup, that $5,000 surplus sits in checking earning almost noth
 
 In the sweep structure, the entire $12,000 suppresses the balance the day it arrives. The $7,000 in expenses draws it partially back up. The $5,000 surplus stays swept against principal, month after month, compounding the effect.
 
-For a borrower who maintains that discipline, depending on income, spending, balance, and rates, this structure can shorten the payoff timeline; it can also cost more if rates rise or surplus shrinks. Actual results depend entirely on your income, spending, balance, and rate environment. The only honest way to evaluate it is a side-by-side simulation of your numbers against a traditional mortgage — comparing total interest paid and payoff date, not note rates.
+For a borrower who maintains that discipline, depending on income, spending, balance, and rates, this structure can shorten the payoff timeline; it can also cost more if rates rise or surplus shrinks. Actual results depend entirely on your income, spending, balance, and rate environment. The only reliable way to evaluate it is a side-by-side simulation of your numbers against a traditional mortgage — comparing total interest paid and payoff date, not note rates.
 
 ---
 
@@ -497,7 +499,7 @@ In Hawaii's high-cost environment, having accessible capital without selling or 
 
 ---
 
-## The Rate Trade-Off: Let's Be Honest About It
+## The Rate Trade-Off, Stated Plainly
 
 If this structure can lower interest, why doesn't everyone use it? Because you have to clear a psychological hurdle: the rate.
 
@@ -581,7 +583,7 @@ Ask a licensed loan officer to run a side-by-side simulation using your actual b
   {
     slug: "all-in-one-loan-simulator-example-hawaii",
     title: "Why Haven't You Heard of the All In One Loan™? A $700,000 Condo, Priced at the Worst Rate CMG Offers",
-    excerpt: "A new video runs a $700,000 Oahu condo purchase through CMG's Interactive Comparison Simulator twice — a 30-year fixed at 7.375% against the All In One Loan™ priced at its highest margin, on purpose, as a worst case. The result: paid off in 11.2 years instead of 30, and $556,097.31 less interest. Here's every number, and the honest answer to the three questions people actually ask.",
+    excerpt: "A new video runs a $700,000 Oahu condo purchase through CMG's Interactive Comparison Simulator twice — a 30-year fixed at 7.375% against the All In One Loan™ priced at its highest margin, on purpose, as a worst case. The result: paid off in 11.2 years instead of 30, and $556,097.31 less interest. Here's every number, and the direct answer to the three questions people actually ask.",
     category: "Loan Types",
     readTime: "13 min",
     date: "2026-10-20",
@@ -592,7 +594,7 @@ Ask a licensed loan officer to run a side-by-side simulation using your actual b
 
 *Last Updated: October 2026*
 
-If you've never heard of this loan, you're in good company — most people in the mortgage business haven't either. It's a proprietary CMG product, not something every lender can originate, which is the honest answer to the first question most people ask about it.
+If you've never heard of this loan, you're in good company — most people in the mortgage business haven't either. It's a proprietary CMG product, not something every lender can originate, which is the short answer to the first question most people ask about it.
 
 A new explainer video walks through it using one sample scenario — a $700,000 Oahu condo, 20% down — run twice through CMG's own Interactive Comparison Simulator: once as a standard 30-year fixed mortgage, once as the All In One Loan™, priced at the highest margin CMG offers. That second choice is deliberate. The video isn't showing you a best-case sales pitch; it's showing you the floor.
 
@@ -1207,7 +1209,7 @@ Start by getting your finances in order at least 6-12 months before you plan to 
 
 ## Loan Options for First-Time Buyers
 
-**FHA Loans** are popular among first-time Hawaii buyers because they offer lower credit score requirements and down payments as low as 3.5%. The 2026 Honolulu County FHA limit is $828,000 for a one-unit home or condo — below the $1,249,125 conforming limit — so it fits many entry-level condos, not the whole market. Maui and Kalawao are $1,299,500, Kauai is $1,110,900, and Hawaii County is $586,500.
+**FHA Loans** are popular among first-time Hawaii buyers because they offer lower credit score requirements and down payments as low as 3.5%. The Honolulu County FHA limit is $828,000 for a one-unit home or condo in both 2026 and 2027 — below the conforming limit ($1,249,125 in 2026, $1,283,100 from January 1, 2027) — so it fits many entry-level condos, not the whole market. Maui and Kalawao are $1,299,500 in both years; Kauai is $1,110,900 for 2026 and $1,121,250 for 2027; Hawaii County is $586,500 for 2026 and $638,250 for 2027.
 
 **Conventional 97** loans allow just 3% down for first-time buyers with good credit. Combined with PMI that can be removed once you reach 20% equity, this is an attractive option.
 
@@ -1233,11 +1235,25 @@ Starting your homebuying journey in Hawaii requires patience, preparation, and t
 
 ## Next Steps
 
-Explore [down payment assistance programs available in Hawaii](/knowledge-base/down-payment-assistance-hawaii) to reduce your upfront costs. If you have a 401k, learn how [borrowing from your retirement account](/knowledge-base/401k-loan-home-purchase) can help fund your purchase without hurting your mortgage qualification. When you are ready to move forward, our guide to [the mortgage pre-approval process](/knowledge-base/mortgage-pre-approval-process) explains exactly what to expect. And if you are comparing loan options, start with our detailed breakdowns of [FHA loans](/knowledge-base/fha-loans-hawaii-explained) and [conventional loans](/knowledge-base/conventional-loans-hawaii) in Hawaii.`,
+Explore [down payment assistance programs available in Hawaii](/knowledge-base/down-payment-assistance-hawaii) to reduce your upfront costs. If you have a 401k, learn how [borrowing from your retirement account](/knowledge-base/401k-loan-home-purchase) can help fund your purchase without hurting your mortgage qualification. When you are ready to move forward, our guide to [the mortgage pre-approval process](/knowledge-base/mortgage-pre-approval-process) explains exactly what to expect. And if you are comparing loan options, start with our detailed breakdowns of [FHA loans](/knowledge-base/fha-loans-hawaii-explained) and [conventional loans](/knowledge-base/conventional-loans-hawaii) in Hawaii.
+
+## Frequently Asked Questions
+
+**What is the first step to buying your first home in Hawaii?**
+Getting pre-approved for a mortgage is the first step. A pre-approval sets your budget and shows sellers you are a serious, qualified buyer, which can give you an edge in multiple-offer situations. Gather two years of tax returns, recent pay stubs, two months of bank statements and employment verification before you start. The pre-approval process typically takes 1 to 3 business days.
+
+**How much down payment does a first-time homebuyer need in Hawaii?**
+Many first-time buyer programs allow 3% to 5% down. On a $600,000 home that is $18,000 to $30,000, compared with $120,000 at 20% down. FHA loans allow 3.5% down, Conventional 97 loans allow 3% down for first-time buyers with good credit, and eligible veterans with full VA entitlement can buy with $0 down, subject to lender approval. Plan for closing costs of 2% to 5% as well.
+
+**What credit score do I need to buy a house in Hawaii?**
+Aim for a credit score of 680 or higher for the most favorable conventional loan pricing. FHA loans may accept scores as low as 580 with a 3.5% down payment. Most lenders also prefer a debt-to-income ratio of 43% or lower, which you calculate by dividing your total monthly debt payments by your gross monthly income. Review your credit reports from all three bureaus and dispute any errors.
+
+**What is the FHA loan limit in Honolulu?**
+The FHA loan limit for Honolulu County is $828,000 for a one-unit home or condo in both 2026 and 2027. That is below the conforming loan limit, which is $1,249,125 for 2026 and $1,283,100 from January 1, 2027. FHA financing fits many entry-level Oahu condos but not the whole market, and it is popular with first-time buyers because of its lower credit score requirements.`,
   },
   {
     slug: "va-loans-hawaii-military",
-    title: "VA Loans in Hawaii (2026): How to Buy a House With $0 Down",
+    title: "VA Loans in Hawaii: How to Buy a House With $0 Down (Updated for 2027 Limits and BAH)",
     excerpt: "How to buy a house in Hawaii with a VA loan and $0 down if you have full entitlement and qualify: the steps, the Hawaii costs to budget, the 2026 funding fee, county loan limits, BAH, condo approval, and why to skip leasehold, for Oahu, Maui, Kauai, and the Big Island, from a Honolulu VA lender and Army veteran.",
     category: "VA Loans",
     readTime: "12 min",
@@ -1322,7 +1338,7 @@ Only with reduced entitlement. FHFA's single-family conforming limits from Janua
 
 ## Does BAH count as income?
 
-Yes. Basic Allowance for Housing counts when documented on your LES and expected to continue, and because it is tax-free most lenders gross it up — commonly by up to 25%. Honolulu County's 2026 BAH with dependents runs from $3,333 (E-4 and below) to $4,959 (O-5); BAS and Hawaii COLA count too. Build your full income stack in the [Military Buying Power Calculator](/military-calculator), and read [does BAH count for a VA loan in Hawaii?](/knowledge-base/does-bah-count-va-loan-hawaii) for how lenders treat each line.
+Yes. Basic Allowance for Housing counts when documented on your LES and expected to continue, and because it is tax-free most lenders gross it up — commonly by up to 25%. Honolulu County's BAH with dependents runs from $3,423 (E-4 and below) to $5,178 (O-5) from January 1, 2027 ($3,333 to $4,959 in 2026); BAS and Hawaii COLA count too. Build your full income stack in the [Military Buying Power Calculator](/military-calculator), and read [does BAH count for a VA loan in Hawaii?](/knowledge-base/does-bah-count-va-loan-hawaii) for how lenders treat each line.
 
 ## Can you use a VA loan on a Hawaii condo?
 
@@ -1406,7 +1422,7 @@ The Federal Housing Administration insures FHA loans, which are originated by ap
 
 ## Hawaii FHA Loan Limits (2026)
 
-FHA loan limits are set by county, not at one statewide ceiling. For 2026, the single-family FHA loan limit for Honolulu County is **$828,000** — below the **$1,249,125** conforming limit and below the national high-cost FHA ceiling of $1,249,125. Honolulu is still above the national floor of $541,287. From the same HUD CY2026 forward limits, Maui and Kalawao are $1,299,500, Kauai is $1,110,900, and Hawaii County is $586,500. The Hawaii/Alaska special-exception ceiling is $1,873,625 (HUD ML 2025-23), which is why Maui and Kalawao can sit above the national high-cost ceiling. A Honolulu condo uses that same 1-unit limit of $828,000. With 3.5% down, an FHA purchase in Honolulu tops out around $858,000; above that, buyers need conventional, VA, or jumbo financing.
+FHA loan limits are set by county, not at one statewide ceiling. For 2026, the single-family FHA loan limit for Honolulu County is **$828,000** — below the **$1,249,125** conforming limit and below the national high-cost FHA ceiling of $1,249,125. (FHFA's conforming limit for Honolulu County rises to $1,283,100 on January 1, 2027.) Honolulu is still above the national floor of $541,287. From the same HUD CY2026 forward limits, Maui and Kalawao are $1,299,500, Kauai is $1,110,900, and Hawaii County is $586,500. HUD's CY2027 limits, which apply to FHA case numbers assigned on or after January 1, 2027, keep Honolulu at $828,000 and Maui and Kalawao at $1,299,500, and raise Kauai to $1,121,250 and Hawaii County to $638,250. The national floor rises to $556,010 and the national high-cost ceiling to $1,283,100. The Hawaii/Alaska special-exception ceiling is $1,873,625 (HUD ML 2025-23), which is why Maui and Kalawao can sit above the national high-cost ceiling. A Honolulu condo uses that same 1-unit limit of $828,000. With 3.5% down, an FHA purchase in Honolulu tops out around $858,000; above that, buyers need conventional, VA, or jumbo financing.
 
 Honolulu's $828,000 cap is still well above the FHA floor used in most mainland counties, which matters because even modest Hawaii homes can exceed those standard limits. It does not cover the higher end of the Oahu market.
 
@@ -1452,7 +1468,7 @@ A conventional loan is any mortgage that isn't insured or guaranteed by a govern
 
 ## Conforming vs. Non-Conforming
 
-**Conforming loans** meet the guidelines set by Fannie Mae and Freddie Mac, including loan amount limits. For 2026, the national baseline conforming loan limit is **$832,750** for a single-family home. In Honolulu County, Hawaii, the limit is the Hawaii baseline of **$1,249,125**, 1.5x the national baseline. Maui and Kalawao counties are higher at $1,299,500.
+**Conforming loans** meet the guidelines set by Fannie Mae and Freddie Mac, including loan amount limits. From January 1, 2027, the national baseline conforming loan limit is **$855,400** for a single-family home ($832,750 in 2026). In Honolulu County, Hawaii, the limit is the Hawaii baseline of **$1,283,100**, 1.5x the national baseline ($1,249,125 in 2026). Maui and Kalawao counties are higher at $1,299,500.
 
 **Non-conforming loans** (jumbo loans) exceed these limits and have different qualification requirements. Given Hawaii's property values, many buyers will need jumbo financing, which we cover in a separate article.
 
@@ -1494,7 +1510,7 @@ A jumbo loan is a mortgage that exceeds the conforming loan limits set by the Fe
 
 ## Why Jumbo Loans Matter in Hawaii
 
-For 2026, the conforming loan limit for Honolulu County is **$1,249,125** for a single-family home. Any loan above this amount is classified as a jumbo loan. Even with this elevated limit, many properties — particularly in Honolulu's desirable neighborhoods, Maui's resort areas, and waterfront properties on any island — exceed this threshold. If your purchase price requires a loan above $1,249,125, you'll need jumbo financing.
+The conforming loan limit for Honolulu County is **$1,283,100** for a single-family home from January 1, 2027 ($1,249,125 in 2026). Any loan above this amount is classified as a jumbo loan. Even with this elevated limit, many properties — particularly in Honolulu's desirable neighborhoods, Maui's resort areas, and waterfront properties on any island — exceed this threshold. If your purchase price requires a loan above the limit, you'll need jumbo financing.
 
 ## Qualification Requirements
 
@@ -1512,7 +1528,21 @@ For self-employed buyers or those with complex income, bank statement loans and 
 
 ## Working With the Right Lender
 
-Not all lenders offer competitive jumbo products, and Hawaii's unique property types (leasehold, condo-hotels, agricultural zoning) can complicate jumbo underwriting. Choose a lender with deep experience in Hawaii jumbo lending and access to multiple investor programs.`,
+Not all lenders offer competitive jumbo products, and Hawaii's unique property types (leasehold, condo-hotels, agricultural zoning) can complicate jumbo underwriting. Choose a lender with deep experience in Hawaii jumbo lending and access to multiple investor programs.
+
+## Frequently Asked Questions
+
+**What loan amount counts as a jumbo loan in Hawaii?**
+Any loan above the conforming loan limit is a jumbo loan. For a one-unit home in Honolulu, Kauai and Hawaii counties, that limit is $1,249,125 for 2026 and $1,283,100 from January 1, 2027. In Maui and Kalawao counties it is $1,299,500 in both years. What matters is the loan amount: if your purchase requires a loan above the limit, you need jumbo financing.
+
+**What credit score and down payment do you need for a jumbo loan in Hawaii?**
+Most lenders require a credit score of 700 or above for a jumbo loan, with the most favorable rates typically reserved for 740 and above. A down payment of 10% to 20% is standard, though some programs go as low as 5% for well-qualified borrowers. Lenders also typically expect a debt-to-income ratio of 43% or lower and cash reserves equal to 6 to 12 months of mortgage payments.
+
+**Are jumbo loan rates higher than conforming loan rates?**
+Not necessarily. Jumbo loan rates are often competitive with conforming rates and are sometimes lower. The reason is that jumbo borrowers tend to be lower-risk, with excellent credit, substantial assets and stable income. Not all lenders offer competitive jumbo products, and the most favorable rates are typically reserved for credit scores of 740 and above.
+
+**How can I avoid a jumbo loan when buying a home in Hawaii?**
+One option is a piggyback structure. You combine a conforming first mortgage with a smaller second mortgage, such as a HELOC, so the first loan stays out of jumbo territory. This can sometimes result in better overall terms than a single jumbo loan. It does not work out better in every case, so compare both structures side by side with your lender.`,
   },
   {
     slug: "credit-tips-mortgage-approval",
@@ -1553,7 +1583,21 @@ Sign up for free credit monitoring through your bank or a service like Credit Ka
 
 ## The Bottom Line
 
-Your credit score is a living, breathing number that responds to your financial behavior in real-time. During the homebuying process, treat it like a fragile artifact: protect it, don't disturb it, and consult your lender before making any financial moves that could affect it.`,
+Your credit score is a living, breathing number that responds to your financial behavior in real-time. During the homebuying process, treat it like a fragile artifact: protect it, don't disturb it, and consult your lender before making any financial moves that could affect it.
+
+## Frequently Asked Questions
+
+**Can I buy a car or furniture on credit while I am in escrow on a home in Hawaii?**
+No, wait until after closing. Lenders pull your credit again just before closing, and new debt raises your debt-to-income ratio and can lower your credit score. That combination can disqualify you from the loan you were already approved for, even if you can afford the payment. Hold off on any large purchase on credit from pre-approval until you have the keys.
+
+**Should I open or close a credit card before closing on a house?**
+No, do neither. Opening a new card, including a store card, creates a hard inquiry that lowers your score and changes your credit utilization. Closing an old account reduces your total available credit, which can raise your utilization ratio and shorten your credit history. Keep your accounts exactly as they are from pre-approval through closing.
+
+**Should I pay off old collections before applying for a mortgage?**
+Not without talking to your mortgage lender first. A payment on an old collection updates its last-activity date, which can make the negative item look more recent to scoring models and temporarily lower your score. Your lender can advise on the approach, and sometimes it is better to leave old collections alone until after closing.
+
+**How can I improve my credit score before buying a home in Hawaii?**
+Check your credit reports regularly and dispute any errors or unauthorized accounts through the credit bureaus. Correcting errors is one of the fastest legitimate ways to improve your score. Free credit monitoring through your bank can help you spot problems early. Once you are pre-approved, keep your credit profile stable and ask your lender before any financial move that could affect it.`,
   },
   {
     slug: "down-payment-assistance-hawaii",
@@ -1592,7 +1636,21 @@ Combine programs where allowed — for example, using HHFDC financing with a Hon
 
 The landscape of down payment assistance programs changes regularly. Contact a knowledgeable Hawaii mortgage lender to get current information on available programs and determine which ones you qualify for. Starting this research early gives you the best chance of taking advantage of every available resource.
 
-For additional strategies to fund your purchase, learn how [using gift funds from family members](/knowledge-base/gift-funds-home-purchase) works with different loan types, or explore whether [borrowing from your 401k](/knowledge-base/401k-loan-home-purchase) could help bridge the gap. New to the homebuying process? Start with our [First-Time Homebuyer's Guide to Hawaii](/knowledge-base/first-time-homebuyer-guide-hawaii).`,
+For additional strategies to fund your purchase, learn how [using gift funds from family members](/knowledge-base/gift-funds-home-purchase) works with different loan types, or explore whether [borrowing from your 401k](/knowledge-base/401k-loan-home-purchase) could help bridge the gap. New to the homebuying process? Start with our [First-Time Homebuyer's Guide to Hawaii](/knowledge-base/first-time-homebuyer-guide-hawaii).
+
+## Frequently Asked Questions
+
+**How much down payment assistance can I get in Honolulu?**
+Up to $40,000. The City and County of Honolulu down payment loan program provides eligible applicants a zero-fee, zero-interest loan with a 20-year term. You must be a first-time homebuyer or not have owned a home in the past 3 years, meet income limits, buy a home within the City and County of Honolulu, and complete a homebuyer education course.
+
+**Does Hawaii have a state down payment assistance program?**
+Yes. The Hawaii Housing Finance and Development Corporation, or HHFDC, offers a mortgage program for eligible Hawaii residents with fixed interest rates below conventional market rates and optional down payment assistance in the form of a second mortgage. Income limits are based on area median income, and the program is open to first-time and repeat buyers who meet the income requirements.
+
+**Can I buy a home in Hawaii with no down payment?**
+Yes, if you are eligible for a VA or USDA loan. Both offer 100% financing, meaning no down payment at all. VA loans are available to veterans, active-duty service members and eligible spouses. USDA loans are available for properties in designated rural areas of Hawaii. Other buyers typically need a down payment, which assistance programs or gift funds may help cover.
+
+**Can you combine down payment assistance programs in Hawaii?**
+Yes, where the programs allow it. One example is using HHFDC financing together with a Honolulu down payment loan. Many programs require a homebuyer education course, so complete it early. Because the available programs change regularly, confirm current options and your eligibility with a lender experienced in Hawaii assistance programs before you count on a specific amount.`,
   },
   {
     slug: "gift-funds-home-purchase",
@@ -1637,7 +1695,21 @@ For 2026, the annual gift tax exclusion is **$19,000 per person** (increased fro
 
 Discuss gift funds with your lender early in the process. They can guide you on the specific requirements for your loan type and help ensure the documentation is handled correctly from the start. Proper planning prevents last-minute scrambles that can delay closing.
 
-For other ways to fund your down payment, explore [Hawaii's down payment assistance programs](/knowledge-base/down-payment-assistance-hawaii) or learn about [borrowing from your 401k for a home purchase](/knowledge-base/401k-loan-home-purchase). For a broader overview of the buying process, see our [First-Time Homebuyer's Guide to Hawaii](/knowledge-base/first-time-homebuyer-guide-hawaii).`,
+For other ways to fund your down payment, explore [Hawaii's down payment assistance programs](/knowledge-base/down-payment-assistance-hawaii) or learn about [borrowing from your 401k for a home purchase](/knowledge-base/401k-loan-home-purchase). For a broader overview of the buying process, see our [First-Time Homebuyer's Guide to Hawaii](/knowledge-base/first-time-homebuyer-guide-hawaii).
+
+## Frequently Asked Questions
+
+**Can I use gift money for a down payment on a house in Hawaii?**
+Yes, gift funds are acceptable on most loan types. FHA loans allow a gift to cover 100% of the 3.5% down payment. Conventional loans allow gift funds toward the down payment, and many programs now allow the down payment to be entirely gifted. VA loans require no down payment, so gifts are less commonly needed but can be used for closing costs.
+
+**Who is allowed to give gift funds for a mortgage?**
+It depends on the loan type. For a conventional loan, the gift must come from a family member, domestic partner or fiancé. FHA loans accept gifts from family members, employers, labor unions, close friends with a documented interest, and charitable organizations. VA loans have fewer restrictions on who can give. Do not accept a gift from a source your loan type does not allow.
+
+**What needs to be in a mortgage gift letter?**
+A gift letter must include the donor's name, address and relationship to you, the dollar amount of the gift, a statement that no repayment is expected, the property address, the donor's signature and the date. Your lender will provide a template, and both the donor and the borrower should sign it. Complete the letter before the funds are transferred.
+
+**When should gift funds be deposited before I apply for a mortgage?**
+If possible, at least one full bank statement cycle before you apply. That creates a cleaner paper trail and can simplify underwriting. Use a check or wire transfer, never cash, and do not mix the gift with other large deposits. Lenders typically ask for the donor's statement showing the withdrawal, your statement showing the deposit, and a copy of the check or wire confirmation.`,
   },
   {
     slug: "escrow-process-hawaii",
@@ -1688,54 +1760,92 @@ Your lender will provide a detailed Closing Disclosure at least three business d
 
 ## Tips for a Smooth Escrow
 
-Respond promptly to requests from your escrow officer and lender. Don't make any major financial changes during escrow. Keep all parties informed of any issues or delays. Review all documents carefully before signing. Ask questions — your escrow officer and lender are there to help.`,
+Respond promptly to requests from your escrow officer and lender. Don't make any major financial changes during escrow. Keep all parties informed of any issues or delays. Review all documents carefully before signing. Ask questions — your escrow officer and lender are there to help.
+
+## Frequently Asked Questions
+
+**How long does escrow take in Hawaii?**
+A typical Hawaii escrow runs 30 to 45 days from accepted offer to closing. Escrow opens and your earnest money deposit is delivered in the first few days, inspections generally happen within the first two weeks, and loan processing and the appraisal run through about week three. Final loan approval and closing documents follow, then signing and recording.
+
+**Do you need an attorney to close on a house in Hawaii?**
+No. Hawaii uses licensed escrow companies rather than attorneys for real estate closings. The escrow company is a neutral third party that holds funds, documents and instructions from both buyer and seller until every condition of the purchase contract is met. The escrow officer coordinates the entire closing, including the settlement statement and recording.
+
+**How much are closing costs in Hawaii?**
+Typical closing costs in Hawaii range from 2% to 5% of the purchase price. They include escrow fees, which are split between buyer and seller, plus title insurance, recording fees, transfer taxes, prorated property taxes and lender fees. Your lender provides a Closing Disclosure listing every cost at least three business days before you sign.
+
+**When do you get the keys after signing closing documents in Hawaii?**
+Typically two full business days after signing. In Hawaii, signing and closing do not happen on the same day as they do in many mainland states. The gap allows time for the documents to be recorded with the Bureau of Conveyances. Once recording is complete, funds are disbursed and the keys are transferred to you.`,
   },
   {
     slug: "leasehold-vs-fee-simple-hawaii",
-    title: "Leasehold vs. Fee Simple: Understanding Hawaii Property Ownership",
-    excerpt: "One of Hawaii's most unique real estate concepts explained — the critical differences between leasehold and fee simple ownership.",
+    title: "Leasehold vs. Fee Simple in Hawaii: Should You Buy a Leasehold Condo?",
+    excerpt: "A leasehold condo in Hawaii looks like a bargain because you buy the unit but only rent the land, and the lease has an end date. Leasehold is a very small share of the Oahu market, almost impossible with a VA loan, and hard to finance as the lease runs down. Stick with fee simple.",
     category: "Hawaii Specific",
-    readTime: "6 min",
+    readTime: "4 min",
     date: "2025-12-20",
-    lastUpdated: "March 2026",
+    lastUpdated: "2026-12-10",
     image: "/images/heroes/leasehold-vs-fee-simple-hawaii.webp",
-    content: `If you're buying property in Hawaii, you'll encounter a concept that's rare on the mainland: leasehold ownership. Understanding the difference between leasehold and fee simple is one of the most important aspects of Hawaii real estate education.
+    content: `*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise](/zero-down-in-paradise) · Updated December 10, 2026*
 
-## Fee Simple Ownership
+**Skip it. A leasehold condo in Hawaii looks like a bargain because you are buying the unit but only renting the land under it, and that lease has an end date. Leasehold is a very small share of the Oahu market, it is almost impossible to buy with a VA loan, and financing of any kind gets harder as the lease runs down. Stick with fee simple.**
 
-Fee simple is what most people think of when they think of "owning" property. When you buy a fee simple property, you own both the land and any structures on it, outright and indefinitely. You can sell it, pass it to heirs, or modify it (within zoning laws) as you see fit.
+## What the two terms mean
 
-Fee simple properties in Hawaii are generally more expensive than comparable leasehold properties, but they offer the security and flexibility of complete ownership.
+**Fee simple** is what most people mean by owning a home. You own the unit and your interest in the land under it, with no end date. The large majority of Oahu listings are fee simple.
 
-## Leasehold Ownership
+**Leasehold** means you own the unit for the remaining term of a ground lease and pay lease rent to the landowner, on top of your mortgage, maintenance fees, and property tax. When the lease ends, the unit goes back to the landowner unless the lease is extended or the owners are offered the chance to buy the fee.
 
-Leasehold means you own the building or improvements on the land, but you lease the land itself from a landowner for a specified period. In Hawaii, leasehold terms typically range from 30 to 99 years.
+A listing shows which one you are looking at under land tenure: FS for fee simple, LH for leasehold.
 
-When the lease expires, ownership of the improvements reverts to the landowner unless the lease is renegotiated or the lessee purchases the fee interest (converts to fee simple).
+## Why the price looks so good
 
-## Key Differences
+You will notice these listings because the building is attractive, the location is good, and the price is far below the fee simple condo down the street. The discount is the lease. Every year the remaining term gets shorter, fewer lenders will touch it, and the number of people who can buy it from you later gets smaller. The low price is the market telling you that.
 
-**Cost:** Leasehold properties are typically 20-40% less expensive than comparable fee simple properties. However, you'll pay monthly or annual lease rent to the landowner.
+## Fee simple vs. leasehold at a glance
 
-**Lease Rent:** This is an ongoing cost that can increase over time, sometimes significantly. Lease rent renegotiations can result in dramatic increases, which is a major risk factor.
+| | Fee simple | Leasehold |
+| --- | --- | --- |
+| What you own | The unit and an interest in the land, with no end date | The unit only, until the lease expires |
+| Share of the Oahu market | The large majority | Very small |
+| VA loan | Yes, in a VA-approved condo project | Almost impossible in practice |
+| Other financing | The full range of loan programs | In most cases only a shorter-term conventional fixed loan; typically all cash when fewer than 15 years remain on the lease |
+| Cost of the land | Included in what you bought | Lease rent every month, which can step up |
+| Resale | The normal pool of buyers | A pool that shrinks as the lease gets shorter |
+| At the end | You still own it | The unit goes back to the landowner unless the lease is extended or the fee is sold |
 
-**Financing:** Both fee simple and leasehold properties can be financed, but leasehold properties may have additional requirements. Lenders typically require the lease to extend at least 5-10 years beyond the loan term. As leases get shorter, financing becomes more difficult and expensive.
+## What I tell buyers
 
-**Resale:** Leasehold properties can be harder to sell, especially as the lease term shortens. Buyers may be reluctant to purchase a property with a short remaining lease, and lenders may not finance it.
+When a listing looks too good for the building and the neighborhood, check the land tenure line first. If it says leasehold, my advice is the same almost every time: keep looking, and stay with fee simple. The lower price does not make up for financing that narrows every year and a home that will be hard to sell when it is your turn to move.
 
-## Historical Context
+In most cases on Oahu, a leasehold purchase can only be financed with a shorter-term conventional fixed loan, which means a higher payment than the price suggests. Once fewer than 15 years remain before the lease expires, it is typically an all-cash purchase.
 
-Hawaii's leasehold system has its roots in the state's history of large landholdings by a few estates and trusts. The 1967 Hawaii Land Reform Act allowed lessees to purchase the fee interest in their residential leasehold properties, and subsequent legislation has continued to address leasehold conversion issues.
+## If you are using a VA loan
 
-## Making the Decision
+Plan on fee simple. For a condo, the project also has to be on the VA's approved list, which you can check in the [VA-Approved Condos Oahu directory](/va-approved-condos-oahu). The full picture for military and veteran buyers is in [VA Loans in Hawaii](/knowledge-base/va-loans-hawaii-military) and the [Zero Down in Paradise](/zero-down-in-paradise) hub. To see what a fee simple price means as a monthly payment, use the [Advanced Mortgage Calculator](/advanced-calculator).
 
-Leasehold can be a good option if the remaining lease term is long (50+ years), the lease rent is reasonable and predictable, the price discount compared to fee simple is significant, and you understand and accept the long-term implications.
+## Frequently Asked Questions
 
-Fee simple is generally preferred when you want maximum control and security, you plan to hold the property long-term, you want the simplest financing and resale options, and you can afford the higher purchase price.
+**Why are leasehold condos in Hawaii so cheap?**
+Because you are buying the unit but not the land. The land is leased, the lease has an end date, and you pay lease rent on top of your mortgage and maintenance fees. As the remaining term gets shorter, fewer lenders will finance the unit and fewer buyers can purchase it, so the price is far below a comparable fee simple condo.
 
-## Consult the Experts
+**Can I buy a leasehold condo in Hawaii with a VA loan?**
+In practice, almost never. Leasehold is very rarely workable with VA financing, so VA buyers should plan on fee simple property. For a condo, the project also needs to be on the VA's approved list.
 
-Before purchasing any Hawaii property, especially leasehold, consult with a real estate attorney who specializes in Hawaii property law, a local real estate agent experienced with leasehold transactions, and a mortgage lender who understands leasehold financing requirements.`,
+**Can you get a mortgage on a leasehold property on Oahu?**
+Sometimes, with limits. In most cases a leasehold purchase on Oahu can only be financed with a shorter-term conventional fixed loan. When fewer than 15 years remain before the lease expires, it is typically an all-cash purchase.
+
+**How do I tell whether a Hawaii listing is leasehold or fee simple?**
+Look at the land tenure line on the listing: FS means fee simple and LH means leasehold. If it is leasehold, ask your agent for the lease expiration date and the current lease rent before you spend any more time on it.
+
+**What happens when a leasehold ends?**
+The unit goes back to the landowner unless the lease is extended or the owners are offered the chance to buy the fee. That end date is the reason leasehold units sell at a steep discount and the reason most buyers are better off with fee simple.
+
+---
+*Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
+
+*Equal Housing Opportunity. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. Lease terms and loan program rules vary by property and change over time; review the lease documents and confirm current guidelines before you make an offer.*
+
+*Last Updated: December 10, 2026*`,
   },
   {
     slug: "hoa-considerations-hawaii-condos",
@@ -1784,7 +1894,21 @@ Ask about any pending or recently completed special assessments, and review the 
 
 ## The Bottom Line
 
-A well-managed HOA adds value to your condo investment by maintaining the property and protecting your interests. A poorly managed one can become a financial burden. Do your homework before buying, and don't let a beautiful unit distract you from the financial health of the association behind it.`,
+A well-managed HOA adds value to your condo investment by maintaining the property and protecting your interests. A poorly managed one can become a financial burden. Do your homework before buying, and don't let a beautiful unit distract you from the financial health of the association behind it.
+
+## Frequently Asked Questions
+
+**Do HOA fees affect how much mortgage I can qualify for in Hawaii?**
+Yes. Your lender includes the monthly HOA fee in your debt-to-income calculation, so a $600 monthly fee has the same effect on your qualification as $600 of other monthly debt. Fees for Hawaii condos range from a few hundred dollars to over $1,000 a month for luxury buildings, so build the fee into your budget from the start.
+
+**Why would a lender refuse to finance a condo in Hawaii?**
+A lender can decline a condo loan because of problems with the association itself, since the HOA is reviewed as part of mortgage approval. Examples include more than 15% of units behind on dues, pending litigation, inadequate insurance coverage, a single entity owning too many units, and, for FHA or VA loans, a building that lacks FHA or VA approval.
+
+**What is a special assessment on a Hawaii condo?**
+A special assessment is a one-time charge the HOA levies for unexpected or major expenses that the reserve fund does not cover. In Hawaii these can include building envelope repairs from salt air corrosion, plumbing system replacements and post-storm repairs. Assessments can run into thousands or tens of thousands of dollars, and underfunded reserves make them more likely.
+
+**What HOA documents should I review before buying a condo in Hawaii?**
+Review the Declaration of Condominium Property Regime, the bylaws, recent board meeting minutes, the current operating budget, the reserve study, and any pending or recent special assessments. Look for underfunded reserves, a high share of owners behind on dues, pending lawsuits, and rules on rentals, pets or renovations that you could not live with.`,
   },
   {
     slug: "home-inspection-tips-hawaii",
@@ -1837,7 +1961,21 @@ Properties near the ocean are subject to salt air corrosion, which can affect me
 
 Select a Hawaii-licensed home inspector with experience in the specific type of property you're buying. Ask about their familiarity with Hawaii-specific issues like termites, tropical moisture, and lava zones. A good inspector will not only identify problems but also help you understand which issues are serious and which are normal for Hawaii properties.
 
-For more on how flood zone designations affect your mortgage and insurance costs, read our detailed guide on [FEMA's new Oahu flood zone maps taking effect June 2026](/knowledge-base/fema-oahu-flood-zone-maps-2026).`,
+For more on how flood zone designations affect your mortgage and insurance costs, read our detailed guide on [FEMA's new Oahu flood zone maps taking effect June 2026](/knowledge-base/fema-oahu-flood-zone-maps-2026).
+
+## Frequently Asked Questions
+
+**Do I need a termite inspection when buying a house in Hawaii?**
+Yes. Both drywood and subterranean termites are prevalent in Hawaii, and the damage can be extensive and expensive to repair, so a professional termite inspection is essential for any purchase. The inspection should look for active infestations, past damage and repairs, and treatment history. Ask whether the home has an ongoing termite treatment contract and whether it is transferable.
+
+**What do lava zones mean when buying a home on the Big Island?**
+Big Island properties are categorized into lava zones 1 through 9 based on the likelihood of lava flow. Zone 1 carries the highest risk and Zone 9 the lowest. The zone affects insurance availability and cost as well as property values, so find out which zone a property is in and what that means before you commit to buying it.
+
+**What does a home inspection cover in Hawaii?**
+A general home inspection covers the structure and foundation, roof condition and remaining life, electrical, plumbing, HVAC, windows and doors, and the interior and exterior. In Hawaii, pay extra attention to moisture intrusion and mold: musty odors, visible mold, water stains and poor bathroom ventilation. If mold is suspected, a specialized mold inspection with air quality testing may be warranted.
+
+**What should I check on a home near the ocean in Hawaii?**
+Check for salt air corrosion, wind resistance and flood zone status. Salt air can corrode roofing, railings, structural metal, electrical panels, HVAC equipment and plumbing fixtures. Have the inspector look at the roof's wind resistance, hurricane clips or straps, and window and door impact resistance. Look up the property on the FEMA flood maps, because flood insurance can be a significant added expense.`,
   },
   {
     slug: "mortgage-pre-approval-process",
@@ -1882,7 +2020,21 @@ You can get pre-approved by multiple lenders to compare offers. Credit inquiries
 
 In Hawaii's market, a strong pre-approval letter from a reputable local lender signals to sellers that you're serious, qualified, and ready to close. It's the first concrete step in your homebuying journey and one of the most important.
 
-To understand exactly how lenders will evaluate your income during pre-approval, read our guide on [how lenders calculate income for mortgage qualifying](/knowledge-base/how-lenders-calculate-income). For a broader overview of the buying process, see our [First-Time Homebuyer's Guide to Hawaii](/knowledge-base/first-time-homebuyer-guide-hawaii).`,
+To understand exactly how lenders will evaluate your income during pre-approval, read our guide on [how lenders calculate income for mortgage qualifying](/knowledge-base/how-lenders-calculate-income). For a broader overview of the buying process, see our [First-Time Homebuyer's Guide to Hawaii](/knowledge-base/first-time-homebuyer-guide-hawaii).
+
+## Frequently Asked Questions
+
+**What is the difference between pre-qualification and pre-approval?**
+Pre-qualification is a quick, informal estimate of what you might borrow, based on financial information you report yourself, and it carries little weight with sellers. Pre-approval is a thorough review of your actual financial documents by a lender that results in a conditional commitment to lend a specific amount. In Hawaii's competitive market, sellers want to see a pre-approval.
+
+**What documents do I need for a mortgage pre-approval in Hawaii?**
+You need two years of federal tax returns with all pages and schedules, W-2s or 1099s for the past two years, pay stubs covering at least 30 days, the last two months of bank statements, investment and retirement account statements, and a valid government-issued ID. If you are self-employed, add profit and loss statements and business tax returns.
+
+**How long is a mortgage pre-approval letter good for?**
+Most pre-approval letters are valid for 60 to 90 days. If yours expires before you find a home, your lender can usually update it quickly, as long as your financial situation has not changed significantly. Getting the original pre-approval typically takes 1 to 3 business days, and having your documents ready can speed that up.
+
+**Does getting pre-approved by more than one lender hurt my credit score?**
+Typically no, as long as you shop within a short window. Credit inquiries for mortgage purposes made within a 14 to 45 day window, depending on the scoring model, count as a single inquiry. That means you can get pre-approved by multiple lenders to compare offers without each application counting separately against your score.`,
   },
   {
     slug: "understanding-closing-costs-hawaii",
@@ -1923,7 +2075,21 @@ Your lender is required to provide a Closing Disclosure at least three business 
 
 As a rule of thumb, budget 3-4% of your purchase price for closing costs in addition to your down payment. On a $700,000 home, that's $21,000-$28,000. Having this money set aside — separate from your down payment funds — ensures a smooth closing process.
 
-To understand the full escrow timeline in Hawaii, read our guide to [the escrow process](/knowledge-base/escrow-process-hawaii). If you are exploring ways to reduce your early-year payments, learn about [temporary buydowns](/knowledge-base/temporary-buydown-guide) — a negotiating tool that converts seller concessions into lower payments during the first one to three years.`,
+To understand the full escrow timeline in Hawaii, read our guide to [the escrow process](/knowledge-base/escrow-process-hawaii). If you are exploring ways to reduce your early-year payments, learn about [temporary buydowns](/knowledge-base/temporary-buydown-guide) — a negotiating tool that converts seller concessions into lower payments during the first one to three years.
+
+## Frequently Asked Questions
+
+**How much are closing costs in Hawaii?**
+Closing costs in Hawaii typically range from 2% to 5% of the purchase price, paid in addition to your down payment. A common rule of thumb is to budget 3% to 4%. On a $700,000 home, that works out to $21,000 to $28,000. Keep this money set aside separately from your down payment funds so closing goes smoothly.
+
+**What fees are included in closing costs when you buy a home in Hawaii?**
+Closing costs fall into four groups: lender fees, title and escrow fees, government fees and prepaid items. Lender fees include an origination fee, typically 0.5% to 1% of the loan amount, plus appraisal, credit report, underwriting and processing fees. Title and escrow fees cover the title search, title insurance and escrow. Prepaid items include prorated property taxes, the first year of homeowner's insurance, prorated HOA dues and prepaid interest.
+
+**How can I lower my closing costs on a Hawaii home purchase?**
+You have four main ways to reduce closing costs. Negotiate seller credits, since in some market conditions sellers may agree to pay a portion. Get Loan Estimates from multiple lenders and compare their fees. Ask about lender credits, where you accept a slightly higher interest rate in exchange for the lender covering some costs. Look into closing cost assistance programs offered through HHFDC and other organizations.
+
+**When do I receive the Closing Disclosure before I sign?**
+Your lender must provide the Closing Disclosure at least three business days before your signing date. It details every cost associated with your loan. Review it carefully and compare it with the Loan Estimate you received when you applied. If anything looks different or unclear, ask your lender to explain it before you sign.`,
   },
   {
     slug: "refinancing-hawaii-homeowners",
@@ -1966,11 +2132,25 @@ While cash-out refinancing can be tempting — especially with Hawaii's strong a
 
 ## Getting Started
 
-Contact your current lender and at least two others to compare refinancing offers. Provide the same information to each lender for an apples-to-apples comparison. A good lender will help you analyze whether refinancing truly benefits your specific situation.`,
+Contact your current lender and at least two others to compare refinancing offers. Provide the same information to each lender for an apples-to-apples comparison. A good lender will help you analyze whether refinancing truly benefits your specific situation.
+
+## Frequently Asked Questions
+
+**How much does my rate need to drop before refinancing is worth it?**
+The classic rule of thumb is a rate reduction of at least 0.5 to 0.75 of a percentage point, but the break-even point matters more. Divide your total closing costs by your monthly savings. If refinancing costs $8,000 and saves $200 a month, you break even in 40 months. If you plan to stay longer than that, refinancing likely makes financial sense.
+
+**How much does it cost to refinance a mortgage in Hawaii?**
+Refinancing typically costs 2% to 3% of the loan amount. Because Hawaii property values are high, that can be a substantial sum in absolute dollars, though the potential savings are larger too. Appraisal costs may be higher for unique Hawaii properties, and title insurance rates are based on the loan amount. Compare offers from your current lender and at least two others.
+
+**What is the difference between a rate-and-term, cash-out and streamline refinance?**
+A rate-and-term refinance replaces your mortgage with a new one at a different rate, term or both, usually to lower the payment or pay off the home faster. A cash-out refinance borrows more than you owe and gives you the difference in cash. A streamline refinance, available for FHA and VA loans, uses simplified underwriting and less documentation for borrowers who are current on their loans.
+
+**Is a cash-out refinance a good idea for Hawaii homeowners?**
+Only when the cash improves your financial position. A cash-out refinance lets you borrow more than you owe and take the difference in cash, and Hawaii's appreciation has given many owners significant equity. Suitable uses include high-return home improvements or consolidating high-interest debt. Be cautious about treating your home as an ATM for other spending.`,
   },
   {
     slug: "hawaii-condo-insurance-crisis",
-    title: "Hawaii's Condo Insurance Crisis: What Buyers and Owners Need to Know in 2026",
+    title: "Hawaii's Condo Insurance Crisis: What Buyers and Owners Need to Know",
     excerpt: "Rising premiums, departing insurers, and new state legislation are reshaping the Honolulu condo market. Here's how the insurance crisis affects your mortgage, property value, and buying strategy.",
     category: "Hawaii Specific",
     readTime: "9 min",
@@ -2070,7 +2250,21 @@ For details on your personal unit-owners policy, read our guide to [HO-6 insuran
 
 ## Key Takeaways
 
-Hawaii's condo insurance crisis is a complex, evolving situation driven by global reinsurance costs, climate risk, insurer withdrawals, and deferred building maintenance. The state's legislative response through SB 1044 has created new safety nets and early signs of premium relief are emerging. However, buyers and owners must exercise heightened due diligence — reviewing master policies, understanding HOA financials, verifying lending eligibility, and budgeting for the full spectrum of insurance costs. Working with experienced local professionals who understand these dynamics is more important than ever.`,
+Hawaii's condo insurance crisis is a complex, evolving situation driven by global reinsurance costs, climate risk, insurer withdrawals, and deferred building maintenance. The state's legislative response through SB 1044 has created new safety nets and early signs of premium relief are emerging. However, buyers and owners must exercise heightened due diligence — reviewing master policies, understanding HOA financials, verifying lending eligibility, and budgeting for the full spectrum of insurance costs. Working with experienced local professionals who understand these dynamics is more important than ever.
+
+## Frequently Asked Questions
+
+**Why is condo insurance so expensive in Hawaii?**
+Four factors are driving it. Global reinsurance prices have surged since 2022, and Hawaii's small, isolated market is especially sensitive to them. Insurers repriced risk across the islands after the August 2023 Maui wildfires. Several major carriers reduced their Hawaii exposure or stopped writing new condo master policies. Many older buildings from the 1960s and 1970s have deferred maintenance, which insurers treat as higher risk.
+
+**Can I get a mortgage on a Hawaii condo that does not have full insurance coverage?**
+It may be difficult or impossible with a conventional loan. Fannie Mae and Freddie Mac require the building's master policy to provide 100% replacement cost coverage. When a building falls short, lenders cannot sell those mortgages on the secondary market, so they either stop lending in the building or impose significantly stricter terms. Ask your lender whether the building is approved for conventional, FHA or VA financing.
+
+**What does SB 1044 do for Hawaii condo buildings?**
+SB 1044, enacted July 7, 2025, creates state backstops for condo insurance. It lets the Hawaii Property Insurance Association write non-hurricane property coverage for eligible condo buildings, limited to 60 months per building. It reactivated the Hawaii Hurricane Relief Fund to offer hurricane policies to high-rise condos. It also created a Condominium Loan Program for repairs such as pipe replacement, fire sprinklers and roofing.
+
+**What insurance documents should I review before buying a condo in Hawaii?**
+Request the building's master insurance policy and current Certificate of Insurance before you make an offer, and verify that the building carries 100% replacement cost coverage. Check whether the master policy is bare walls-in or all-in, since that determines how much HO-6 coverage you need. Also review the association's operating budget, reserve study and recent meeting minutes, and ask about pending or recent special assessments.`,
   },
   {
     slug: "how-lenders-calculate-income",
@@ -2195,7 +2389,21 @@ Your qualifying income is determined by documented, stable, and likely-to-contin
 
 If you are planning to buy a home and want to understand exactly how your income will be calculated, I am happy to run the numbers with you. A pre-approval conversation is the fastest way to know where you stand and what steps you can take to maximize your qualifying power.
 
-If you have a 401k, learn how [borrowing from your retirement account](/knowledge-base/401k-loan-home-purchase) can provide down payment funds without counting against your DTI. Military members should also review our [VA Loans in Hawaii guide](/knowledge-base/va-loans-hawaii-military) for details on how BAH and other allowances boost qualifying income.`,
+If you have a 401k, learn how [borrowing from your retirement account](/knowledge-base/401k-loan-home-purchase) can provide down payment funds without counting against your DTI. Military members should also review our [VA Loans in Hawaii guide](/knowledge-base/va-loans-hawaii-military) for details on how BAH and other allowances boost qualifying income.
+
+## Frequently Asked Questions
+
+**How do mortgage lenders calculate income if I am self-employed?**
+Lenders use your taxable income, not your gross revenue. They require personal and business tax returns for the most recent two years and average the net income, adding back non-cash deductions such as depreciation. Most other write-offs reduce your qualifying income. If the second year is lower than the first, expect the lender to use the lower year or ask for an explanation of the decline.
+
+**Does overtime, bonus or commission income count toward a mortgage in Hawaii?**
+Yes, if you have a two-year history of receiving it. Lenders typically average variable income over the most recent 24 months, so $12,000 of overtime one year and $18,000 the next counts as $1,250 a month. They also look at the trend. If the income is declining, the lender may use the lower year or exclude it entirely.
+
+**What debt-to-income ratio do I need to qualify for a mortgage?**
+It depends on the loan type. Conventional guidelines are 28% for housing and 36% for total debt, though automated underwriting may approve total ratios up to 50% with strong compensating factors. FHA guidelines are 31% and 43%, with approvals possible up to 56.99% with compensating factors. VA loans have no strict housing ratio and a 41% guideline for total debt.
+
+**Can I use a second job or part-time income to qualify for a mortgage in Hawaii?**
+Yes, if you can show a two-year history of working the additional job alongside your primary job. The lender needs to see that you have consistently held both positions and that the income is likely to continue. Income from a part-time job you recently started generally cannot be used until you have a 24-month track record, with limited exceptions for work in the same field.`,
   },
   {
     slug: "va-assumable-loans-pros-cons",
@@ -2325,7 +2533,21 @@ For military families PCSing (receiving Permanent Change of Station orders) out 
 
 If you are considering a VA loan assumption — whether as a buyer or seller — I can help you evaluate the numbers, understand the entitlement implications, and navigate the process. This is one of the most complex but potentially rewarding transactions in real estate, and having experienced guidance makes all the difference.
 
-For a broader overview of VA loan benefits in Hawaii, see our [complete VA loans guide](/knowledge-base/va-loans-hawaii-military). If you are purchasing with a new VA loan rather than assuming one, learn whether [your VA funding fee may be tax deductible](/knowledge-base/va-funding-fee-tax-deductible).`,
+For a broader overview of VA loan benefits in Hawaii, see our [complete VA loans guide](/knowledge-base/va-loans-hawaii-military). If you are purchasing with a new VA loan rather than assuming one, learn whether [your VA funding fee may be tax deductible](/knowledge-base/va-funding-fee-tax-deductible).
+
+## Frequently Asked Questions
+
+**Can a non-veteran assume a VA loan in Hawaii?**
+Yes. Both veterans and non-veterans can assume a VA loan, and you do not need to be VA-eligible. You must qualify with the loan's existing servicer, which reviews your income, credit and assets, and the assumption must be approved before closing. You take over the remaining balance, the interest rate and the repayment terms, and you must occupy the home.
+
+**What happens to the seller's VA entitlement when a VA loan is assumed?**
+It depends on who assumes the loan. If the buyer is a VA-eligible veteran with sufficient remaining entitlement, they can substitute their own entitlement and release the seller's. If the buyer is a non-veteran, the seller's entitlement stays tied to the assumed loan until it is paid off in full, which could be decades. Sellers who need their VA benefit again should consider only VA-eligible buyers.
+
+**How much cash do I need to assume a VA loan on Oahu?**
+You need enough to cover the equity gap, which is the difference between the sale price and the remaining loan balance. On a $750,000 sale with a $450,000 VA loan balance, that gap is $300,000. It can come from cash savings, proceeds from another property or a second mortgage, though finding a lender for a second mortgage behind an assumed VA loan can be challenging.
+
+**How long does a VA loan assumption take and what is the funding fee?**
+A VA loan assumption typically takes 60 to 90 days, significantly longer than a standard purchase. The seller requests an assumption package from the loan servicer, the buyer applies and is underwritten, and the assumption is approved before closing. The VA charges a 0.5% funding fee on assumptions, compared with 2.15% on a first-use VA purchase loan with less than 5% down.`,
   },
   {
     slug: "ho6-insurance-hawaii-condos",
@@ -2427,7 +2649,21 @@ Before purchasing a condo, review the building's master policy type, understand 
 
 If you have questions about how insurance costs affect your mortgage qualification or want to discuss the insurance landscape for a specific building you are considering, I am happy to help you work through the details.
 
-For a broader view of the insurance challenges facing Hawaii condos, read our in-depth guide to [Hawaii's condo insurance crisis](/knowledge-base/hawaii-condo-insurance-crisis). And with FEMA updating Oahu's flood maps in 2026, check our article on [the new flood zone designations](/knowledge-base/fema-oahu-flood-zone-maps-2026) to understand how they may affect your building's insurance costs.`,
+For a broader view of the insurance challenges facing Hawaii condos, read our in-depth guide to [Hawaii's condo insurance crisis](/knowledge-base/hawaii-condo-insurance-crisis). And with FEMA updating Oahu's flood maps in 2026, check our article on [the new flood zone designations](/knowledge-base/fema-oahu-flood-zone-maps-2026) to understand how they may affect your building's insurance costs.
+
+## Frequently Asked Questions
+
+**Is HO-6 insurance required to buy a condo in Hawaii?**
+Yes, if you have a mortgage. Lenders require HO-6 insurance as a condition of the loan because the unit is their collateral. They typically require dwelling coverage at least equal to the replacement cost of the unit's interior, the lender named as mortgagee and continuous coverage for the life of the loan. If your policy lapses, the lender will buy force-placed insurance, which costs significantly more and provides minimal coverage.
+
+**What is the difference between a bare walls-in and an all-in master policy?**
+A bare walls-in master policy covers only the building's structure and common areas, so your HO-6 must insure everything from the drywall inward, including flooring, cabinets, fixtures and appliances. An all-in policy also covers the original fixtures and installations, so your HO-6 mainly covers personal property, your own upgrades and liability. The master policy's declarations page shows which type your building has.
+
+**How much loss assessment coverage should a Hawaii condo owner carry?**
+Standard HO-6 policies include only $1,000 of loss assessment coverage, and increasing it to $25,000 to $50,000 or more is strongly recommended in Hawaii. This coverage helps pay your share when the association assesses owners, for example to cover the master policy deductible after a major loss. A building that once carried a $25,000 deductible may now carry $250,000 or even $500,000.
+
+**Is HO-6 insurance included in my monthly mortgage payment?**
+It is if your lender requires an escrow account, which is common for loans with less than 20% down. In that case the premium is collected monthly with your mortgage payment and paid by the servicer when due. Without an escrow account, you pay the insurer directly. Either way, lenders include the HO-6 premium in your housing cost when they calculate your debt-to-income ratio.`,
   },
   {
     slug: "temporary-buydown-guide",
@@ -2555,6 +2791,20 @@ A temporary buydown is one of the most underutilized tools in a buyer's negotiat
 
 If you are purchasing a home in Hawaii and want to understand whether a buydown makes sense for your specific scenario, I can run the numbers with you and help you structure the ask.
 
+## Frequently Asked Questions
+
+**Should I ask for a temporary buydown or a price reduction?**
+A buydown usually does more for your early cash flow, while a price reduction lowers your loan amount and long-term interest cost. In one worked example, a $16,000 price cut on a $700,000 purchase lowered the payment by about $98 a month, while the same credit used for a 2/1 buydown saved about $866 a month in year one and $445 in year two.
+
+**How much does a 2/1 buydown cost and who pays for it?**
+The cost equals the total monthly payment savings over the buydown period, and in most cases the seller or builder pays it as a closing cost concession. In a worked example on a $700,000 30-year loan, the seller credit for a 2/1 buydown came to about $15,732. The funds sit in an escrow account and the servicer draws from it each month.
+
+**How much can a seller contribute toward a buydown in Hawaii?**
+Conventional loan guidelines generally allow seller credits of up to 3% of the purchase price with less than 10% down and up to 6% with 10% or more down. VA loans allow up to 4% in seller concessions, and FHA loans allow up to 6%. Confirm the specific limit for your loan program and down payment with your lender before you write the offer.
+
+**Do I qualify at the buydown rate or the full note rate?**
+You qualify at the full note rate for most loan programs. A temporary buydown does not change the rate on your loan documents. It only subsidizes your payment for the first one to three years, after which the payment returns to the full note rate amount. Know what that full payment will be and make sure it fits comfortably in your budget.
+
 ---
 
 **[→ Calculate Your Buydown Savings](/buydown-calculator)**
@@ -2676,6 +2926,20 @@ Before you fall in love with a property, run the numbers. Confirm the property's
 
 That is exactly where I come in.
 
+## Frequently Asked Questions
+
+**Can I use short-term rental income to qualify for a DSCR loan in Hawaii?**
+Only if the property can legally operate as a short-term rental. Many DSCR programs allow projected short-term rental income or a market rent analysis, but the lender's appraiser verifies zoning and legal use. If the property is not legally zoned for short-term rentals, the lender uses the lower long-term market rent, which can push the ratio below 1.0. Verify zoning and permit status before you make an offer.
+
+**What credit score and down payment do I need for a DSCR loan in Hawaii?**
+Lenders typically look for a minimum credit score of 660 to 680 and a down payment of 20% to 25%. Foreign nationals may need 25% to 30% down. Expect to show 3 to 6 months of PITIA payments in liquid reserves. Guidelines vary by lender, and some accept a DSCR as low as 0.75 with a higher down payment.
+
+**Do DSCR loans require tax returns or proof of personal income?**
+No. A DSCR loan requires no tax returns, W-2s or personal income verification. You qualify on the property's cash flow, measured by dividing expected monthly rent by the monthly payment of principal, interest, taxes, insurance and HOA dues. That makes it a fit for self-employed investors whose write-offs reduce their income on paper. The loan can also be closed under an LLC or corporate entity.
+
+**What are the downsides of a DSCR loan for a Hawaii investment property?**
+The main trade-offs are cost and due diligence. Interest rates are higher than on conventional loans, and you typically need at least 20% down. DSCR loans often include prepayment penalties, though these can sometimes be bought out at closing. Appraisal requirements on market rent and zoning compliance are strict, and Hawaii's short-term rental rules add another layer of checking.
+
 ---
 
 **Ready to explore your Hawaii investment financing options?**
@@ -2760,7 +3024,7 @@ For a complete overview of VA loan benefits in Hawaii, see our [VA Loans in Hawa
     slug: "va-loan-house-hacking-hawaii",
     title: "VA Loan House Hacking in Hawaii: What the Viral Videos Get Wrong (And What Actually Works)",
     featured: true,
-    excerpt: "Hawaii veterans can buy a duplex, triplex, or fourplex with $0 down using a VA loan — but the viral \"hacks\" circulating on Instagram get the rules dangerously wrong. Here is what actually works, including the real math on BAH gross-ups, rental income qualification, and the 2026 Honolulu loan limit of $1,249,125.",
+    excerpt: "Hawaii veterans can buy a duplex, triplex, or fourplex with $0 down using a VA loan — but the viral \"hacks\" circulating on Instagram get the rules dangerously wrong. Here is what actually works, including the real math on BAH gross-ups, rental income qualification, and the Honolulu loan limit ($1,249,125 in 2026, $1,283,100 in 2027).",
     category: "VA Loans",
     readTime: "7 min",
     date: "2026-04-19",
@@ -2803,18 +3067,18 @@ Furthermore, to use this projected rental income, lenders usually require you to
 
 ## Navigating Hawaii Loan Limits
 
-In 2026, the conforming loan limits for Honolulu County are:
+The conforming loan limits for Honolulu County are:
 
-| Property Type | 2026 Honolulu County Loan Limit |
-|---|---|
-| 1-Unit (Single-Family) | $1,249,125 |
-| 2-Unit (Duplex) | $1,599,375 |
-| 3-Unit (Triplex) | $1,933,200 |
-| 4-Unit (Fourplex) | $2,402,625 |
+| Property Type | 2026 Honolulu County Loan Limit | 2027 (from January 1) |
+|---|---|---|
+| 1-Unit (Single-Family) | $1,249,125 | $1,283,100 |
+| 2-Unit (Duplex) | $1,599,375 | $1,642,875 |
+| 3-Unit (Triplex) | $1,933,200 | $1,985,850 |
+| 4-Unit (Fourplex) | $2,402,625 | $2,468,025 |
 
 If you have your **full VA entitlement** — meaning you have never used a VA loan, or you have paid off a previous VA loan and sold the property — there is no county loan limit. The VA will back the loan for whatever amount you can qualify for based on your income and credit.
 
-However, if you have **partial entitlement** (meaning you currently have an active VA loan on another property), the county loan limits apply. And here is the catch for multi-family buyers: even if you are buying a duplex or fourplex, the VA uses the *single-unit* conforming limit ($1,249,125) to calculate your remaining guaranty. If the purchase price exceeds your remaining entitlement limit, you will have to make a down payment covering 25% of the difference.
+However, if you have **partial entitlement** (meaning you currently have an active VA loan on another property), the county loan limits apply. And here is the catch for multi-family buyers: even if you are buying a duplex or fourplex, the VA uses the *single-unit* conforming limit ($1,249,125 in 2026, $1,283,100 from January 1, 2027) to calculate your remaining guaranty. If the purchase price exceeds your remaining entitlement limit, you will have to make a down payment covering 25% of the difference.
 
 **Zoning and Permitting: A Critical Due Diligence Step**
 
@@ -2873,7 +3137,21 @@ Want to estimate your total qualifying income right now? Use our [Military Buyin
 
 *Have questions about how VA multi-family rules apply to your specific situation? Contact Jay Miller at RealityCents for personalized, Hawaii-specific mortgage guidance.*
 
-*Last Updated: April 2026*`,
+*Last Updated: April 2026*
+
+## Frequently Asked Questions
+
+**How many units can you buy with a VA loan in Hawaii?**
+Up to four. The VA will guarantee a loan on a property with as many as four residential units, and anything with five or more units is commercial real estate that is not eligible for standard VA residential financing. Teaming up with another veteran on a joint VA loan does not raise the cap. You must also live in one of the units as your primary residence.
+
+**Does rent from the other units count as income on a VA loan?**
+Yes, partly. Lenders typically count 75% of the appraiser's fair market rent opinion, or 75% of documented prior rents, for the units you do not live in. To use that income, lenders usually require cash reserves, often six months of the total mortgage payment. The unit must also be legally permitted, so rent from an unpermitted ohana unit or ADU cannot be counted.
+
+**Is there a VA loan limit for a duplex or fourplex on Oahu?**
+Not if you have full VA entitlement. With partial entitlement, the VA uses the single-unit conforming limit to calculate your remaining guaranty, even on a duplex or fourplex. For Honolulu County that limit is $1,249,125 in 2026 and $1,283,100 from January 1, 2027. If the price exceeds your remaining entitlement limit, you make a down payment of 25% of the difference.
+
+**Can I rent out my VA-financed home after I PCS from Hawaii?**
+Yes, once you have met the occupancy requirement. You generally must move in within 60 days of closing and live in the property for at least 12 months. After that you are free to move out and rent your unit to a tenant. You may then be able to use your remaining VA entitlement to buy a primary residence at your next duty station.`,
   },
   {
     slug: "401k-loan-home-purchase",
@@ -2952,6 +3230,20 @@ That depends on your full financial picture — retirement savings trajectory, j
 What I will tell you is this: most buyers who could benefit from this option never explore it because they assume their retirement savings are off-limits. They're not. And knowing that this tool exists — and how it works — puts you in a better position to make a smart decision.
 
 If you're working through your numbers for a home purchase in Hawaii, I'm happy to walk through this with you alongside your overall qualification picture.
+
+## Frequently Asked Questions
+
+**Can I use a 401k loan for my down payment on a home in Hawaii?**
+Yes. Once you receive the funds, a 401k loan can be used for your down payment, closing costs, prepaid items or reserves. It is not limited to first-time buyers or to a specific loan type, so it can work alongside a VA, FHA or conventional mortgage. Your employer's plan has to allow loans, so check your plan documents first.
+
+**How much can I borrow from my 401k to buy a house?**
+Up to 50% of your vested balance, with an IRS cap of $50,000 total. With a vested balance of $80,000, you could potentially borrow up to $40,000. With $120,000 or more, the loan caps at $50,000. Only vested funds count, so if your employer match is not fully vested, your limit may be lower than your total account balance suggests.
+
+**Does a 401k loan count against my debt-to-income ratio when I apply for a mortgage?**
+Generally no. With most mortgage programs, the repayment on a 401k loan is excluded from your debt-to-income ratio, so it does not reduce your buying power the way a personal loan or car payment would. Your lender will still need to see the loan statement and the deposit into your account as source-of-funds documentation.
+
+**What are the risks of borrowing from my 401k to buy a home?**
+The main risk is leaving your job before the loan is repaid. Most plans then require full repayment within a short window, and any balance you cannot repay is treated as a distribution, triggering income tax and potentially a 10% early withdrawal penalty. The borrowed funds are also out of the market, so you miss any growth on that portion while the loan is outstanding.
 
 ---
 
@@ -3111,7 +3403,7 @@ FHA loans let you get in with just 3.5% down — a game-changer when you are try
 
 FHA also finances the upfront MIP (1.75% of the loan amount) into the loan balance, which increases your principal and interest payment slightly.
 
-**2026 FHA loan limit for Honolulu County: $828,000** (1-unit, including condos) — below the $1,249,125 conforming limit. With 3.5% down, Honolulu FHA purchases top out around $858,000; above that, buyers need conventional, VA, or jumbo. The $900,000 and $1,000,000 rows below are payment math only and are not available as FHA loans in Honolulu County.
+**FHA loan limit for Honolulu County (2026 and 2027): $828,000** (1-unit, including condos) — below the conforming limit ($1,249,125 in 2026, $1,283,100 from January 1, 2027). With 3.5% down, Honolulu FHA purchases top out around $858,000; above that, buyers need conventional, VA, or jumbo. The $900,000 and $1,000,000 rows below are payment math only and are not available as FHA loans in Honolulu County.
 
 | Purchase Price | Down (3.5%) | Loan Amount | P&I (incl. UFMIP) | Tax | Insurance | Monthly MIP | Total PITIA | Income Needed (43% DTI) | Income Needed (50% DTI) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -3186,7 +3478,7 @@ Some Hawaii employers — particularly in healthcare, education, and government 
 
 ## The Real Talk: What These Numbers Mean
 
-Let me be honest about what this data shows.
+Here is what this data shows.
 
 The median household income in Honolulu is roughly $110,000. That means a typical household can qualify for somewhere around a $700,000-$750,000 home with conventional financing and minimal other debt. The median single-family home at $1.2 million is out of reach for most individual households without significant savings, dual high incomes, or military benefits.
 
@@ -3462,7 +3754,7 @@ If you are buying in Hawaii and want to explore how seller concessions could wor
     featured: true,
     content: `UHERO just released its 2026 Hawaii Housing Factbook and the headline is "affordability improved for the second straight year." That sounds encouraging — until you understand what "improved" actually means in Hawaii.
 
-It means you now need 180% of the state median income to afford the median single-family home. Down from roughly 200% a few years ago. Progress? Technically. But let's be honest: going from "completely impossible" to "nearly impossible" isn't the win the headline implies.
+It means you now need 180% of the state median income to afford the median single-family home. Down from roughly 200% a few years ago. Progress? Technically. But going from "completely impossible" to "nearly impossible" isn't the win the headline implies.
 
 Here's what the data actually tells us — and more importantly, what you should *do* with it if you're trying to buy a home in Hawaii in 2026.
 
@@ -3724,15 +4016,15 @@ Yes. The 25% requirement applies only to the amount above your $0-down ceiling, 
   {
     slug: "does-bah-count-va-loan-hawaii",
     title: "Does BAH Count for a VA Loan in Hawaii? Yes \u2014 Here Is How Lenders Count It",
-    excerpt: "BAH counts as qualifying income for a VA loan, and because it is tax-free most lenders gross it up. Hawaii's BAH is among the highest in the country \u2014 here is what that does to your buying power, with 2026 Honolulu rates by rank.",
+    excerpt: "BAH counts as qualifying income for a VA loan, and because it is tax-free most lenders gross it up. Hawaii's BAH is among the highest in the country \u2014 here is what that does to your buying power, with 2027 and 2026 Honolulu rates by rank.",
     category: "VA Loans",
     readTime: "6 min read",
     date: "2026-09-14",
-    lastUpdated: "2026-09-14",
+    lastUpdated: "2026-12-10",
     image: "/images/heroes/does-bah-count-va-loan-hawaii.webp",
     featured: false,
     draft: false,
-    content: `*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise](/zero-down-in-paradise) · Updated September 14, 2026*
+    content: `*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise](/zero-down-in-paradise) · Updated December 10, 2026*
 
 # Does BAH Count for a VA Loan in Hawaii?
 
@@ -3752,23 +4044,36 @@ A VA lender builds your qualifying income from your LES, line by line:
 
 Two things trip people up. First, the gross-up is a lender policy, not a VA mandate — the VA allows tax-free income to be grossed up, and the percentage varies by lender, so ask. Second, "expected to continue" matters more than the dollar amount: an ETS date inside the next 12 months without re-enlistment documentation is a problem; a PCS to Hawaii with three years on orders is not.
 
-## Honolulu County BAH, 2026
+## Honolulu County BAH, 2027 and 2026
 
-All Oahu installations — Schofield Barracks, Pearl Harbor-Hickam, MCBH Kaneohe Bay, Fort Shafter, Tripler — use the same Honolulu County rate:
+The Defense Department released the 2027 BAH rates on December 10, 2026. They take effect January 1, 2027. All Oahu installations — Schofield Barracks, Pearl Harbor-Hickam, MCBH Kaneohe Bay, Fort Shafter, Tripler — use the same Honolulu County rate (Military Housing Area HI408):
 
-| Rank | With dependents | Without dependents |
-|---|---|---|
-| E-4 and below | $3,333 | $2,598 |
-| E-5 | $3,663 | $2,856 |
-| E-6 | $3,912 | $3,036 |
-| E-7 | $4,098 | $3,348 |
-| O-3 | $4,428 | $3,819 |
-| O-4 | $4,737 | $4,110 |
-| O-5 | $4,959 | $4,224 |
+| Rank | 2027 with dependents | 2027 without dependents | 2026 with dependents | 2026 without dependents |
+|---|---|---|---|---|
+| E-4 and below | $3,423 | $2,709 | $3,333 | $2,598 |
+| E-5 | $3,705 | $2,991 | $3,663 | $2,856 |
+| E-6 | $4,032 | $3,174 | $3,912 | $3,036 |
+| E-7 | $4,212 | $3,438 | $4,098 | $3,348 |
+| E-8 | $4,410 | $3,774 | $4,302 | $3,720 |
+| E-9 | $4,638 | $3,864 | $4,518 | $3,783 |
+| W-1 | $4,050 | $3,336 | $3,930 | $3,222 |
+| W-2 | $4,293 | $3,771 | $4,182 | $3,717 |
+| W-3 | $4,536 | $3,876 | $4,434 | $3,795 |
+| W-4 | $4,677 | $4,068 | $4,551 | $3,951 |
+| W-5 | $4,851 | $4,254 | $4,692 | $4,146 |
+| O-1E | $4,248 | $3,702 | $4,137 | $3,660 |
+| O-2E | $4,500 | $3,843 | $4,398 | $3,768 |
+| O-3E | $4,704 | $4,020 | $4,572 | $3,903 |
+| O-1 | $3,750 | $3,141 | $3,702 | $2,997 |
+| O-2 | $4,029 | $3,612 | $3,909 | $3,555 |
+| O-3 | $4,530 | $3,909 | $4,428 | $3,819 |
+| O-4 | $4,908 | $4,221 | $4,737 | $4,110 |
+| O-5 | $5,178 | $4,332 | $4,959 | $4,224 |
+| O-6 | $5,223 | $4,512 | $5,001 | $4,413 |
 
-*Source: DoD BAH calculator, Honolulu County 2026. Verify your own rate; BAH resets each January.*
+*Source: Department of Defense BAH rates for Honolulu County (HI408), 2027 rates released December 10, 2026. Monthly amounts. Verify your own rate on the DoD BAH calculator; BAH resets each January.*
 
-**What the gross-up does.** An E-6 with dependents drawing $3,912 in BAH is treated, at a 25% gross-up, as having $4,890 of qualifying income from BAH alone. Over a year, that is $11,736 of additional qualifying income that never shows up on a tax return — which is exactly why a Hawaii VA lender who understands military pay can approve a purchase that a generic lender turns down.
+**What the gross-up does.** An E-6 with dependents drawing $4,032 in 2027 BAH ($3,912 in 2026) is treated, at a 25% gross-up, as having $5,040 of qualifying income from BAH alone. Over a year, that is $12,096 of additional qualifying income that never shows up on a tax return — which is exactly why a Hawaii VA lender who understands military pay can approve a purchase that a generic lender turns down.
 
 ## What BAH actually buys on Oahu
 
@@ -3796,11 +4101,11 @@ BAH alone rarely carries a Hawaii purchase — it is the largest piece, combined
 
 *Equal Housing Opportunity. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. A $0-down VA purchase requires VA eligibility, sufficient entitlement, and lender approval. Program rules, fees, and limits change; verify current figures with VA.gov and FHFA.*
 
-*Last Updated: September 14, 2026*`,
+*Last Updated: December 10, 2026*`,
   },
   {
     slug: "va-funding-fee-hawaii",
-    title: "The VA Funding Fee in Hawaii: 2026 Percentages, Exemptions, and What It Costs on an Oahu Price",
+    title: "The VA Funding Fee in Hawaii: Percentages, Exemptions, and What It Costs on an Oahu Price",
     excerpt: "The VA funding fee is the one-time charge that replaces PMI on a VA loan \u2014 2.15% on first use with $0 down in 2026, 3.3% on subsequent use, 1.5% or 1.25% with a down payment, 0.5% on an IRRRL, and waived for disabled veterans. Here is what it costs at Hawaii prices.",
     category: "VA Loans",
     readTime: "6 min read",
@@ -3901,7 +4206,7 @@ And since tax year 2026, the funding fee may be deductible as mortgage insurance
 | Minimum down payment | **$0** with full entitlement | 3%–5% (first-time programs) to 20% |
 | Mortgage insurance | **None**, ever | PMI until 20% equity when down payment is under 20% |
 | One-time fee | Funding fee: 2.15% first use / 3.3% subsequent (waived for disabled veterans) | None |
-| Loan limit | None with full entitlement; county limit ($1,249,125 Honolulu 2026) with reduced entitlement | Conforming limit $1,249,125 on Oahu; above that is jumbo |
+| Loan limit | None with full entitlement; county limit ($1,283,100 from January 1, 2027 ($1,249,125 in 2026, Honolulu) with reduced entitlement | Conforming limit $1,283,100 from January 1, 2027 ($1,249,125 in 2026) on Oahu; above that is jumbo |
 | Credit | No VA minimum; lenders commonly look for 620+ | 620 minimum; pricing improves sharply above 740 |
 | Debt-to-income | 41% guideline, residual income as compensating factor | Typically up to 45%, sometimes 50% with automated approval |
 | Occupancy | Primary residence required | Primary, second home, or investment |
@@ -4615,6 +4920,20 @@ If you are actively shopping for a condo in Hawaii and want to verify that your 
 
 For more on Hawaii's condo market challenges, read our coverage of [the condo insurance crisis](/knowledge-base/hawaii-condo-insurance-crisis) and [what to look for in an HOA before buying](/knowledge-base/hoa-considerations-hawaii-condos). If you are a military buyer, our [VA loans guide](/knowledge-base/va-loans-hawaii-military) explains how VA condo approval works and why VA-approved buildings are already ahead of these changes. And to understand how your personal unit-owners insurance fits into the picture, see our [HO-6 insurance guide for Hawaii condos](/knowledge-base/ho6-insurance-hawaii-condos).
 
+## Frequently Asked Questions
+
+**How much does a Hawaii condo association need in reserves for a conventional loan?**
+At least 15% of its annual budgeted assessment income must go to replacement reserves starting January 4, 2027, up from 10% before that date. A building below the threshold can still qualify if it has a current reserve study and funds at the highest recommended level in that study. A cash flow plan alone no longer satisfies the reserve study requirement.
+
+**Do the Fannie Mae condo rule changes affect VA or FHA loans in Hawaii?**
+No, not directly. VA loans require the building to be on the VA's approved condo list, and FHA loans require the building to be on the FHA-approved list or to qualify for Single-Unit Approval, so those loans already involved a full project review. Existing VA-approved condos keep their VA approval. Conventional loans in those same buildings still have to meet the 15% reserve threshold.
+
+**How long does it take to close on a Hawaii condo with a full project review?**
+A standard 45-day escrow remains workable, but closing in 30 days will be a challenge. In Hawaii, a full set of condo documents is already ordered on every purchase that involves a lender, so the main change is timing. Get pre-approved, identify your target building early, and ask your lender to start the project review as soon as you are under contract.
+
+**What should I check before making an offer on a condo in Hawaii?**
+Check the association's reserves first. Ask what percentage of assessment income goes to reserves and request the reserve study to see the funding method. Then ask about delinquencies, since no more than 15% of units can be 60 or more days past due, and confirm the master insurance policy has 100% replacement cost coverage with a deductible no higher than $50,000 per unit.
+
 ---
 *Sources: Fannie Mae Lender Letter LL-2026-03 (March 18, 2026), Freddie Mac Bulletin 2026-C (March 18, 2026), Ekimoto & Morris — Hawaii Condo Law (March 2026), Hirzel Law — Michigan Community Association Law Blog (May 2026), RealManage (2026), Hawaii Revised Statutes §514B-148*
 
@@ -4711,7 +5030,7 @@ You do not need 20% down. Here is a clear breakdown of every realistic option av
 
 **FHA Loans (3.5% Down).** FHA loans are government-backed and more forgiving on credit scores and debt-to-income ratios. The trade-off is that FHA Mortgage Insurance Premium (MIP) cannot be removed by simply gaining equity — you will eventually need to refinance into a conventional loan to eliminate it. FHA can be a good fit for buyers who need more flexible underwriting.
 
-**Jumbo Loans (10–20% Down).** If you are buying above the conforming loan limit — which in Hawaii's high-cost counties is $1,249,125 — you will need a Jumbo loan. These require larger down payments and stricter credit and reserve requirements, but they are the path to Hawaii's luxury and upper-tier market.
+**Jumbo Loans (10–20% Down).** If you are buying above the conforming loan limit — which in Honolulu County is $1,283,100 from January 1, 2027 ($1,249,125 in 2026) — you will need a Jumbo loan. These require larger down payments and stricter credit and reserve requirements, but they are the path to Hawaii's luxury and upper-tier market.
 
 ---
 
@@ -4740,6 +5059,20 @@ If you have been sitting on the sidelines because you think you need a massive d
 **Get pre-approved today.** A pre-approval costs nothing, does not commit you to buying, and gives you the exact numbers you need to make an informed decision. You will know your purchase price ceiling, your estimated monthly payment, and exactly what your PMI looks like — so you can compare it against the appreciation you are giving up by waiting.
 
 Do not let outdated financial advice cost you six figures in Hawaii real estate equity. You marry the house. You only date the PMI.
+
+## Frequently Asked Questions
+
+**Do I need 20% down to buy a house in Hawaii?**
+No. VA loans allow no down payment for eligible borrowers with full entitlement, conventional loans start at 3% down for first-time buyers and 5% for repeat buyers, and FHA loans require 3.5%. Jumbo loans above the conforming loan limit typically need 10% to 20% down. If you put less than 20% down on a conventional loan, you will pay PMI.
+
+**How much does PMI cost on a conventional loan in Hawaii?**
+About $250 a month in this article's example, which is an $850,000 home with 5% down and a loan amount of $807,500. Over five years that adds up to $15,000. Your actual PMI depends on your credit score, and a pre-approval will show the exact figure for your situation so you can compare it with the cost of waiting.
+
+**Can I remove PMI from a conventional loan?**
+Yes. On a conventional loan, PMI is not permanent. It can come off once you pay your loan balance down to 80% of the original purchase price, which is 20% equity. Extra principal payments get you to that point sooner. FHA mortgage insurance works differently: it cannot be removed by gaining equity, so you would eventually need to refinance into a conventional loan.
+
+**Is it better to buy now with 5% down or wait until I have 20% down in Hawaii?**
+It depends on what home prices do while you save. In this article's example, an $850,000 home rising 3.5% a year costs $1,009,533 after five years, and the 20% target grows from $170,000 to $201,906. The buyer who put 5% down paid about $15,000 in PMI over that time. The 3.5% figure is an assumption, not a forecast, and Oahu prices have also fallen in some years.
 
 ---
 
@@ -4909,6 +5242,20 @@ An ARM is not inherently dangerous. It is a tool designed for a specific job —
 
 If you can answer all three with confidence, we can run the numbers together. If you cannot, a 30-year fixed is usually the safer choice.
 
+## Frequently Asked Questions
+
+**Is an adjustable-rate mortgage a good idea in Hawaii?**
+It can be, if you expect to sell or refinance within the fixed period. An ARM gives you a lower payment for a defined window of time, so the decision comes down to how long you will keep the loan, what your exit strategy is, and whether you could afford the worst-case adjusted payment. Without a clear exit plan, a 30-year fixed is usually the safer choice.
+
+**How does a VA 5-year ARM work for military buyers PCSing to Hawaii?**
+The rate is fixed for the first five years, then can rise by a maximum of 1% per year and never more than 5% over the life of the loan. The standard accompanied tour in Hawaii is 36 months, so a buyer who sells or refinances before year 6 never reaches an adjustment. In the article's example, the lower payment adds up to roughly $10,200 over a 3-year tour.
+
+**How is the new rate calculated when an ARM adjusts?**
+The new rate equals an index plus a margin, subject to the loan's caps. The index is typically SOFR, the Secured Overnight Financing Rate, which moves with the broader economy and Federal Reserve policy. The margin is a fixed number set by your lender in your contract that never changes for the life of the loan. Conventional ARMs adjust every 6 months after the fixed period ends.
+
+**When should I choose a 30-year fixed mortgage instead of an ARM?**
+Choose the 30-year fixed when you are buying a long-term home, when you have no defined exit, or when the worst-case adjusted payment would strain your budget. Planning to simply refinance before the ARM adjusts is not a reliable exit, because refinancing requires equity, qualifying income and a cooperative market, and none of those are guaranteed.
+
 ---
 
 ## Ready to Compare Your Options?
@@ -4932,52 +5279,52 @@ Whether you are a military buyer on PCS orders looking at the VA ARM, a first-ti
   },
   {
     slug: "mortgage-rates-2026-high-hawaii-buyers",
-    title: "Mortgage Rates Just Crossed 7% — Here's Why, and What Hawaii Buyers Should Do Right Now (October 2026)",
-    excerpt: "The 30-year fixed averaged 7.28% on October 1 — up from 6.67% in late July and the highest since November 2023. This time the Fed did move, but the bond market moved first and further. Here is what changed, what 7.28% actually costs on an Oahu loan, and the decision framework for buyers under contract, shopping, or waiting.",
+    title: "Mortgage Rates Are Holding Above 7% — Here's Why, and What Hawaii Buyers Should Do Now (December 2026)",
+    excerpt: "The 30-year fixed averaged 7.23% for the week ending December 10 — below October's 7.40% peak, but above 7% since late September, and the Fed raised rates again on December 9. Here is what changed, what 7.23% costs on an Oahu loan, and the decision framework for buyers under contract, shopping, or waiting.",
     category: "Market Insights",
     readTime: "7 min",
     date: "2026-08-03",
     featured: true,
-    lastUpdated: "2026-10-07",
+    lastUpdated: "2026-12-10",
     image: "/images/heroes/mortgage-rates-2026-high-hawaii-buyers.webp",
-    content: `# Mortgage Rates Just Crossed 7% — Here's Why, and What Hawaii Buyers Should Do Right Now
+    content: `*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · Updated December 10, 2026*
 
-*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · Updated October 7, 2026*
+**The 30-year fixed mortgage rate averaged 7.23% for the week ending December 10, 2026. That is below the 7.40% peak of October 15, but rates have been above 7% since late September, and the Federal Reserve raised its benchmark rate again on December 9.** Compared with the 6.67% of late July, 7.23% costs about $450 more a month on a $1.2 million Hawaii loan — roughly $162,000 in additional interest over 30 years. On an $850,000 loan it is about $319 a month.
 
-**The 30-year fixed mortgage rate averaged 7.28% for the week ending October 1, 2026 — up a quarter point in a single week, up from 6.67% at the end of July, and the highest reading since November 2023.** If you were pre-approved in July at 6.67%, that 61-basis-point move costs about $491 a month on a $1.2 million Hawaii loan — roughly $177,000 in additional interest over 30 years. On an $850,000 loan it is about $348 a month.
-
-When this article was first written in August, the story was that rates had spiked to 6.67% *without* the Fed doing anything. That part has changed: the Federal Reserve raised its benchmark rate on September 16 for the first time since 2023. But the bigger lesson held. The bond market moved first, moved further, and is still the thing that sets your mortgage rate. Here is what actually happened, what it costs, and the specific decision framework for Oahu buyers right now.
+The plan for a Hawaii buyer has not changed since rates crossed 7%: know your payment at today's rate, lock once you are under contract, and negotiate on price and concessions while fewer buyers are competing. Here is what happened, what it costs, and the framework.
 
 ---
 
-## What Happened: Three Months in Four Numbers
+## What Happened: Five Months in Six Numbers
 
 | Week ending | 30-year fixed (Freddie Mac) |
 |---|---|
 | July 30, 2026 | 6.67% — the "2026 high" at the time |
-| September 3 | 6.71% |
 | September 24 | 7.03% — first time above 7% since January 2025 |
-| **October 1** | **7.28%** — largest one-week jump in four years |
+| October 1 | 7.28% |
+| October 15 | 7.40% — the 2026 peak, and the highest since November 2023 |
+| December 3 | 7.21% |
+| **December 10** | **7.23%** |
 
-A year earlier, the same survey read 6.34%. The 15-year fixed is at 6.60%. (Source: Freddie Mac Primary Mortgage Market Survey. Daily lender surveys in the first week of October ran higher still, but the weekly Freddie Mac number is the one to anchor on.)
+A year earlier, the same survey read 6.22%. The 15-year fixed is at 6.51%. Freddie Mac described the last four weeks as rates holding in a narrow range. (Source: Freddie Mac Primary Mortgage Market Survey. Individual lender pricing varies by day, credit, and loan type; the weekly Freddie Mac number is the one to anchor on.)
 
 ---
 
-## Why Rates Rose: The Fed Moved, but the Bond Market Moved First
+## Why Rates Are Still Above 7%: Two Fed Increases, and a Bond Market That Sets the Price
 
 Two things are true at once, and it matters to keep them separate.
 
-**The Fed raised rates.** On September 16 the Federal Open Market Committee raised the federal funds target range by a quarter point to 3.75%–4.00%, the first increase since 2023, citing inflation that remains above its 2% goal and heightened uncertainty tied to the conflict in the Middle East. The Fed's own projections show most participants expecting one more increase before year-end; its next decision is October 28.
+**The Fed raised rates twice this fall.** On September 16 the Federal Open Market Committee raised the federal funds target range by a quarter point to 3.75%–4.00%, its first increase since 2023. It held in October. On December 9 it raised the range again, to 4.00%–4.25%, with inflation still above its 2% goal. The Fed's updated projections point to a higher policy rate at the end of 2027 than it projected in September.
 
-**But the Fed does not set mortgage rates.** The federal funds rate is an overnight rate that moves credit cards, auto loans, and home-equity lines. A 30-year mortgage is priced off the yield on the 10-year Treasury note plus a spread. That yield had already climbed through the summer — from under 4% in late February to roughly 4.9% by early September, before the Fed acted — and kept climbing afterward, pushing above 5.25% by the start of October. The mortgage move from 6.71% to 7.28% in September was the bond market repricing inflation and government-debt risk, with rising energy prices from the Middle East conflict as the accelerant. The Fed's quarter point was a confirmation, not the cause.
+**But the Fed does not set mortgage rates.** The federal funds rate is an overnight rate that moves credit cards, auto loans, and home-equity lines. A 30-year mortgage is priced off the yield on the 10-year Treasury note plus a spread. That yield climbed through the summer, before the Fed acted, and mortgage rates followed it from 6.67% in July to 7.40% in mid-October. Since then they have eased slightly. The week of the December 9 increase, the Freddie Mac average moved from 7.21% to 7.23% — the bond market had already priced it in.
 
-**Why this matters for you:** the same bond market that pushed rates up can pull them down on a soft inflation print or a de-escalation, without waiting for a Fed meeting. Rates can move in either direction fast. That argues for planning around the payment in front of you, not a forecast.
+**Why this matters for you:** the same bond market that pushed rates up can pull them down on a soft inflation report, without waiting for a Fed meeting, and it can push them higher just as fast. That argues for planning around the payment in front of you, not a forecast.
 
 ---
 
 ## What Forecasts Can and Can't Tell You
 
-In mid-2026 published forecasts for late 2026 ranged from about 5.6% to about 6.4%. Rates are now at 7.28%. That is not a knock on forecasters; it is the point. Forecasts are informed guesses about a market that reprices on every data release and every headline, and this year's headlines have included a hot inflation stretch, a Fed hike, and a war.
+In mid-2026, published forecasts for late 2026 ranged from about 5.6% to about 6.4%. Rates are at 7.23%. That is not a knock on forecasters; it is the point. Forecasts are informed guesses about a market that reprices on every data release and every headline.
 
 **What this means for you:** plan around a payment you can afford at today's rate. Treat any future drop as a bonus, not a plan.
 
@@ -4985,13 +5332,14 @@ In mid-2026 published forecasts for late 2026 ranged from about 5.6% to about 6.
 
 ## What the Oahu Market Is Doing Right Now
 
-Higher rates have not stalled Oahu — they have shifted it. The Honolulu Board of Realtors' September report (published October 7) shows:
+Higher rates have thinned the buyer pool on Oahu. The Honolulu Board of Realtors' October report shows:
 
-- **Single-family median: $1,110,000**, down 3.9% from a year earlier and the lowest monthly median of 2026. Sales *rose* 6.2% to 293.
-- **Condo median: $523,000**, up 2.8%. Condo sales fell 8.1% to 375.
-- Single-family homes were still moving in a median of about 17 days as of August.
+- **Single-family median: $1,150,000**, down 1.1% from a year earlier. Sales fell 8.4% to 239.
+- **Condo median: $499,000**, down 6.7%. Condo sales fell 23.5% to 339.
+- About 805 single-family homes and 2,506 condos were on the market at the end of October.
+- Year to date, the single-family median is still about 2.6% above 2025, and the condo median is unchanged at $510,000.
 
-The board's president said rising mortgage rates are "adding another consideration for buyers" weighing monthly payments, and UHERO noted that even small rate increases meaningfully affect what households can afford. Read together: sellers of single-family homes are already giving some ground on price, and buyers who stayed in the market are getting deals done. That is the environment the framework below is built for.
+Read together: fewer buyers are in the market, condo inventory is heavy, and sellers — condo sellers most of all — have less leverage than they did a year ago. That is the environment the framework below is built for.
 
 ---
 
@@ -4999,34 +5347,35 @@ The board's president said rising mortgage rates are "adding another considerati
 
 ### If You Are Under Contract: Lock Your Rate
 
-If you have an accepted offer and are closing within 30 to 45 days, **lock today.** Floating in this market is a gamble with lopsided odds: if rates dip an eighth, you save a little; if they rise another quarter point on a bad inflation print or an escalation overseas, a $1.2 million loan costs about $205 more a month — enough to push a tight debt-to-income ratio over the line and put your approval at risk.
+If you have an accepted offer and are closing within 30 to 45 days, **lock today.** Floating in this market is a gamble with lopsided odds: if rates dip an eighth, you save a little; if they rise another quarter point on a bad inflation report, a $1.2 million loan costs about $204 more a month — enough to push a tight debt-to-income ratio over the line and put your approval at risk.
 
 **The move:** lock, then ask your lender about a float-down. Many lenders (including this office) offer a one-time option to drop your rate if the market improves meaningfully before closing. Terms vary; ask what the trigger and the cost are.
 
 ### If You Are Actively Shopping: Re-run Your Numbers
 
-A pre-approval from July is not accurate at 7.28%. On an $850,000 loan, principal and interest went from about $5,468 a month at 6.67% to about $5,816 at 7.28% — $348 more. If your July approval was already near your DTI ceiling, that gap can take a price point off the table.
+A pre-approval from the summer is not accurate at 7.23%. On an $850,000 loan, principal and interest went from about $5,468 a month at 6.67% to about $5,787 at 7.23% — $319 more. If your earlier approval was already near your DTI ceiling, that gap can take a price point off the table.
 
-**The move:** have your lender re-run your approval at 7.375% (a small buffer) and tell you the exact payment and the highest price that still qualifies. If the answer is lower than the homes you have been touring, you have four levers:
+**The move:** have your lender re-run your approval at 7.375% (a small buffer) and tell you the exact payment and the highest price that still qualifies. If the answer is lower than the homes you have been touring, you have five levers:
 
-1. **Target a lower price point.** On Oahu that often means a townhome instead of a single-family home, or Ewa and Kapolei instead of Kailua. The September numbers show single-family sellers are already negotiating.
+1. **Target a lower price point.** On Oahu that often means a townhome instead of a single-family home, or Ewa and Kapolei instead of Kailua. The October numbers show condo prices down nearly 7% from a year ago, with about 2,500 condos on the market.
 2. **Negotiate a seller-paid rate buydown.** A temporary 2-1 buydown or permanent points, paid from seller concessions, lowers your payment in the years that matter most. See [how to use seller concessions to buy down your rate in Hawaii](/knowledge-base/seller-concessions-rate-buydown-hawaii) and the [temporary buydown guide](/knowledge-base/temporary-buydown-guide).
-3. **Increase your down payment.** At 7.28%, every $10,000 of additional down payment lowers the payment by about $68 a month.
+3. **Increase your down payment.** At 7.23%, every $10,000 of additional down payment lowers the payment by about $68 a month.
 4. **Run the loan types side by side.** VA buyers with full entitlement are not paying PMI at any price; FHA and conventional pricing differ by credit score. The [Advanced Mortgage Calculator](/advanced-calculator) compares conventional, FHA, VA, and jumbo at the same rate and price.
+5. **Check the new loan limit.** Honolulu County's conforming limit rises from $1,249,125 to $1,283,100 on January 1, 2027. A loan amount between those two figures is a jumbo loan under the 2026 limit and a conforming loan under the 2027 limit. Details are on the [Hawaii loan limits page](/knowledge-base/va-loan-limits-hawaii-2026).
 
 ### If You Are on the Sidelines: Understand the Cost of Waiting
 
-If you paused when rates crossed 7%, think about what happens if they fall. Oahu inventory is still thin. The buyers who stepped back at 7% step back in at 6.5%, competing for the same houses at the same time, and prices firm up again. You might save $300 to $400 a month on interest and pay $30,000 to $50,000 more for the house.
+If you paused when rates crossed 7%, think about what happens if they fall. The buyers who stepped back at 7% step back in at 6.5%, competing for the same houses at the same time, and prices firm up again. You might save $300 to $400 a month on interest and pay $30,000 to $50,000 more for the house.
 
-The September data shows the other side of that trade: with fewer buyers competing, the single-family median slipped nearly 4% year over year. A buyer who can comfortably afford the payment at today's rate is buying at a softer price with less competition.
+The October data shows the other side of that trade: single-family sales were down about 8% and condo sales down more than 23% from a year earlier, and the condo median fell nearly 7%. A buyer who can comfortably afford the payment at today's rate is buying with less competition and more room to negotiate.
 
-**The move:** if you find a home that fits and the payment works at 7.28%, buy the house. If rates fall enough later, a refinance may lower the rate, if you qualify and the costs make sense. You can change your mortgage rate later. You cannot change your purchase price.
+**The move:** if you find a home that fits and the payment works at 7.23%, buy the house. If rates fall enough later, a refinance may lower the rate, if you qualify and the costs make sense. You can change your mortgage rate later. You cannot change your purchase price.
 
 ---
 
 ## A Structure That Does Not Depend on Guessing the Direction of Rates
 
-One option worth modeling in a volatile environment is a first-lien HELOC — CMG's version is the All In One Loan™. It carries a variable rate tied to the 30-day average SOFR index plus a fixed margin. It is not tied to the Fed funds rate, though SOFR tends to follow it, which means the September Fed increase does show up in it. When the index falls, the rate falls with it, with no refinance; when the index rises, the rate rises.
+One option worth modeling in a volatile environment is a first-lien HELOC — CMG's version is the All In One Loan™. It carries a variable rate tied to the 30-day average SOFR index plus a fixed margin. It is not tied to the Fed funds rate, though SOFR tends to follow it, which means the September and December Fed increases do show up in it. When the index falls, the rate falls with it, with no refinance; when the index rises, the rate rises.
 
 The tradeoff is real, and so is the other half of the design. Because the loan is a line of credit with integrated checking, every deposit lowers the daily balance that interest is charged on. For a household with steady monthly surplus, that balance effect can offset a higher stated rate — and in the first year, interest on the line typically runs close to, or slightly above, a comparable fixed loan before the balance effect compounds. It can also cost more than a fixed loan if rates keep rising or the surplus disappears. The only fair test is a side-by-side simulation on your own numbers, with year-one interest shown first.
 
@@ -5036,9 +5385,9 @@ The tradeoff is real, and so is the other half of the design. Because the loan i
 
 ## The Bottom Line
 
-Rates crossed 7% for the first time since early 2025, and the October 1 reading of 7.28% is the highest in nearly three years. The Fed finally moved, but the bond market had already done most of the work, and it will set the next move too. Nobody can tell you where rates will be in December.
+Rates have been above 7% since late September. The December 10 reading of 7.23% is below October's 7.40% peak, and the Fed has now raised its benchmark twice. The bond market did most of that work before the Fed moved, and it will set the next move too. Nobody can tell you where rates will be in March.
 
-What you can control: know your exact payment at today's rate, lock if you are under contract, negotiate concessions aggressively while single-family sellers are giving ground, and focus on the price of the home rather than the price of the money. Every rate environment in history has eventually produced a refinance opportunity. The buyers who win in Hawaii secure the asset first and optimize the financing later.
+What you can control: know your exact payment at today's rate, lock if you are under contract, negotiate concessions while sellers have less leverage, and focus on the price of the home rather than the price of the money. The buyers who do well in Hawaii secure the home first and improve the financing later if the market allows it.
 
 ---
 
@@ -5048,11 +5397,27 @@ What you can control: know your exact payment at today's rate, lock if you are u
 
 ---
 
-*Sources: Freddie Mac Primary Mortgage Market Survey (October 1, 2026 release); Federal Reserve FOMC statement (September 16, 2026); Honolulu Board of Realtors September 2026 data as reported by the Honolulu Star-Advertiser (October 7, 2026); UHERO. Payment figures are principal and interest only on a 30-year fixed, for illustration — not a rate quote. Rates change daily; confirm current pricing with your lender.*
+## Frequently Asked Questions
+
+**What is the average 30-year mortgage rate in December 2026?**
+Freddie Mac's weekly survey put the average 30-year fixed rate at 7.23% for the week ending December 10, 2026, and the 15-year fixed at 6.51%. That is below the 2026 peak of 7.40% on October 15 and above the 6.22% of a year earlier. It is a national survey average, not a quote; your rate depends on your credit, loan type, and the day you lock.
+
+**Did the Fed's December 2026 rate increase push mortgage rates up?**
+Not directly. The Federal Reserve raised the federal funds target range to 4.00%-4.25% on December 9, 2026, and the Freddie Mac 30-year average moved from 7.21% to 7.23% that week. A 30-year mortgage is priced off the 10-year Treasury yield plus a spread, and the bond market had already priced in the increase.
+
+**Should I lock my mortgage rate if I am under contract in Hawaii?**
+Yes, if you are closing within 30 to 45 days. Floating risks more than it can save: on a $1.2 million loan, another quarter-point increase adds about $204 a month, which can push a tight debt-to-income ratio over the line. Lock, then ask your lender whether a float-down option is available if rates improve before closing.
+
+**Should I wait for mortgage rates to drop before buying a home on Oahu?**
+Only if today's payment does not fit your budget. When rates fall, the buyers who stepped back return at the same time and compete for the same homes. If you find a home that fits and the payment works at today's rate, a later refinance may lower the rate if you qualify and the costs make sense, but the purchase price is permanent.
+
+---
+
+*Sources: Freddie Mac Primary Mortgage Market Survey (December 10, 2026 release); Federal Reserve FOMC decisions of September 16, October 28, and December 9, 2026; Honolulu Board of Realtors October 2026 data as reported by Oahu brokerages; FHFA 2027 conforming loan limits (November 24, 2026). Payment figures are principal and interest only on a 30-year fixed, for illustration — not a rate quote. Rates change daily; confirm current pricing with your lender.*
 
 *Jay Miller | NMLS# 657301 | CMG Home Loans | Branch NMLS# 2475890 | [jay-miller.com](https://www.jay-miller.com). Educational content only — not a commitment to lend or an offer of credit. Equal Housing Lender.*
 
-*Last Updated: October 7, 2026*`,
+*Last Updated: December 10, 2026*`,
   },
   {
     slug: "savings-account-vs-mortgage-interest-hawaii",
@@ -5085,7 +5450,7 @@ This isn't a pitch for any specific account or loan. It's a comparison almost no
 
 **What a mortgage charges you, in the same month:**
 
-- The U.S. prime rate sits at roughly 7.00% as of early December 2026. First-lien HELOC and all-in-one-style loan pricing is built from an index plus a lender's margin, so current real-world starting rates on these products commonly land in the high-6% to high-7% range.
+- The U.S. prime rate is 7.25% after the Federal Reserve's December 9, 2026 increase (it was 7.00% before). First-lien HELOC and all-in-one-style loan pricing is built from an index plus a lender's margin, so current real-world starting rates on these products commonly land in the high-6% to high-7% range.
 - *These are moving numbers — the Fed's next meeting is December 9, 2026, and both the prime rate and loan margins change with it. Confirm the exact current figure with a lender before you run your own numbers; don't treat anything in this article as a locked-in rate.*
 
 Lay those ranges side by side and the gap is obvious. What's less obvious — and more important — is why the gap is actually bigger than the raw numbers suggest.
@@ -5131,7 +5496,7 @@ Even against the *best* savings account a disciplined shopper can find, sweeping
 
 ## This Isn't Free Money — Here's Where It Breaks Down
 
-It would be dishonest to present this as a one-sided trade, so let's be direct about what you're giving up.
+This is not a one-sided trade, so let's be direct about what you're giving up.
 
 **You're trading some liquidity.** Money in an FDIC-insured savings account is instantly, unconditionally accessible — no underwriting, no credit limit, no loan terms attached. Money swept against a first-lien HELOC is still accessible, but only through that specific loan's draw period and credit limit, on that lender's terms. For a true emergency fund that needs to be bulletproof and frictionless, that distinction matters.
 
@@ -5176,7 +5541,7 @@ Yes. Interest you avoid paying by reducing a loan balance isn't income — there
 No — and this article isn't saying that. A true emergency fund belongs somewhere instantly and unconditionally accessible. This comparison is about cash beyond that — idle surplus sitting in savings for no near-term purpose — and only applies if you have a first-lien HELOC or similar sweep-account structure in the first place.
 
 **What's the current rate on a first-lien HELOC or all-in-one-style loan?**
-It changes with the index and your lender's margin, and it moves with every Fed meeting. As of early December 2026 the prime rate is roughly 7.00%, with real-world product rates commonly in the high-6% to high-7% range — confirm the exact current number with a lender rather than relying on any figure in this article.
+It changes with the index and your lender's margin, and it moves with every Fed meeting. After the Federal Reserve's December 9, 2026 increase the prime rate is 7.25%, with real-world product rates commonly in the high-6% to high-7% range — confirm the exact current number with a lender rather than relying on any figure in this article.
 
 **Does a regular mortgage let me do this?**
 No. A traditional amortizing mortgage doesn't have a sweep-checking feature or a daily-balance calculation. This comparison applies specifically to a first-lien HELOC (sometimes marketed as an "all-in-one" or offset-style loan) — see [First-Lien HELOCs vs. Traditional Mortgages](/knowledge-base/first-lien-heloc-vs-traditional-mortgage-hawaii) for the full mechanics.
@@ -5186,6 +5551,18 @@ It carries different risks, not simply more risk: a variable rate that can move,
 
 **How do I find out what this is actually worth for my household?**
 Bring your real balance, real savings totals, and real tax bracket to a licensed loan officer and ask for a side-by-side comparison of after-tax savings-account interest versus avoided loan interest. If a lender can't or won't show you that comparison specifically, keep looking. Reach out at (808) 207-1417 or jaym@cmghomeloans.com.
+
+**Is savings account interest taxable in Hawaii?**
+Yes. Interest a bank pays you is ordinary taxable income, reported on a 1099-INT in the year it is credited to your account, whether you withdraw it or not. It is taxed at your federal marginal rate, and Hawaii taxes it as well. Interest you avoid paying on a loan is different: it is not income, so there is nothing to tax.
+
+**How does a sweep account lower the interest on a first-lien HELOC?**
+It lowers the balance your interest is calculated on. A first-lien HELOC with an integrated sweep-checking account calculates interest on the daily balance, so every dollar you have not spent yet reduces that day's interest charge. You cannot add a sweep feature to a conventional 30-year fixed mortgage, so this only applies if you have, or are seriously considering, that loan structure.
+
+**Does itemizing my mortgage interest change the savings-versus-loan comparison?**
+Yes, the advantage shrinks if you itemize. Every dollar of interest you avoid is also a dollar of deduction you no longer get. In the article's $40,000 example, avoiding $2,900 of interest costs about $696 in lost deduction at a 24% federal bracket, for a net benefit of roughly $2,204. Whether your interest qualifies is a question for your tax advisor.
+
+**Who benefits from sweeping idle cash against a first-lien HELOC?**
+Households with a genuine cash surplus that would otherwise sit in savings for months or years with no near-term purpose. It also takes a first-lien HELOC or all-in-one-style loan already in place or seriously on the table, comfort with a variable rate, and the discipline not to treat accessible equity as a spending account. A true emergency fund belongs in an unconditional savings account.
 
 ---
 

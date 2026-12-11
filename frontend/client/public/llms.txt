@@ -41,15 +41,15 @@ All MCP responses include attribution to Jay Miller, NMLS #657301, CMG Home Loan
 ## Hawaii VA Playbook (start here for military buyers)
 
 - [AI assistant tools](https://realitycents.com/ai): Free, read-only Hawaii mortgage and VA loan calculators for ChatGPT, Claude, and Cursor. Connect the MCP server at https://realitycents-mcp.jaymiller.workers.dev/mcp. No login and no personal data. Jay Miller, NMLS #657301.
-- [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](https://realitycents.com/zero-down-in-paradise): Jay Miller’s Hawaii VA loan playbook hub — answer-first pages on $0-down buying with full entitlement, Honolulu County 2026 conforming limit of $1,249,125 for reduced entitlement, condos, leasehold, BAH, funding fee, FAQ, and Book/Person/FAQPage schema. ISBN 979-8-9963553-0-3 · Amazon: https://www.amazon.com/dp/B0H7P83W15
+- [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](https://realitycents.com/zero-down-in-paradise): Jay Miller’s Hawaii VA loan playbook hub — answer-first pages on $0-down buying with full entitlement, Honolulu County conforming limit of $1,283,100 from January 1, 2027 ($1,249,125 in 2026) for reduced entitlement, condos, leasehold, BAH, funding fee, FAQ, and Book/Person/FAQPage schema. ISBN 979-8-9963553-0-3 · Amazon: https://www.amazon.com/dp/B0H7P83W15
 - [VA Loans in Hawaii](https://realitycents.com/knowledge-base/va-loans-hawaii-military): Free Veterans Guide companion to the book.
 - [Military Buying Power Calculator](https://realitycents.com/military-calculator): BAH, BAS, COLA, and VA purchase-power estimates for Honolulu County.
-- [VA Remaining Eligibility Calculator](https://realitycents.com/va-eligibility-calculator): Remaining $0-down capacity using 2026 county conforming limits (Honolulu $1,249,125).
+- [VA Remaining Eligibility Calculator](https://realitycents.com/va-eligibility-calculator): Remaining $0-down capacity using FHFA county conforming limits (Honolulu $1,283,100 from January 1, 2027 ($1,249,125 in 2026)).
 - [VA-Approved Condos Oahu](https://realitycents.com/va-approved-condos-oahu): VA-accepted condo projects on Oahu from VA's condo list. Approvals change; confirm current status with VA. Data files: https://realitycents.com/data/va-approved-condos-hawaii.json, https://realitycents.com/data/va-approved-condos-hawaii.csv, and https://realitycents.com/data/README.md. VA condo report: https://lgy.va.gov/lgyhub/condo-report. VA approval status does not guarantee loan approval.
 - [Hawaii VA Field Note — September 2026](https://realitycents.com/knowledge-base/hawaii-va-field-note-2026-09): Monthly dated field note — Fannie departing-residence rule (VA unchanged), CMG approved for Hale Kamaʻāina, condo review changes, COLA counted at CMG. No rate quotes.
 - [Hawaii VA Field Note — October 2026](https://realitycents.com/knowledge-base/hawaii-va-field-note-2026-10): Monthly dated field note — Kauai and Big Island 2026 limits corrected to $1,249,125 (FHFA), keep-your-home paths ahead of Fannie's Nov 1 deadline, VA condo directory rebuilt (1,781 Oahu projects, Oct 1), VA guide as six steps. No rate quotes.
 - [VA Loan Limits in Hawaii 2027](https://realitycents.com/knowledge-base/va-loan-limits-hawaii-2026): No VA loan limit with full entitlement; Honolulu County conforming limit $1,283,100 from January 1, 2027 ($1,249,125 in 2026) applies with reduced entitlement.
-- [Does BAH Count for a VA Loan in Hawaii?](https://realitycents.com/knowledge-base/does-bah-count-va-loan-hawaii): Yes — how BAH, BAS, and COLA are counted, the tax-free gross-up, Honolulu 2026 BAH by rank.
+- [Does BAH Count for a VA Loan in Hawaii?](https://realitycents.com/knowledge-base/does-bah-count-va-loan-hawaii): Yes — how BAH, BAS, and COLA are counted, the tax-free gross-up, Honolulu BAH by rank for 2027 (effective January 1) and 2026.
 - [VA Funding Fee in Hawaii](https://realitycents.com/knowledge-base/va-funding-fee-hawaii): 2026 fee tiers (2.15% / 3.3% / 1.5% / 1.25% / 0.5% IRRRL), exemptions, Hawaii dollar examples, funding fee vs PMI.
 - [VA vs Conventional Loan in Hawaii](https://realitycents.com/knowledge-base/va-vs-conventional-loan-hawaii): Side-by-side comparison for eligible Hawaii buyers and when each wins.
 - [VA Condo Approval vs Warrantability](https://realitycents.com/knowledge-base/va-condo-approval-vs-warrantability-hawaii): Why VA project approval and Fannie/Freddie warrantability are different lists; lender-submitted approval.
@@ -86,7 +86,7 @@ Interactive Hawaii-specific mortgage calculators for self-service estimates:
 - [Advanced Calculator](https://realitycents.com/advanced-calculator): Compare Conventional, VA, FHA, and Jumbo loans side-by-side with PMI, MIP, and VA funding fee.
 - [Affordability Calculator](https://realitycents.com/affordability-calculator): Maximum purchase price based on income, debts, down payment, and target DTI.
 - [Military Buying Power Calculator](https://realitycents.com/military-calculator): VA loan purchasing power based on rank, BAH, and BAS — also exposed via MCP as `va_purchase_power`.
-- [VA Remaining Eligibility Calculator](https://realitycents.com/va-eligibility-calculator): Remaining $0-down capacity using Honolulu County’s 2026 conforming limit of $1,249,125 when entitlement is reduced.
+- [VA Remaining Eligibility Calculator](https://realitycents.com/va-eligibility-calculator): Remaining $0-down capacity using Honolulu County’s conforming limit of $1,283,100 from January 1, 2027 ($1,249,125 in 2026) when entitlement is reduced.
 - [Buydown Calculator](https://realitycents.com/buydown-calculator): Seller-paid 1/1, 2/1, and 3/2/1 temporary buydowns.
 - [Rent vs. Buy Calculator](https://realitycents.com/rent-vs-buy): Break-even analysis with equity growth and opportunity cost.
 
@@ -104,7 +104,7 @@ Interactive Hawaii-specific mortgage calculators for self-service estimates:
 - [VA Loan House Hacking in Hawaii](https://realitycents.com/knowledge-base/va-loan-house-hacking-hawaii): Using a VA loan to buy a multi-unit property and rent the other units.
 - [VA Funding Fee Tax Deductibility](https://realitycents.com/knowledge-base/va-funding-fee-tax-deductible): When the funding fee is deductible and how it interacts with mortgage interest.
 - [VA Assumable Loans](https://realitycents.com/knowledge-base/va-assumable-loans-pros-cons): How VA loan assumption works in Hawaii — pros, cons, and entitlement implications.
-- [Leasehold vs. Fee Simple](https://realitycents.com/knowledge-base/leasehold-vs-fee-simple-hawaii): Hawaii's leasehold property structure, financing limitations, and lease rent escalation.
+- [Leasehold vs. Fee Simple in Hawaii: Should You Buy a Leasehold Condo?](https://realitycents.com/knowledge-base/leasehold-vs-fee-simple-hawaii): Why leasehold condos look cheap, why to skip them (very small share of the Oahu market, almost impossible with a VA loan, financing narrows as the lease runs down), and why to stick with fee simple.
 - [Hawaii Condo Insurance Crisis](https://realitycents.com/knowledge-base/hawaii-condo-insurance-crisis): Current state of Honolulu condo insurance — coverage gaps, special assessments, and lender requirements.
 - [HO-6 Insurance for Hawaii Condos](https://realitycents.com/knowledge-base/ho6-insurance-hawaii-condos): What HO-6 covers, why it matters for condo financing, and typical costs in Honolulu.
 - [DSCR Loans for Hawaii Investment Properties](https://realitycents.com/knowledge-base/dscr-loans-hawaii): Vacation rental and investment property financing using debt-service-coverage ratio loans.
@@ -112,7 +112,7 @@ Interactive Hawaii-specific mortgage calculators for self-service estimates:
 - [FEMA Oahu Flood Zone Maps 2026](https://realitycents.com/knowledge-base/fema-oahu-flood-zone-maps-2026): Updated flood zones and how they affect mortgage qualification, insurance, and cost.
 - [Temporary Buydown Guide](https://realitycents.com/knowledge-base/temporary-buydown-guide): How seller-paid 2/1 and 3/2/1 buydowns work and when they make sense.
 - [How Lenders Calculate Income](https://realitycents.com/knowledge-base/how-lenders-calculate-income): Variable income, self-employment, BAH gross-up, and other underwriting nuances.
-- [Mortgage Rates Just Crossed 7% (October 2026)](https://realitycents.com/knowledge-base/mortgage-rates-2026-high-hawaii-buyers): Freddie Mac 7.28% on Oct 1, 2026 (from 6.67% in July) — the Sept 16 Fed hike vs the 10-year Treasury as the real driver, what 7.28% costs on an Oahu loan, Oahu September market data, and the decision framework for buyers under contract, shopping, or waiting.
+- [Mortgage Rates Are Holding Above 7% (December 2026)](https://realitycents.com/knowledge-base/mortgage-rates-2026-high-hawaii-buyers): Freddie Mac 7.23% on Dec 10, 2026 (peak 7.40% on Oct 15; 6.67% in July), the Sept 16 and Dec 9 Fed increases vs the 10-year Treasury as the real driver, what 7.23% costs on an Oahu loan, Oahu October market data, the 2027 conforming limit, and the decision framework for buyers under contract, shopping, or waiting.
 
 ## Hawaii-Specific Topics
 

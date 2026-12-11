@@ -10,7 +10,7 @@ import SEO from "@/components/SEO";
 import ContactActions from "@/components/ContactActions";
 import { BOOK } from "@/lib/book";
 import {
-  HONOLULU_CONFORMING_LIMIT_2026,
+  HONOLULU_LIMIT_BOTH_YEARS,
   IMAGES,
   IMAGE_ALTS,
   LENDER,
@@ -46,7 +46,6 @@ const ANSWER_PAGES = [
 ];
 
 
-const HONOLULU_LIMIT = HONOLULU_CONFORMING_LIMIT_2026.toLocaleString("en-US");
 const CONDO_COUNT = condoData.totalApproved.toLocaleString("en-US");
 const CONDO_CHECKED = (() => {
   const [y, m, d] = condoData.lastUpdated.split("-").map(Number);
@@ -73,7 +72,7 @@ const FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Is there a VA loan limit in Hawaii?",
-    a: `With full entitlement, no VA loan limit for $0 down. With reduced entitlement, county conforming limits apply. Honolulu County's 2026 single-family conforming limit is $${HONOLULU_LIMIT}.`,
+    a: `With full entitlement, no VA loan limit for $0 down. With reduced entitlement, county conforming limits apply. Honolulu County's single-family conforming limit is ${HONOLULU_LIMIT_BOTH_YEARS}.`,
   },
   {
     q: "Are Hawaii condos VA-approved?",
@@ -162,7 +161,7 @@ const TOOLS = [
   {
     href: "/va-eligibility-calculator",
     title: "VA Remaining Eligibility Calculator",
-    note: `Estimate remaining $0-down capacity using Honolulu County's 2026 conforming limit of $${HONOLULU_LIMIT}.`,
+    note: `Estimate remaining $0-down capacity using Honolulu County's conforming limit of ${HONOLULU_LIMIT_BOTH_YEARS}.`,
   },
   {
     href: "/military-calculator",
@@ -491,8 +490,8 @@ export default function ZeroDownInParadise() {
                 With full entitlement, there is no VA loan limit for a $0-down purchase
               </strong>; how much you can borrow depends on your income, debts, residual income, and lender approval. With <em>reduced</em> entitlement (for
               example, an existing VA loan still outstanding), county conforming limits apply. For Honolulu
-              County, the 2026 single-family conforming limit referenced in our Veterans Guide is{" "}
-              <strong className="text-navy">${HONOLULU_LIMIT}</strong>; always confirm the current FHFA/VA
+              County, the single-family conforming limit is{" "}
+              <strong className="text-navy">{HONOLULU_LIMIT_BOTH_YEARS}</strong>; always confirm the current FHFA/VA
               figures for the county where you are buying.
             </p>
             <p>
@@ -584,7 +583,7 @@ export default function ZeroDownInParadise() {
           </h2>
           <p className="text-muted-foreground text-center max-w-2xl mx-auto mb-10">
             Use these free RealityCents tools alongside the playbook. The remaining-eligibility
-            calculator uses Honolulu County’s 2026 single-family conforming limit of ${HONOLULU_LIMIT}
+            calculator uses Honolulu County’s single-family conforming limit of {HONOLULU_LIMIT_BOTH_YEARS}
             when entitlement is reduced.
           </p>
           <div className="overflow-x-auto rounded-xl border border-border bg-white">

@@ -39,5 +39,225 @@
         }
       ]
     }
+  },
+  "jumbo-loans-hawaii-luxury": {
+    "intro": "A jumbo loan is a mortgage above the conforming loan limit set by the Federal Housing Finance Agency. In Honolulu County that limit for a one-unit home is $1,249,125 for 2026 and $1,283,100 from January 1, 2027. If you need to borrow more, you need jumbo financing, which typically requires a higher credit score, a larger down payment and cash reserves.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "A jumbo loan is any mortgage above the FHFA conforming loan limit, which means Fannie Mae and Freddie Mac cannot purchase it.",
+      "The one-unit conforming limit in Honolulu, Kauai and Hawaii counties is $1,249,125 for 2026 and $1,283,100 from January 1, 2027, while Maui and Kalawao counties are $1,299,500 in both years.",
+      "Most jumbo lenders require a credit score of 700 or above, with the most favorable rates typically reserved for 740 and above.",
+      "A down payment of 10% to 20% is standard, though some programs go as low as 5% for well-qualified borrowers.",
+      "Lenders typically expect a debt-to-income ratio of 43% or lower and cash reserves equal to 6 to 12 months of mortgage payments."
+    ]
+  },
+  "credit-tips-mortgage-approval": {
+    "intro": "The three credit mistakes to avoid when buying a home in Hawaii are making large purchases on credit before closing, opening or closing credit accounts during the mortgage process, and paying off old collections without your lender's guidance. Lenders pull your credit again just before closing, so keep your credit profile unchanged from pre-approval until you have the keys.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Lenders pull your credit again just before closing, so new debt taken on during escrow can raise your debt-to-income ratio and lower your score.",
+      "Opening a new credit card, including a store card, creates a hard inquiry that lowers your score and changes your credit utilization.",
+      "Closing an old account reduces your total available credit, which can raise your utilization ratio and shorten your credit history.",
+      "A payment on an old collection updates its last-activity date, which can make the negative item look more recent and temporarily lower your score.",
+      "Disputing errors on your credit reports through the credit bureaus is one of the fastest legitimate ways to improve your score."
+    ]
+  },
+  "down-payment-assistance-hawaii": {
+    "intro": "Hawaii buyers can get down payment help from several sources. The Hawaii Housing Finance and Development Corporation offers a mortgage program with optional down payment assistance, the City and County of Honolulu offers a zero-interest loan of up to $40,000, FHA loans accept gift and employer funds, and VA and USDA loans offer zero-down financing for eligible borrowers.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "The City and County of Honolulu down payment loan program can provide eligible applicants up to $40,000 as a zero-fee, zero-interest loan with a 20-year term.",
+      "The Honolulu program requires that you be a first-time homebuyer or not have owned a home in the past 3 years, meet income limits, buy within the City and County of Honolulu, and complete a homebuyer education course.",
+      "The Hawaii Housing Finance and Development Corporation (HHFDC) mortgage program offers down payment assistance as a second mortgage, with income limits based on area median income.",
+      "FHA loans allow down payment funds from family gifts, employer assistance programs, state and local government programs, and non-profit organizations.",
+      "VA and USDA loans offer 100% financing for eligible borrowers, and USDA loans are limited to designated rural areas of Hawaii."
+    ]
+  },
+  "gift-funds-home-purchase": {
+    "intro": "Yes, you can use gift funds toward a Hawaii home purchase on most loan types. FHA loans allow a gift to cover the full 3.5% down payment, conventional loans accept gifts from a family member, domestic partner or fiancé, and VA buyers can use gifts for closing costs. Every gift needs a signed gift letter and a documented paper trail.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "FHA loans allow gift funds to cover 100% of the 3.5% down payment.",
+      "On a conventional loan the gift must come from a family member, domestic partner or fiancé.",
+      "A gift letter must list the donor's name, address and relationship to you, the dollar amount, the property address, a statement that no repayment is expected, and the donor's signature and date.",
+      "Lenders typically verify a gift with the donor's bank statement showing the withdrawal, your statement showing the deposit, and a copy of the check or wire confirmation.",
+      "Cash gifts should never be deposited; use a check or wire transfer so there is a paper trail."
+    ]
+  },
+  "escrow-process-hawaii": {
+    "intro": "In Hawaii, a licensed escrow company rather than an attorney holds the funds and documents and coordinates the closing. A typical escrow runs 30 to 45 days from accepted offer to closing. You sign documents first, and closing follows two full business days later, once the documents are recorded with the Bureau of Conveyances and funds are disbursed.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Hawaii uses licensed escrow companies rather than attorneys to handle real estate closings.",
+      "A typical Hawaii escrow runs 30 to 45 days from accepted offer to closing.",
+      "Closing occurs two full business days after all documents are signed, which allows time for recording with the Bureau of Conveyances.",
+      "Typical closing costs in Hawaii range from 2% to 5% of the purchase price.",
+      "Your lender provides a Closing Disclosure at least three business days before signing."
+    ]
+  },
+  "hoa-considerations-hawaii-condos": {
+    "intro": "Before you buy a Hawaii condo, check the HOA's monthly fee, reserve funding, delinquency rate, pending litigation, insurance and special assessments. Your lender counts the HOA fee in your debt-to-income ratio and reviews the association itself, so a building with weak finances can cost you more each month and can prevent financing altogether.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Lenders include the monthly HOA fee in your debt-to-income calculation, so a $600 fee counts the same as $600 of other monthly debt.",
+      "HOA fees for Hawaii condos range from a few hundred dollars to over $1,000 per month for luxury buildings.",
+      "Association issues that can prevent financing include more than 15% of units behind on dues, pending litigation, inadequate insurance coverage and single-entity ownership of too many units.",
+      "An underfunded reserve often leads to special assessments that can run into thousands or tens of thousands of dollars.",
+      "Documents to review before buying include the declaration, bylaws, recent board meeting minutes, operating budget, reserve study and any pending or recent special assessments."
+    ]
+  },
+  "home-inspection-tips-hawaii": {
+    "intro": "A Hawaii home purchase should include a general home inspection plus a professional termite inspection, with close attention to moisture, mold, salt air corrosion and wind resistance. Also check the FEMA flood map for the property and, on the Big Island, its lava zone, because flood insurance can be a significant expense and lava zones affect insurance availability and cost.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Both drywood and subterranean termites are prevalent in Hawaii, so a professional termite inspection is essential for any purchase.",
+      "Many Hawaii homes have an ongoing termite treatment contract, and you should ask whether one exists and whether it is transferable.",
+      "Big Island properties are categorized into lava zones 1 through 9, with Zone 1 the highest risk and Zone 9 the lowest.",
+      "If mold is suspected, a specialized mold inspection with air quality testing may be warranted.",
+      "Salt air near the ocean can corrode roofing, railings, electrical panels, HVAC equipment and plumbing fixtures."
+    ]
+  },
+  "mortgage-pre-approval-process": {
+    "intro": "A mortgage pre-approval is a lender's review of your actual financial documents that results in a conditional commitment to lend you a specific amount. The lender checks your credit, income, employment, assets and debt-to-income ratio. The process typically takes 1 to 3 business days, and most pre-approval letters are valid for 60 to 90 days.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Pre-qualification is an informal estimate based on self-reported information, while pre-approval is a review of your actual documents and carries more weight with sellers.",
+      "The pre-approval process typically takes 1 to 3 business days, and having all documents ready can speed it up.",
+      "Most pre-approval letters are valid for 60 to 90 days and can usually be updated quickly if your finances have not changed significantly.",
+      "Required documents include two years of federal tax returns, W-2s or 1099s for two years, pay stubs covering at least 30 days, and two months of bank statements.",
+      "Mortgage credit inquiries made within a 14 to 45 day window, depending on the scoring model, count as a single inquiry."
+    ]
+  },
+  "refinancing-hawaii-homeowners": {
+    "intro": "Refinancing your Hawaii mortgage makes sense when the savings will repay the cost before you plan to move. Refinancing typically costs 2% to 3% of the loan amount, so divide your total closing costs by your monthly savings to find the break-even point. If you plan to stay in the home longer than that, refinancing likely makes financial sense.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Refinancing typically costs 2% to 3% of the loan amount.",
+      "Your break-even point is your total closing costs divided by your monthly savings, so an $8,000 refinance that saves $200 a month breaks even in 40 months.",
+      "The classic rule of thumb is that refinancing is worthwhile when you can reduce your interest rate by at least 0.5 to 0.75 of a percentage point.",
+      "The three main types are rate-and-term, cash-out and streamline refinances.",
+      "Streamline refinances are available for FHA and VA loans and use simplified underwriting with less documentation for borrowers who are current on their loans."
+    ]
+  },
+  "hawaii-condo-insurance-crisis": {
+    "intro": "Hawaii's condo insurance crisis means a building's master insurance policy can decide whether you can finance a unit. Fannie Mae and Freddie Mac require condo buildings to carry 100% replacement cost coverage, and a conventional mortgage may be difficult or impossible in a building without it. Before making an offer, review the master policy, the association's financials and the building's lending eligibility.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Fannie Mae and Freddie Mac require a condo building's master policy to provide 100% replacement cost coverage.",
+      "Senate Bill 1044, enacted on July 7, 2025, is the state's main legislative response to the crisis.",
+      "SB 1044 authorizes the Hawaii Property Insurance Association to write property insurance, excluding hurricane coverage, for eligible condo buildings for up to 60 months per building.",
+      "SB 1044 reactivated the Hawaii Hurricane Relief Fund to offer hurricane insurance policies to high-rise condominiums.",
+      "Standard HO-6 policies in Hawaii typically do not cover floods or earthquakes, and hurricane coverage often carries a separate deductible, typically 2% to 5% of coverage."
+    ]
+  },
+  "how-lenders-calculate-income": {
+    "intro": "Lenders qualify you on documented, stable income that is likely to continue, which is often different from what you see on your pay stub. Salary is your annual pay divided by 12, variable income is averaged over two years, and self-employed income is based on taxable income, not gross revenue. That income is then measured against your monthly debts using debt-to-income ratios.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "For a salaried W-2 employee, qualifying income is annual salary divided by 12, so $96,000 a year counts as $8,000 a month.",
+      "Overtime, bonus and commission income is typically averaged over the most recent 24 months, and a declining trend may reduce or exclude it.",
+      "Self-employed borrowers provide two years of personal and business tax returns, and lenders use taxable income while adding back non-cash deductions such as depreciation.",
+      "Lenders typically count only 75% of gross rental income to account for vacancies and maintenance.",
+      "Non-taxable income such as Social Security can be grossed up by 25%, so $3,000 a month may count as $3,750."
+    ]
+  },
+  "ho6-insurance-hawaii-condos": {
+    "intro": "An HO-6 policy is the insurance you carry on your own condo unit, alongside the association's master policy on the building. It covers your unit's interior, your belongings, your personal liability and living expenses if the unit becomes uninhabitable. Mortgage lenders require it, and how much dwelling coverage you need depends on whether the master policy is bare walls-in or all-in.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "A bare walls-in master policy covers only the building structure and common areas, so your HO-6 must insure everything from the drywall inward.",
+      "An all-in master policy also covers original fixtures and installations, so your HO-6 mainly covers personal property, your own upgrades and liability.",
+      "Standard HO-6 policies include only $1,000 of loss assessment coverage, and increasing it to $25,000 to $50,000 or more is strongly recommended in Hawaii.",
+      "Under Fannie Mae and Freddie Mac guidelines, the maximum HO-6 deductible is generally 5% of the dwelling coverage amount.",
+      "Standard HO-6 policies do not cover flood or earthquake damage."
+    ]
+  },
+  "dscr-loans-hawaii": {
+    "intro": "A DSCR loan lets you qualify for a Hawaii investment property on the property's rental income instead of your personal income or tax returns. The lender divides expected monthly rent by the monthly payment of principal, interest, taxes, insurance and HOA dues, and typically wants a ratio of 1.0 or higher. Short-term rental income counts only where that use is legal.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "DSCR equals monthly rental income divided by monthly PITIA, which is principal, interest, taxes, insurance and association dues.",
+      "A property expected to rent for $4,000 a month with $3,200 in monthly PITIA has a DSCR of 1.25.",
+      "Lenders typically require a minimum DSCR of 1.00, and some accept ratios as low as 0.75 with a higher down payment.",
+      "Down payments typically run 20% to 25%, with 3 to 6 months of PITIA payments held in liquid reserves.",
+      "If a property is not legally zoned for short-term rental use, the lender uses the lower long-term market rent to calculate the DSCR."
+    ]
+  },
+  "va-loan-house-hacking-hawaii": {
+    "intro": "VA loan house hacking in Hawaii is real, but the rules are narrower than viral videos claim. You can buy a property with up to four units, you must live in one as your primary residence, and lenders typically count only 75% of the market rent from the others. With full VA entitlement there is no VA loan limit.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "A VA loan can finance a property with up to four residential units; five or more units is commercial real estate and is not eligible.",
+      "You generally must move in within 60 days of closing and live in the property for at least 12 months.",
+      "Lenders typically count 75% of the appraiser's fair market rent, or 75% of documented prior rents, for the units you do not occupy.",
+      "To use projected rent, lenders usually require cash reserves, often equal to six months of the total mortgage payment.",
+      "With partial entitlement, the VA uses the one-unit conforming limit even on a duplex or fourplex: $1,249,125 in Honolulu County for 2026 and $1,283,100 from January 1, 2027."
+    ]
+  },
+  "401k-loan-home-purchase": {
+    "intro": "Yes, you can borrow from your own 401k to help buy a home in Hawaii, as long as your employer's plan allows loans. You can borrow up to 50% of your vested balance, capped at $50,000, and use the money for your down payment, closing costs, prepaid items or reserves. You repay it, typically through payroll deductions over up to five years.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "The maximum 401k loan is 50% of your vested balance, with an IRS cap of $50,000 total regardless of balance.",
+      "Repayment is typically made through payroll deductions over up to five years, and the interest you pay goes back into your own account.",
+      "With most mortgage programs, the 401k loan repayment is generally not counted against your debt-to-income ratio.",
+      "Not every employer plan allows loans, so confirm with your plan administrator before counting on the funds.",
+      "If you leave your job with a balance you cannot repay, the outstanding amount is treated as a distribution, triggering income tax and potentially a 10% early withdrawal penalty."
+    ]
+  },
+  "fannie-mae-condo-guidelines-2026-hawaii": {
+    "intro": "Fannie Mae and Freddie Mac tightened condo project reviews in 2026. Limited reviews ended August 3, 2026, so a conventional loan on most Hawaii condos requires a full review of the association's budget, reserves, insurance and delinquencies. On January 4, 2027, the minimum reserve allocation rises from 10% to 15% of annual budgeted assessment income. Check the building before you make an offer.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Fannie Mae Lender Letter LL-2026-03 and Freddie Mac Bulletin 2026-C were both issued on March 18, 2026.",
+      "The limited review process was retired on August 3, 2026, so a conventional condo loan in an established project needs a Full Review or a Waiver of Project Review.",
+      "The Waiver of Project Review covers only projects with 10 or fewer units, up from 4 previously.",
+      "On January 4, 2027, the minimum reserve allocation increases from 10% to 15% of the association's annual budgeted assessment income.",
+      "A full review requires 100% replacement cost insurance with a maximum deductible of $50,000 per unit and no more than 15% of units 60 or more days past due."
+    ]
+  },
+  "fha-loans-hawaii-explained": {
+    "intro": "An FHA loan lets you buy a home in Hawaii with as little as 3.5% down if your credit score is 580 or higher, or 10% down with a score of 500 to 579. The one-unit FHA loan limit in Honolulu County is $828,000 for both 2026 and 2027, so with 3.5% down the maximum FHA purchase price is about $858,000.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "The minimum down payment is 3.5% with a credit score of 580 or higher, and 10% with a score of 500 to 579.",
+      "The one-unit FHA loan limit for Honolulu County is $828,000 for both 2026 and 2027, and a Honolulu condo uses the same limit.",
+      "FHA allows debt-to-income ratios up to 50% in some cases with compensating factors.",
+      "The upfront mortgage insurance premium is 1.75% of the loan amount and is typically financed into the loan.",
+      "If you put less than 10% down, FHA mortgage insurance stays for the life of the loan."
+    ]
+  },
+  "conventional-loans-hawaii": {
+    "intro": "A conventional loan is a mortgage that is not insured or guaranteed by a government agency such as FHA, VA or USDA. In Hawaii it typically fits buyers with a credit score of 680 or higher and at least 5% down. The one-unit conforming loan limit in Honolulu County is $1,249,125 for 2026 and $1,283,100 from January 1, 2027.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "The one-unit conforming loan limit in Honolulu, Kauai and Hawaii counties is $1,249,125 for 2026 and $1,283,100 from January 1, 2027.",
+      "Maui and Kalawao counties have a one-unit conforming loan limit of $1,299,500 in both 2026 and 2027.",
+      "The minimum credit score for most conventional programs is 620, and scores of 740 and above earn the most favorable rates.",
+      "Conventional 97 allows as little as 3% down for first-time buyers, and putting 20% or more down avoids PMI entirely.",
+      "You can request PMI removal when your loan balance reaches 80% of the original home value, and it is removed automatically at 78%."
+    ]
+  },
+  "fema-oahu-flood-zone-maps-2026": {
+    "intro": "FEMA's updated Flood Insurance Rate Maps for the City and County of Honolulu carry an effective date of June 10, 2026, and place approximately 3,492 Oahu parcels in a Special Flood Hazard Area for the first time. If your home is in one of these zones and you have a federally backed mortgage, you are required to carry flood insurance.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "The updated maps redraw flood zones along nearly 100 miles of Oahu streams.",
+      "Conventional, FHA, VA and USDA loans all require a flood insurance policy when the home sits in a Special Flood Hazard Area, typically Zones A, AE, V or VE.",
+      "In a low-to-moderate risk zone, typically Zone X, flood insurance is optional.",
+      "If a loan servicer finds a newly mapped home without coverage, it sends a notice giving the owner 45 days to obtain a policy before force-placing one.",
+      "The National Flood Insurance Program has a standard 30-day waiting period before a new flood insurance policy takes effect."
+    ]
+  },
+  "income-needed-buy-home-hawaii-2026": {
+    "intro": "The income you need to buy a home in Hawaii depends on your debt-to-income ratio: your total monthly debts, including the full housing payment, divided by your gross monthly income. In this article's April 2026 example, a $700,000 home with 20% down on a conventional loan takes roughly $106,000 in household income at 43% DTI with no other debt.",
+    "keyFactsLabel": "Key facts",
+    "keyFacts": [
+      "Conventional loans typically cap at 43% to 45% debt-to-income, and FHA loans can go up to 50% with compensating factors such as good credit and cash reserves.",
+      "A $500 monthly car payment raises the income you need by roughly $14,000 a year at 43% DTI.",
+      "A $500 monthly HOA fee adds roughly $14,000 to the income you need, because the full amount counts toward your DTI.",
+      "With an FHA loan at 3.5% down, you need $24,500 to buy a $700,000 home instead of $140,000 at 20% down.",
+      "For military buyers, BAH and COLA count as qualifying income."
+    ]
   }
 }

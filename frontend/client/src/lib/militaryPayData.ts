@@ -3,7 +3,7 @@ import { DEFAULT_PROPERTY_TAX_RATE, defaultMonthlyPropertyTax, monthlyPI, vaFund
 // 2026 Military Pay Data for RealityCents Military Buying Power Calculator
 // Sources:
 //   Base Pay: navycs.com/charts/2026-military-pay-chart.html (DFAS 2026 tables, 3.8% raise)
-//   BAH: veteran.com/bah-rates-state/hawaii/ (Honolulu County HI408, 2026)
+//   BAH: veteran.com/bah-rates-state/hawaii/ (Honolulu County HI408, 2026); 2027 table added below, switches January 1, 2027
 //   BAS: $476.95 enlisted, $328.48 officers (2026)
 //   COLA Spendable Income: travel.dod.mil CY 2026 Spendable Income Table (Effective Feb 1, 2026)
 //   COLA Index: Oahu CONUS COLA index = 120
@@ -127,6 +127,47 @@ const BAH_HONOLULU: Record<PayGrade, [number, number]> = {
   "O-10": [5040, 4494],
 };
 
+// 2027 BAH Rates for Honolulu County (MHA HI408), effective January 1, 2027.
+// DoD released the 2027 rates on December 10, 2026. Values below were taken from two secondary tables that
+// agree on all 48 figures (mybaseguide.com/bah/hawaii and pcscalculator.net/bases/mcb-hawaii); confirm against
+// the DTMO PDF (travel.dod.mil) when convenient.
+const BAH_HONOLULU_2027: Record<PayGrade, [number, number]> = {
+  "E-1": [3423, 2709],
+  "E-2": [3423, 2709],
+  "E-3": [3423, 2709],
+  "E-4": [3423, 2709],
+  "E-5": [3705, 2991],
+  "E-6": [4032, 3174],
+  "E-7": [4212, 3438],
+  "E-8": [4410, 3774],
+  "E-9": [4638, 3864],
+  "W-1": [4050, 3336],
+  "W-2": [4293, 3771],
+  "W-3": [4536, 3876],
+  "W-4": [4677, 4068],
+  "W-5": [4851, 4254],
+  "O-1E": [4248, 3702],
+  "O-2E": [4500, 3843],
+  "O-3E": [4704, 4020],
+  "O-1": [3750, 3141],
+  "O-2": [4029, 3612],
+  "O-3": [4530, 3909],
+  "O-4": [4908, 4221],
+  "O-5": [5178, 4332],
+  "O-6": [5223, 4512],
+  "O-7": [5265, 4593],
+  "O-8": [5265, 4593], // Use O-7 rates (not published separately)
+  "O-9": [5265, 4593],
+  "O-10": [5265, 4593],
+};
+
+/** BAH runs by calendar year; 2027 rates apply from midnight January 1, 2027, Hawaii time. */
+const BAH_2027_START_MS = Date.parse("2027-01-01T00:00:00-10:00");
+
+export function bahRateYear(now: Date = new Date()): 2026 | 2027 {
+  return now.getTime() >= BAH_2027_START_MS ? 2027 : 2026;
+}
+
 // BAS Rates 2026
 const BAS_ENLISTED = 476.95;
 const BAS_OFFICER = 328.48;
@@ -203,8 +244,8 @@ export function getBasePay(grade: PayGrade, yearsOfService: number): number {
   return pay;
 }
 
-export function getBAH(grade: PayGrade, hasDependents: boolean): number {
-  const rates = BAH_HONOLULU[grade];
+export function getBAH(grade: PayGrade, hasDependents: boolean, now: Date = new Date()): number {
+  const rates = (bahRateYear(now) === 2027 ? BAH_HONOLULU_2027 : BAH_HONOLULU)[grade];
   if (!rates) return 0;
   return hasDependents ? rates[0] : rates[1];
 }

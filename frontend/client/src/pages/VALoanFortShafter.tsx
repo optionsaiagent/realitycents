@@ -122,7 +122,7 @@ const NEIGHBORHOODS = [
 const FAQS = [
   {
     q: "I used my VA loan at my last duty station. Can I use it again at Fort Shafter?",
-    a: "Yes, if you have remaining entitlement. Your entitlement in use is based on the original loan amount of any VA loan not yet restored (generally 25% of that original amount); your Certificate of Eligibility shows the exact figure. In Honolulu County, remaining entitlement is 25% of the 2026 conforming limit of $1,249,125 ($312,281) minus the entitlement in use, and your $0-down ceiling is about four times the remaining entitlement. Above that, the down payment is 25% of the difference only. With full entitlement there is no VA loan limit; how much you can borrow depends on income, credit, residual income, and lender approval.",
+    a: "Yes, if you have remaining entitlement. Your entitlement in use is based on the original loan amount of any VA loan not yet restored (generally 25% of that original amount); your Certificate of Eligibility shows the exact figure. In Honolulu County, remaining entitlement is 25% of the county conforming limit ($1,283,100 from January 1, 2027, which makes the 25% figure $320,775; in 2026 it was $1,249,125 and $312,281) minus the entitlement in use, and your $0-down ceiling is about four times the remaining entitlement. Above that, the down payment is 25% of the difference only. With full entitlement there is no VA loan limit; how much you can borrow depends on income, credit, residual income, and lender approval.",
     hasLink: true,
   },
   {
@@ -132,12 +132,12 @@ const FAQS = [
   },
   {
     q: "I'm a senior officer. Are there homes above the VA loan limit?",
-    a: "With full entitlement, there is no VA loan limit. With reduced entitlement, Honolulu County's 2026 single-family conforming limit is $1,249,125. Above your remaining $0-down capacity, you'd put 25% down on the difference only. For a $1.4M home with little remaining capacity, that's about $37,700 down instead of the $280,000 conventional would require. Still a massive advantage.",
+    a: "With full entitlement, there is no VA loan limit. With reduced entitlement, Honolulu County's single-family conforming limit is $1,283,100 from January 1, 2027 ($1,249,125 in 2026). Above your remaining $0-down capacity, you'd put 25% down on the difference only. For a $1.4M home with little remaining capacity, that's about $37,700 down instead of the $280,000 conventional would require. Still a massive advantage.",
     hasLink: false,
   },
   {
     q: "Should I buy or rent if I'm only here 2–3 years?",
-    a: "Honest answer: at your rank, the math almost always favors buying. Your BAH covers a significant portion of the payment, Oahu appreciation has historically supported short holds, and your rental demand when you PCS is built in — Fort Shafter always has incoming personnel who need housing. I'll give you a straight opinion when we talk — not a sales pitch.",
+    a: "Short answer: at your rank, the math almost always favors buying. Your BAH covers a significant portion of the payment, Oahu appreciation has historically supported short holds, and your rental demand when you PCS is built in — Fort Shafter always has incoming personnel who need housing. I'll give you a straight opinion when we talk — not a sales pitch.",
     hasLink: false,
   },
 ];
@@ -339,8 +339,8 @@ export default function VALoanFortShafter() {
             <QuarterlyBadge label="Rate-dependent · Q1 2026" />
           </div>
           <p className="text-foreground/70 font-body mb-2">
-            With full entitlement, there is no VA loan limit for a $0-down purchase; how much you can borrow depends on your income, debts, residual income, and lender approval. Honolulu County's 2026 single-family
-            conforming limit of <strong className="text-foreground">$1,249,125</strong> applies
+            With full entitlement, there is no VA loan limit for a $0-down purchase; how much you can borrow depends on your income, debts, residual income, and lender approval. Honolulu County's single-family
+            conforming limit of <strong className="text-foreground">$1,283,100</strong> from January 1, 2027 ($1,249,125 in 2026) applies
             only with reduced entitlement. Here's how BAH maps to realistic scenarios by rank.
           </p>
           <div className="flex items-center gap-2 mb-6">
