@@ -48,7 +48,7 @@ const TOOLS: { name: string; summary: string }[] = [
   {
     name: "va_purchase_power",
     summary:
-      "Honolulu County military income (base pay, BAH, BAS, COLA) and VA purchase price from pay grade, years of service and dependents, using 2026 pay tables.",
+      "Honolulu County military income (base pay, BAH, BAS, COLA) and VA purchase price from pay grade, years of service and dependents. Honolulu BAH switches to the 2027 table on January 1, 2027; base pay and BAS are 2026 until the 2027 tables are published.",
   },
   {
     name: "va_remaining_entitlement",
@@ -72,7 +72,7 @@ const TOOLS: { name: string; summary: string }[] = [
   {
     name: "hawaii_mortgage_guidance",
     summary:
-      "Short factual notes on Hawaii topics (property tax, VA loans, leasehold vs fee simple, VA condo approval, 2026 loan limits, BAH/COLA, closing costs, pre-approval steps), drawn from RealityCents articles.",
+      "Short factual notes on Hawaii topics (property tax, VA loans, leasehold vs fee simple, VA condo approval, 2026 and 2027 loan limits, BAH/COLA, closing costs, pre-approval steps), drawn from RealityCents articles.",
   },
   {
     name: "lookup_va_condo",
@@ -124,7 +124,7 @@ const AI_FAQS: { q: string; a: string }[] = [
   },
   {
     q: "Where do the numbers come from?",
-    a: "From the same code and 2026 tables as the realitycents.com calculators (FHFA limits, Honolulu BAH, VA funding-fee tiers), maintained by Jay Miller, NMLS #657301.",
+    a: "From the same code and tables as the realitycents.com calculators (FHFA limits and Honolulu BAH for the current year, switching to the 2027 figures on January 1, 2027; VA funding-fee tiers), maintained by Jay Miller, NMLS #657301.",
   },
 ];
 
@@ -244,7 +244,7 @@ export default function AITools() {
 
       <PageHero
         title="Hawaii mortgage and VA loan calculators for your AI assistant"
-        subtitle="Server URL · Streamable HTTP · No auth · Official MCP Registry: io.github.jaymiller-cmg/mortgage-hawaii · Last updated: October 1, 2026"
+        subtitle="Server URL · Streamable HTTP · No auth · Official MCP Registry: io.github.jaymiller-cmg/mortgage-hawaii · Last updated: December 11, 2026"
         image={IMAGES.heroCalculator}
         compact
       />
@@ -415,9 +415,9 @@ export default function AITools() {
           <div>
             <h2 className="font-display text-2xl text-navy mb-3">Data behind the tools</h2>
             <ul className="list-disc pl-5 space-y-2 text-muted-foreground leading-relaxed">
-              <li>2026 FHFA county conforming limits (Honolulu $1,249,125)</li>
-              <li>2026 Honolulu County BAH (MHA HI408)</li>
-              <li>2026 BAS</li>
+              <li>FHFA county conforming limits: Honolulu $1,283,100 from January 1, 2027 ($1,249,125 in 2026)</li>
+              <li>Honolulu County BAH (MHA HI408): the 2027 table from January 1, 2027, the 2026 table before that</li>
+              <li>2026 base pay and BAS (2027 tables not yet published)</li>
               <li>VA funding fee tiers</li>
               <li>Honolulu 0.35% property-tax planning default</li>
             </ul>

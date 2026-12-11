@@ -227,8 +227,8 @@ const STATIC_PAGES = {
     ],
   },
   "/buydown-calculator": {
-    title: "Temporary Buydown Calculator — 1/1, 2/1 & 3/2/1 Buydowns | Hawaii Mortgage",
-    description: "Calculate seller credits for 1/1, 2/1, and 3/2/1 temporary mortgage buydowns. See exactly how much a seller needs to contribute to reduce your rate in Years 1–3. Free tool for Hawaii homebuyers.",
+    title: "Temporary Buydown Calculator — 1/0, 2/1 & 3/2/1 Buydowns | Hawaii Mortgage",
+    description: "Calculate seller credits for 1/0, 2/1, and 3/2/1 temporary mortgage buydowns. See exactly how much a seller needs to contribute to reduce your rate in Years 1–3. Free tool for Hawaii homebuyers.",
     keywords: "temporary buydown calculator, 2/1 buydown, 3/2/1 buydown, seller credit calculator, mortgage buydown Hawaii, interest rate buydown",
     schema: [
       {
@@ -980,7 +980,7 @@ const STATIC_PAGES = {
           { "@type": "Question", name: "What is the RealityCents MCP server?", acceptedAnswer: { "@type": "Answer", text: "A free, read-only Model Context Protocol server with 10 Hawaii mortgage and VA loan tools, including an Oahu VA-approved condo lookup. It is listed in the official MCP Registry as io.github.jaymiller-cmg/mortgage-hawaii." } },
           { "@type": "Question", name: "Does it collect personal information?", acceptedAnswer: { "@type": "Answer", text: "No. The tools never ask for a name, email, phone, SSN, or address, and there is no login." } },
           { "@type": "Question", name: "Is the result a loan offer or pre-approval?", acceptedAnswer: { "@type": "Answer", text: "No. Results are educational estimates, and rates are examples, not quotes. For a real number, get pre-approved with a licensed loan officer." } },
-          { "@type": "Question", name: "Where do the numbers come from?", acceptedAnswer: { "@type": "Answer", text: "From the same code and 2026 tables as the realitycents.com calculators (FHFA limits, Honolulu BAH, VA funding-fee tiers), maintained by Jay Miller, NMLS #657301." } },
+          { "@type": "Question", name: "Where do the numbers come from?", acceptedAnswer: { "@type": "Answer", text: "From the same code and tables as the realitycents.com calculators (FHFA limits and Honolulu BAH for the current year, switching to the 2027 figures on January 1, 2027; VA funding-fee tiers), maintained by Jay Miller, NMLS #657301." } },
         ],
       },
     ],
