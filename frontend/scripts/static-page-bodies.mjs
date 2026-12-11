@@ -326,8 +326,8 @@ export const STATIC_PAGE_BODIES = {
 
   "/buydown-calculator": `
     <main>
-      <h1>Temporary Buydown Calculator — 1/1, 2/1 &amp; 3/2/1 Buydowns</h1>
-      <p>Calculate the exact seller credit needed for temporary mortgage rate buydowns. Compare 1/1, 2/1, and 3/2/1 buydown structures to see how much a seller needs to contribute to reduce your interest rate in the early years of your loan.</p>
+      <h1>Temporary Buydown Calculator — 1/0, 2/1 &amp; 3/2/1 Buydowns</h1>
+      <p>Calculate the exact seller credit needed for temporary mortgage rate buydowns. Compare 1/0, 2/1, and 3/2/1 buydown structures to see how much a seller needs to contribute to reduce your interest rate in the early years of your loan.</p>
       <p><a href="${BASE_URL}/ai">Use this Hawaii mortgage calculator in ChatGPT, Claude, or Cursor</a></p>
       <section>
         <h2>How Temporary Buydowns Work</h2>
@@ -891,7 +891,7 @@ export const STATIC_PAGE_BODIES = {
   "/ai": `
     <main>
       <h1>Hawaii mortgage and VA loan calculators for your AI assistant</h1>
-      <p>Server URL · Streamable HTTP · No auth · Official MCP Registry: io.github.jaymiller-cmg/mortgage-hawaii · Last updated: October 1, 2026</p>
+      <p>Server URL · Streamable HTTP · No auth · Official MCP Registry: io.github.jaymiller-cmg/mortgage-hawaii · Last updated: December 11, 2026</p>
       <p>RealityCents runs a free, read-only MCP server that gives ChatGPT, Claude, Cursor and other AI assistants the same Hawaii mortgage and VA loan math as the calculators on realitycents.com: monthly payment, affordability, VA purchase power from rank, remaining VA entitlement by county, loan comparisons, buydowns, rent vs. buy, 2026 Hawaii loan-limit guidance, and an Oahu VA-approved condo lookup. There is no login and no personal data. Built by Jay Miller, NMLS #657301, author of <em>Zero Down in Paradise</em>.</p>
       <p>The math is the same math as the calculators on realitycents.com. Results are estimates only. Rates are examples, not quotes.</p>
       <section>
@@ -912,12 +912,12 @@ export const STATIC_PAGE_BODIES = {
         <ul>
           <li><strong>calculate_mortgage_payment</strong> — Monthly payment (principal &amp; interest, Hawaii property tax, insurance, HOA, plus PMI, FHA MIP or VA funding fee) for conventional, FHA, VA or jumbo.</li>
           <li><strong>calculate_affordability</strong> — Estimated maximum purchase price from gross monthly income, debts and a DTI target.</li>
-          <li><strong>va_purchase_power</strong> — Honolulu County military income (base pay, BAH, BAS, COLA) and VA purchase price from pay grade, years of service and dependents, using 2026 pay tables.</li>
+          <li><strong>va_purchase_power</strong> — Honolulu County military income (base pay, BAH, BAS, COLA) and VA purchase price from pay grade, years of service and dependents. Honolulu BAH switches to the 2027 table on January 1, 2027; base pay and BAS are 2026 until the 2027 tables are published.</li>
           <li><strong>va_remaining_entitlement</strong> — Remaining VA entitlement by Hawaii county, max $0-down loan, and the 25% down payment above that.</li>
           <li><strong>compare_loans</strong> — Side-by-side comparison of 2–4 loan scenarios: payment, illustrative cash to close, total interest.</li>
           <li><strong>calculate_buydown</strong> — Year-by-year payments and cost of a 2-1, 1-0 or 3-2-1 temporary buydown, or permanent discount points.</li>
           <li><strong>rent_vs_buy</strong> — Cumulative rent vs. the net cost of buying over a holding period.</li>
-          <li><strong>hawaii_mortgage_guidance</strong> — Short factual notes on Hawaii topics (property tax, VA loans, leasehold vs fee simple, VA condo approval, 2026 loan limits, BAH/COLA, closing costs, pre-approval steps), drawn from RealityCents articles.</li>
+          <li><strong>hawaii_mortgage_guidance</strong> — Short factual notes on Hawaii topics (property tax, VA loans, leasehold vs fee simple, VA condo approval, 2026 and 2027 loan limits, BAH/COLA, closing costs, pre-approval steps), drawn from RealityCents articles.</li>
           <li><strong>lookup_va_condo</strong>: Checks whether an Oahu condo project is on the VA's accepted condo list by name, building address, or VA ID, with the data date and the VA's lookup link. VA approval status does not guarantee loan approval.</li>
           <li><strong>get_preapproval_link</strong> — Jay Miller's CMG Home Loans application link and business contact.</li>
         </ul>
@@ -970,9 +970,9 @@ export const STATIC_PAGE_BODIES = {
       <section>
         <h2>Data behind the tools</h2>
         <ul>
-          <li>2026 FHFA county conforming limits (Honolulu $1,249,125)</li>
-          <li>2026 Honolulu County BAH (MHA HI408)</li>
-          <li>2026 BAS</li>
+          <li>FHFA county conforming limits: Honolulu $1,283,100 from January 1, 2027 ($1,249,125 in 2026)</li>
+          <li>Honolulu County BAH (MHA HI408): the 2027 table from January 1, 2027, the 2026 table before that</li>
+          <li>2026 base pay and BAS (2027 tables not yet published)</li>
           <li>VA funding fee tiers</li>
           <li>Honolulu 0.35% property-tax planning default</li>
         </ul>
@@ -994,7 +994,7 @@ export const STATIC_PAGE_BODIES = {
           <dt>Is the result a loan offer or pre-approval?</dt>
           <dd>No. Results are educational estimates, and rates are examples, not quotes. For a real number, get pre-approved with a licensed loan officer.</dd>
           <dt>Where do the numbers come from?</dt>
-          <dd>From the same code and 2026 tables as the realitycents.com calculators (FHFA limits, Honolulu BAH, VA funding-fee tiers), maintained by Jay Miller, NMLS #657301.</dd>
+          <dd>From the same code and tables as the realitycents.com calculators (FHFA limits and Honolulu BAH for the current year, switching to the 2027 figures on January 1, 2027; VA funding-fee tiers), maintained by Jay Miller, NMLS #657301.</dd>
         </dl>
       </section>
       <section>

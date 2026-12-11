@@ -19,12 +19,12 @@ Free, read-only Hawaii mortgage and VA loan calculator server for AI assistants 
 
 - **`calculate_mortgage_payment`** — Monthly payment (principal & interest, Hawaii property tax, insurance, HOA, plus PMI, FHA MIP or VA funding fee) for conventional, FHA, VA or jumbo.
 - **`calculate_affordability`** — Estimated maximum purchase price from gross monthly income, debts and a DTI target.
-- **`va_purchase_power`** — Honolulu County military income (base pay, BAH, BAS, COLA) and VA purchase price from pay grade, years of service and dependents, using 2026 pay tables.
+- **`va_purchase_power`** — Honolulu County military income (base pay, BAH, BAS, COLA) and VA purchase price from pay grade, years of service and dependents. Honolulu BAH switches to the 2027 table on January 1, 2027; base pay and BAS are 2026 until the 2027 tables are published.
 - **`va_remaining_entitlement`** — Remaining VA entitlement by Hawaii county, max $0-down loan, and the 25% down payment above that.
 - **`compare_loans`** — Side-by-side comparison of 2–4 loan scenarios: payment, illustrative cash to close, total interest.
 - **`calculate_buydown`** — Year-by-year payments and cost of a 2-1, 1-0 or 3-2-1 temporary buydown, or permanent discount points.
 - **`rent_vs_buy`** — Cumulative rent vs. the net cost of buying over a holding period.
-- **`hawaii_mortgage_guidance`** — Short factual notes on Hawaii topics (property tax, VA loans, leasehold vs fee simple, VA condo approval, 2026 loan limits, BAH/COLA, closing costs, pre-approval steps), drawn from RealityCents articles.
+- **`hawaii_mortgage_guidance`** — Short factual notes on Hawaii topics (property tax, VA loans, leasehold vs fee simple, VA condo approval, 2026 and 2027 loan limits, BAH/COLA, closing costs, pre-approval steps), drawn from RealityCents articles.
 - **`lookup_va_condo`**: Checks whether an Oahu condo project is on the VA's accepted condo list, by project name, building address, or VA condo ID. Returns the VA status, VA ID, the data date, and the VA's official lookup link to verify. Oahu only for now. VA approval status does not guarantee loan approval.
 - **`get_preapproval_link`** — Jay Miller's CMG Home Loans application link and business contact.
 
@@ -88,7 +88,7 @@ Interactive Hawaii-specific mortgage calculators for self-service estimates:
 - [Affordability Calculator](https://realitycents.com/affordability-calculator): Maximum purchase price based on income, debts, down payment, and target DTI.
 - [Military Buying Power Calculator](https://realitycents.com/military-calculator): VA loan purchasing power based on rank, BAH, and BAS — also exposed via MCP as `va_purchase_power`.
 - [VA Remaining Eligibility Calculator](https://realitycents.com/va-eligibility-calculator): Remaining $0-down capacity using Honolulu County’s conforming limit of $1,283,100 from January 1, 2027 ($1,249,125 in 2026) when entitlement is reduced.
-- [Buydown Calculator](https://realitycents.com/buydown-calculator): Seller-paid 1/1, 2/1, and 3/2/1 temporary buydowns.
+- [Buydown Calculator](https://realitycents.com/buydown-calculator): Seller-paid 1/0, 2/1, and 3/2/1 temporary buydowns.
 - [Rent vs. Buy Calculator](https://realitycents.com/rent-vs-buy): Break-even analysis with equity growth and opportunity cost.
 
 ## First-lien HELOC / All In One Loan™

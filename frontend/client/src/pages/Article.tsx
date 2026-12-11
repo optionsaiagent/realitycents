@@ -58,7 +58,7 @@ const CALCULATOR_LINKS: Record<string, { href: string; title: string; excerpt: s
   "temporary-buydown-guide": {
     href: "/buydown-calculator",
     title: "Temporary Buydown Calculator",
-    excerpt: "Compare 1/1, 2/1, and 3/2/1 buydown structures side-by-side. Enter your loan amount and rate to see exact seller credit amounts and year-by-year payment tables.",
+    excerpt: "Compare 1/0, 2/1, and 3/2/1 buydown structures side-by-side. Enter your loan amount and rate to see exact seller credit amounts and year-by-year payment tables.",
     label: "Try the Calculator",
   },
 };

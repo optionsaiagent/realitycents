@@ -1,6 +1,6 @@
 /*
  * Pacific Modernism — Temporary Buydown Calculator
- * Compares 1/1, 2/1, and 3/2/1 buydown structures side-by-side
+ * Compares 1/0, 2/1, and 3/2/1 buydown structures side-by-side
  * Reads loan & rate from URL params for cross-calculator data passing
  */
 import { useState, useMemo, useEffect } from "react";
@@ -277,7 +277,7 @@ export default function BuydownCalculator() {
   // Calculate all three buydown types
   const buydowns = useMemo(() => [
     calculateBuydown(
-      "1/1 Buydown", "1/1",
+      "1/0 Buydown", "1/0",
       "Rate reduced by 1% for Year 1, then note rate from Year 2 onward",
       [1],
       loanAmount, noteRate, loanTerm
@@ -301,15 +301,15 @@ export default function BuydownCalculator() {
   return (
     <Layout>
       <SEO
-        title="Temporary Buydown Calculator — 1/1, 2/1 & 3/2/1 Buydowns | Hawaii Mortgage"
-        description="Calculate seller credits for 1/1, 2/1, and 3/2/1 temporary mortgage buydowns. See exactly how much a seller needs to contribute to reduce your rate in Years 1–3. Free tool for Hawaii homebuyers."
+        title="Temporary Buydown Calculator — 1/0, 2/1 & 3/2/1 Buydowns | Hawaii Mortgage"
+        description="Calculate seller credits for 1/0, 2/1, and 3/2/1 temporary mortgage buydowns. See exactly how much a seller needs to contribute to reduce your rate in Years 1–3. Free tool for Hawaii homebuyers."
         url="/buydown-calculator"
         keywords="temporary buydown calculator, 2/1 buydown, 3/2/1 buydown, seller credit calculator, mortgage buydown Hawaii, interest rate buydown"
       />
 
       <PageHero
         title="Temporary Buydown Calculator"
-        subtitle="Compare 1/1, 2/1, and 3/2/1 buydown structures to see how much a seller credit can reduce your payments in the early years of your loan."
+        subtitle="Compare 1/0, 2/1, and 3/2/1 buydown structures to see how much a seller credit can reduce your payments in the early years of your loan."
         image={IMAGES.heroCalculator}
         compact
         className="no-print"
@@ -477,7 +477,7 @@ export default function BuydownCalculator() {
                 <div className="w-8 h-8 rounded-full bg-navy text-white flex items-center justify-center shrink-0 text-xs font-body font-bold">1</div>
                 <div>
                   <p className="font-body font-semibold text-navy mb-0.5">Choose your buydown</p>
-                  <p>The 2/1 buydown is the most common. The 3/2/1 offers the biggest Year 1 savings but costs more. The 1/1 is the most affordable option.</p>
+                  <p>The 2/1 buydown is the most common. The 3/2/1 offers the biggest Year 1 savings but costs more. The 1/0 (1% off for the first year only) is the most affordable option.</p>
                 </div>
               </div>
               <div className="flex items-start gap-3">

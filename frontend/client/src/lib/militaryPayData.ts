@@ -128,9 +128,9 @@ const BAH_HONOLULU: Record<PayGrade, [number, number]> = {
 };
 
 // 2027 BAH Rates for Honolulu County (MHA HI408), effective January 1, 2027.
-// DoD released the 2027 rates on December 10, 2026. Values below were taken from two secondary tables that
-// agree on all 48 figures (mybaseguide.com/bah/hawaii and pcscalculator.net/bases/mcb-hawaii); confirm against
-// the DTMO PDF (travel.dod.mil) when convenient.
+// DoD released the 2027 rates on December 10, 2026. All 48 values were checked against the DTMO BAH Rate
+// Lookup (travel.dod.mil, ZIP 96818, year 2027) on December 11, 2026.
+// 2027 basic pay and BAS: not yet published by DFAS as of December 11, 2026 (NDAA FY2027 still pending).
 const BAH_HONOLULU_2027: Record<PayGrade, [number, number]> = {
   "E-1": [3423, 2709],
   "E-2": [3423, 2709],

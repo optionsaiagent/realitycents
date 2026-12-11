@@ -775,9 +775,9 @@ export const articleSchemaData: Record<string, ArticleSchemaMeta> = {
       { name: "Housing affordability index", sameAs: "https://en.wikipedia.org/wiki/Housing_affordability_index" },
     ],
     faqSchema: [
-      { question: "How much income do I need to buy a $700K home in Hawaii?", answer: "To buy a $700K home with 20% down on a conventional loan at 6.1% interest, you need approximately $106,000 gross annual income (assuming 43% DTI). With FHA financing (3.5% down), you need about $127,000. With a VA loan (0% down), you need about $95,000." },
+      { question: "How much income do I need to buy a $700K home in Hawaii?", answer: "With 20% down on a conventional loan, you need approximately $116,500 in gross annual income at a 43% debt-to-income ratio with no other debts. That uses a 7.25% example rate (December 2026), which is for the math and is not a rate quote. With FHA financing at 3.5% down, the same home takes about $149,400 at 43% DTI or about $128,500 at 50% DTI. With a VA loan at $0 down, it takes about $153,100 at 41% DTI or about $139,500 at 45% DTI." },
       { question: "What is DTI and why does it matter for mortgage qualification?", answer: "DTI (Debt-to-Income ratio) is your total monthly debt payments divided by gross monthly income. Most lenders allow up to 43% DTI for conventional loans, 50% for FHA, and 41% for VA loans. Your mortgage payment, property taxes, insurance, HOA, and other debts all count toward DTI." },
-      { question: "Does HOA affect my mortgage qualification?", answer: "Yes. HOA fees are counted as part of your housing expense in DTI calculations. A $500/month HOA on a $700K condo purchase increases your required income by approximately $12,000–$15,000 compared to a fee-simple home." }
+      { question: "Does HOA affect my mortgage qualification?", answer: "Yes. HOA fees are counted as part of your housing expense in DTI calculations. A $500/month HOA increases the income you need by roughly $14,000 a year at a 43% DTI, compared with the same home with no HOA dues." }
     ],
   },
 };

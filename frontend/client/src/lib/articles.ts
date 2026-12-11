@@ -1189,7 +1189,7 @@ Want to run your numbers against specific properties before you write an offer? 
     date: "2026-02-15",
     lastUpdated: "March 2026",
     image: "/images/heroes/first-time-homebuyer-guide-hawaii.webp",
-    content: `**The first step to buying a home in Hawaii is getting pre-approved for a mortgage — this establishes your budget, signals to sellers you're serious, and should happen 6–12 months before you plan to buy.** Buying your first home in Hawaii is an exciting milestone, but it comes with unique challenges that mainland buyers rarely encounter. The Hawaiian real estate market operates differently from most U.S. markets, and understanding these differences is crucial to a successful purchase.
+    content: `**The first step to buying a home in Hawaii is getting pre-approved for a mortgage — this establishes your budget and signals to sellers you're serious. Start preparing your credit, savings and debts 6 to 12 months ahead, and get the pre-approval itself when you are within about 60 to 90 days of shopping, because that is how long most letters last before they need a refresh.** Buying your first home in Hawaii is an exciting milestone, but it comes with unique challenges that mainland buyers rarely encounter. The Hawaiian real estate market operates differently from most U.S. markets, and understanding these differences is crucial to a successful purchase.
 
 ## Understanding Hawaii's Market
 
@@ -2053,13 +2053,13 @@ Typically no, as long as you shop within a short window. Credit inquiries for mo
 
 **Title and Escrow Fees** include the title search and title insurance, escrow fees (typically split between buyer and seller), and document preparation fees. In Hawaii, title insurance rates are regulated and based on the property's sale price.
 
-**Government Fees** include recording fees for the deed and mortgage, transfer taxes (called conveyance tax in Hawaii), and any applicable county fees.
+**Government Fees** include recording fees for the deed and mortgage and any applicable county fees. Hawaii's transfer tax, called the conveyance tax, is customarily the seller's cost, not the buyer's.
 
 **Prepaid Items** include prorated property taxes, homeowner's insurance premium (first year), HOA dues (prorated), and prepaid interest (from closing to the end of the month).
 
 ## Hawaii-Specific Costs
 
-**Conveyance Tax:** Hawaii charges a conveyance tax on all real property transfers. The rate varies based on the property value and whether the buyer will occupy the property as their primary residence. Owner-occupants pay a lower rate than investors.
+**Conveyance Tax:** Hawaii charges a conveyance tax when real property changes hands, and the standard Hawaii purchase contract has the seller pay it. Buyers should still know how it works, because the rate depends on the price and on whether the buyer qualifies for a county homeowner exemption: a sale to an owner-occupant is taxed at a lower rate than a sale to an investor or second-home buyer. Confirm in your contract that the seller is paying it.
 
 **Hurricane Insurance:** Depending on the property's location and the lender's requirements, you may need separate hurricane/windstorm insurance, which adds to your prepaid costs at closing.
 
@@ -2124,7 +2124,7 @@ For example, if refinancing costs $8,000 and saves you $200/month, your break-ev
 
 ## Hawaii-Specific Considerations
 
-Hawaii's high property values mean refinancing costs can be substantial in absolute terms. However, the potential savings are also larger. Consider that appraisal costs may be higher for unique Hawaii properties, title insurance rates are based on the loan amount, and conveyance tax may apply in some refinancing situations.
+Hawaii's high property values mean refinancing costs can be substantial in absolute terms. However, the potential savings are also larger. Consider that appraisal costs may be higher for unique Hawaii properties, and title insurance rates are based on the loan amount. Conveyance tax does not apply to a standard refinance, because the property is not changing hands.
 
 ## Cash-Out Refinance Caution
 
@@ -2685,24 +2685,24 @@ There are three standard buydown structures, each named for the rate reductions 
 
 | Buydown Type | Year 1 Rate | Year 2 Rate | Year 3+ Rate |
 |---|---|---|---|
-| **1/1 Buydown** | Note Rate − 1% | Note Rate − 1% | Note Rate |
+| **1/0 Buydown** | Note Rate − 1% | Note Rate | Note Rate |
 | **2/1 Buydown** | Note Rate − 2% | Note Rate − 1% | Note Rate |
 | **3/2/1 Buydown** | Note Rate − 3% | Note Rate − 2% | Note Rate − 1% (Year 3), then Note Rate |
 
-The "1/1" refers to the 1% reduction applied for two years. The "2/1" reduces by 2% in Year 1 and 1% in Year 2. The "3/2/1" reduces by 3%, then 2%, then 1% in successive years before reverting to the note rate.
+The "1/0" reduces the rate by 1% for the first year only. The "2/1" reduces by 2% in Year 1 and 1% in Year 2. The "3/2/1" reduces by 3%, then 2%, then 1% in successive years before reverting to the note rate.
 
 ## Real Numbers: A $700,000 Loan at 6.25%
 
 To make this concrete, here is what each buydown structure looks like on a $700,000 loan at a 6.25% note rate on a 30-year term:
 
 | Buydown Type | Year 1 Payment | Year 1 Savings/Mo | Seller Credit Needed |
-|---|---|---|
-| **1/1 Buydown** | $3,865 at 5.25% | $445/mo | ~$5,335 |
+|---|---|---|---|
+| **1/0 Buydown** | $3,865 at 5.25% | $445/mo | ~$5,335 |
 | **2/1 Buydown** | $3,444 at 4.25% | $866/mo | ~$15,732 |
 | **3/2/1 Buydown** | $3,046 at 3.25% | $1,264/mo | ~$30,895 |
 | **No Buydown** | $4,310 at 6.25% | — | — |
 
-The note rate payment of $4,310 per month is what the buyer pays from Year 2 (1/1), Year 3 (2/1), or Year 4 (3/2/1) onward. The buydown simply shifts those higher payments into the future — at the seller's expense.
+The note rate payment of $4,310 per month is what the buyer pays from Year 2 (1/0), Year 3 (2/1), or Year 4 (3/2/1) onward. The buydown simply shifts those higher payments into the future — at the seller's expense.
 
 **[→ Run your own numbers with the RealityCents Buydown Calculator](/buydown-calculator)**
 
@@ -2775,7 +2775,7 @@ It is also worth noting that in Hawaii's slower market segments — particularly
 
 If you are purchasing a home in Hawaii and rates are elevated, here is a practical approach to incorporating a buydown into your negotiation:
 
-**Step 1: Calculate your buydown cost before making an offer.** Use the [RealityCents Buydown Calculator](/buydown-calculator) to determine the exact seller credit needed for a 1/1, 2/1, or 3/2/1 buydown based on your specific loan amount and rate. This gives you a precise number to include in your offer.
+**Step 1: Calculate your buydown cost before making an offer.** Use the [RealityCents Buydown Calculator](/buydown-calculator) to determine the exact seller credit needed for a 1/0, 2/1, or 3/2/1 buydown based on your specific loan amount and rate. This gives you a precise number to include in your offer.
 
 **Step 2: Frame the ask as a seller concession, not a price cut.** Sellers are often more receptive to a credit than a price reduction. Present it as a closing cost credit equal to the buydown cost — most listing agents understand this structure.
 
@@ -2809,7 +2809,7 @@ You qualify at the full note rate for most loan programs. A temporary buydown do
 
 **[→ Calculate Your Buydown Savings](/buydown-calculator)**
 
-Use the RealityCents Buydown Calculator to compare 1/1, 2/1, and 3/2/1 buydown structures side-by-side — with exact seller credit amounts and year-by-year payment tables.
+Use the RealityCents Buydown Calculator to compare 1/0, 2/1, and 3/2/1 buydown structures side-by-side — with exact seller credit amounts and year-by-year payment tables.
 
 ---
 
@@ -3372,7 +3372,7 @@ The other piece of the equation is **PITIA** — your total monthly housing paym
 
 For all the calculations below, I am using these current Hawaii assumptions:
 
-- **Interest rate:** 6.25% (30-year fixed, current Hawaii average as of April 2026)
+- **Interest rate:** 7.25% on a 30-year fixed, used for every table. It is an example for the math, close to Freddie Mac's national weekly average of 7.23% on December 10, 2026. It is not a rate quote, and your rate will depend on your loan type, credit and the day you lock
 - **Property tax:** 0.35% of assessed value (Honolulu residential rate)
 - **Homeowners insurance:** $150/month (~$1,800/year, typical for Hawaii SFH)
 - **HOA:** $0 for single-family home scenarios
@@ -3385,13 +3385,13 @@ Conventional loans with 20% down are the cleanest scenario — no mortgage insur
 
 | Purchase Price | Down Payment | Loan Amount | P&I | Tax | Insurance | Total PITIA | Income Needed (43% DTI) | Income Needed (45% DTI) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $600,000 | $120,000 | $480,000 | $2,955 | $175 | $150 | $3,280 | $91,547 | $87,478 |
-| $700,000 | $140,000 | $560,000 | $3,448 | $204 | $150 | $3,802 | $106,107 | $101,392 |
-| $800,000 | $160,000 | $640,000 | $3,941 | $233 | $150 | $4,324 | $120,668 | $115,305 |
-| $900,000 | $180,000 | $720,000 | $4,433 | $262 | $150 | $4,846 | $135,228 | $129,218 |
-| $1,000,000 | $200,000 | $800,000 | $4,926 | $292 | $150 | $5,367 | $149,788 | $143,131 |
+| $600,000 | $120,000 | $480,000 | $3,274 | $175 | $150 | $3,599 | $100,450 | $95,985 |
+| $700,000 | $140,000 | $560,000 | $3,820 | $204 | $150 | $4,174 | $116,494 | $111,316 |
+| $800,000 | $160,000 | $640,000 | $4,366 | $233 | $150 | $4,749 | $132,538 | $126,647 |
+| $900,000 | $180,000 | $720,000 | $4,912 | $262 | $150 | $5,324 | $148,581 | $141,978 |
+| $1,000,000 | $200,000 | $800,000 | $5,457 | $292 | $150 | $5,899 | $164,625 | $157,309 |
 
-**The takeaway:** To buy a $700,000 home with 20% down on a conventional loan, you need roughly $106,000 in gross household income at a 43% DTI. For a $900,000 home, that jumps to about $135,000. These are household numbers — two incomes count.
+**The takeaway:** To buy a $700,000 home with 20% down on a conventional loan, you need roughly $116,500 in gross household income at a 43% DTI. For a $900,000 home, that jumps to about $148,600. These are household numbers — two incomes count.
 
 Remember, these assume zero other debt. If you have a $500/month car payment, your required income goes up by roughly $14,000/year at 43% DTI. Every dollar of existing debt reduces your buying power.
 
@@ -3407,13 +3407,15 @@ FHA also finances the upfront MIP (1.75% of the loan amount) into the loan balan
 
 | Purchase Price | Down (3.5%) | Loan Amount | P&I (incl. UFMIP) | Tax | Insurance | Monthly MIP | Total PITIA | Income Needed (43% DTI) | Income Needed (50% DTI) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $600,000 | $21,000 | $579,000 | $3,627 | $175 | $150 | $265 | $4,218 | $117,705 | $101,226 |
-| $700,000 | $24,500 | $675,500 | $4,232 | $204 | $150 | $310 | $4,896 | $136,625 | $117,497 |
-| $800,000 | $28,000 | $772,000 | $4,837 | $233 | $150 | $354 | $5,574 | $155,545 | $133,768 |
-| $900,000 | $31,500 | $868,500 | $5,441 | $262 | $150 | $398 | $6,252 | $174,465 | $150,040 |
-| $1,000,000 | $35,000 | $965,000 | $6,046 | $292 | $150 | $442 | $6,930 | $193,384 | $166,311 |
+| $600,000 | $21,000 | $579,000 | $4,019 | $175 | $150 | $265 | $4,609 | $128,632 | $110,623 |
+| $700,000 | $24,500 | $675,500 | $4,689 | $204 | $150 | $310 | $5,353 | $149,372 | $128,460 |
+| $800,000 | $28,000 | $772,000 | $5,359 | $233 | $150 | $482 | $6,224 | $173,704 | $149,386 |
+| $900,000 | $31,500 | $868,500 | $6,028 | $262 | $150 | $543 | $6,984 | $194,894 | $167,609 |
+| $1,000,000 | $35,000 | $965,000 | $6,698 | $292 | $150 | $603 | $7,743 | $216,084 | $185,832 |
 
-**The takeaway:** FHA requires less cash upfront but more income to qualify at the same price point because of MIP. A $700,000 home needs about $137,000 in income at 43% DTI — roughly $30,000 more than the conventional scenario. However, FHA allows up to 50% DTI with compensating factors, which drops the requirement to about $117,500.
+Monthly MIP uses HUD's annual rates for a 30-year loan with less than 5% down: 0.55% of the base loan up to $726,200 and 0.75% above it, which is why the MIP steps up at the $800,000 row.
+
+**The takeaway:** FHA requires less cash upfront but more income to qualify at the same price point because of MIP. A $700,000 home needs about $149,400 in income at 43% DTI — roughly $33,000 more than the conventional scenario. However, FHA allows up to 50% DTI with compensating factors, which drops the requirement to about $128,500.
 
 The real advantage of FHA is the down payment. You need $24,500 to buy a $700,000 home instead of $140,000. That is a $115,500 difference in cash you need to bring to closing.
 
@@ -3427,15 +3429,15 @@ The VA funding fee (2.15% for first-time use) gets financed into the loan, which
 
 | Purchase Price | Down Payment | Loan + Funding Fee | P&I | Tax | Insurance | Total PITIA | Income Needed (41% DTI) | Income Needed (45% DTI) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| $600,000 | $0 | $612,900 | $3,774 | $175 | $150 | $4,099 | $119,963 | $109,299 |
-| $700,000 | $0 | $715,050 | $4,403 | $204 | $150 | $4,757 | $139,225 | $126,849 |
-| $800,000 | $0 | $817,200 | $5,032 | $233 | $150 | $5,415 | $158,487 | $144,399 |
-| $900,000 | $0 | $919,350 | $5,661 | $262 | $150 | $6,073 | $177,749 | $161,949 |
-| $1,000,000 | $0 | $1,021,500 | $6,290 | $292 | $150 | $6,731 | $197,011 | $179,499 |
+| $600,000 | $0 | $612,900 | $4,181 | $175 | $150 | $4,506 | $131,885 | $120,162 |
+| $700,000 | $0 | $715,050 | $4,878 | $204 | $150 | $5,232 | $153,134 | $139,522 |
+| $800,000 | $0 | $817,200 | $5,575 | $233 | $150 | $5,958 | $174,383 | $158,882 |
+| $900,000 | $0 | $919,350 | $6,272 | $262 | $150 | $6,684 | $195,632 | $178,242 |
+| $1,000,000 | $0 | $1,021,500 | $6,968 | $292 | $150 | $7,410 | $216,881 | $197,603 |
 
-**The takeaway:** A military family buying a $700,000 home needs about $127,000-$139,000 in income depending on the DTI threshold used. The huge advantage is the $0 down payment — you do not need $140,000 in savings to get started.
+**The takeaway:** A military family buying a $700,000 home needs about $139,500-$153,100 in income depending on the DTI threshold used. The huge advantage is the $0 down payment — you do not need $140,000 in savings to get started.
 
-For military members, remember that **BAH counts as qualifying income.** An E-7 with dependents stationed at JBPHH receives $4,098/month in BAH (2026 rates), which adds $49,176 a year to your qualifying income. COLA counts too. Our [Military Buying Power Calculator](/military-calculator) is built specifically to show you how your military income translates to purchasing power in Hawaii.
+For military members, remember that **BAH counts as qualifying income.** An E-7 with dependents stationed at JBPHH receives $4,212/month in BAH at 2027 rates ($4,098 in 2026), which adds $50,544 a year to your qualifying income. COLA counts too. Our [Military Buying Power Calculator](/military-calculator) is built specifically to show you how your military income translates to purchasing power in Hawaii.
 
 Veterans with a service-connected disability get the funding fee waived entirely, which saves $12,900-$21,500 on these price points. Read more in our guide to [whether the VA funding fee is tax deductible](/knowledge-base/va-funding-fee-tax-deductible).
 
@@ -3449,9 +3451,9 @@ Here is what a condo purchase looks like with a $500/month HOA (conventional, 20
 
 | Purchase Price | Down (20%) | P&I | Tax | Insurance | HOA | Total PITIA | Income Needed (43% DTI) |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| $500,000 | $100,000 | $2,463 | $146 | $150 | $500 | $3,259 | $90,941 |
-| $600,000 | $120,000 | $2,955 | $175 | $150 | $500 | $3,780 | $105,501 |
-| $700,000 | $140,000 | $3,448 | $204 | $150 | $500 | $4,302 | $120,061 |
+| $500,000 | $100,000 | $2,729 | $146 | $150 | $500 | $3,525 | $98,359 |
+| $600,000 | $120,000 | $3,274 | $175 | $150 | $500 | $4,099 | $114,403 |
+| $700,000 | $140,000 | $3,820 | $204 | $150 | $500 | $4,674 | $130,447 |
 
 **The takeaway:** A $500 HOA adds roughly $14,000 to the income you need. A $500,000 condo with HOA requires almost the same income as a $600,000 single-family home without one. This is why I always tell buyers to factor HOA into their search criteria from day one — it is not a minor detail.
 
@@ -3480,11 +3482,11 @@ Some Hawaii employers — particularly in healthcare, education, and government 
 
 Here is what this data shows.
 
-The median household income in Honolulu is roughly $110,000. That means a typical household can qualify for somewhere around a $700,000-$750,000 home with conventional financing and minimal other debt. The median single-family home at $1.2 million is out of reach for most individual households without significant savings, dual high incomes, or military benefits.
+The median household income in Honolulu is roughly $110,000. At the example rate, that means a typical household can qualify for somewhere around a $660,000-$690,000 home with 20% down, conventional financing and no other debt. The median single-family home at $1.2 million is out of reach for most individual households without significant savings, dual high incomes, or military benefits.
 
 But that does not mean homeownership is impossible. It means you need a strategy:
 
-**Start with condos.** A $500,000-$600,000 condo is achievable at median household income. Build equity, then trade up.
+**Start with condos.** A condo in the $500,000s is achievable at median household income, depending on the HOA dues. Build equity, then trade up.
 
 **Maximize your loan program.** If you qualify for VA, use it. The zero-down, no-PMI combination can be worth a large amount over the life of the loan; run your numbers to see how much.
 
@@ -3510,7 +3512,7 @@ The question is not whether you can afford to buy in Hawaii. The question is whi
 *Have questions about your specific situation? [Get pre-approved](https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true) or call (808) 207-1417.*
 
 ---
-*Last Updated: April 2026*`,
+*Last Updated: December 2026*`,
   },
   {
     slug: "seller-concessions-rate-buydown-hawaii",
@@ -5167,7 +5169,7 @@ Whether you are a military buyer looking to use your 0% down VA benefit or a fir
     image: "/images/heroes/adjustable-rate-mortgage-hawaii.webp",
     content: `# Why an ARM Isn't a Gamble in Hawaii — It's a Timeline Tool
 
-*Last Updated: June 2026*
+*Last Updated: December 2026*
 
 **An adjustable-rate mortgage can make sense in Hawaii when you expect to sell or refinance within the fixed period. In this article's example, a VA 5-year ARM priced 0.50% below a VA 30-year fixed lowers the payment on a $900,000 loan by about $285 a month during the fixed years, with a conservative 1%/year cap structure that limits risk. Example rates only, not a quote.** If you are buying a home in Hawaii right now, this article uses an example 30-year fixed rate of **6.5%** (an illustration, not today's pricing). On an $800,000 Honolulu condo or a $1.15 million Oahu single-family home, that number translates into a monthly payment that makes even high-earning professionals pause.
 
@@ -5199,10 +5201,12 @@ The standard accompanied PCS tour in Hawaii is 36 months. Here is what the VA AR
 
 | Period | Rate | Monthly Payment (on $900K loan) | Notes |
 |--------|------|----------------------------------|-------|
-| Years 1 to 5 (fixed) | 5.375% (example) | ~$5,042 | Fixed for years 1 to 5 |
-| Year 6 (worst case, +1%) | 6.375% | ~$5,605 | Max first adjustment |
-| Year 7 (worst case, +1%) | 7.375% | ~$6,187 | Max second adjustment |
-| Lifetime cap reached | 10.375% | ~$8,100 | Absolute ceiling |
+| Years 1 to 5 (fixed) | 5.375% (example) | ~$5,040 | Fixed for years 1 to 5 |
+| Year 6 (worst case, +1%) | 6.375% | ~$5,545 | Max first adjustment |
+| Year 7 (worst case, +1%) | 7.375% | ~$6,057 | Max second adjustment |
+| Year 10 (worst case, lifetime cap) | 10.375% | ~$7,618 | Absolute ceiling |
+
+Adjusted payments are figured the way the loan works: the new rate applied to the balance still owed, over the years remaining.
 
 For a buyer who sells or PCSes in year 3, they never see a single adjustment. In this example, the lower payment adds up to about $3,400 a year, or roughly **$10,200 over a 3-year tour**.
 
@@ -5225,7 +5229,8 @@ Example rates used in this article (illustration only, not a quote or today's pr
 | 30-Year Fixed | 6.500% | Baseline |
 | 7-Year ARM | 6.125% | –0.375% |
 | 5-Year ARM | 6.000% | –0.500% |
-| VA 5-Year ARM | 5.375% | –1.125% below VA fixed |
+| VA 30-Year Fixed | 5.875% | VA baseline |
+| VA 5-Year ARM | 5.375% | –0.500% vs. the VA 30-year fixed |
 
 ### The Cap Structure: What Limits How High Your Rate Can Go
 
@@ -5242,10 +5247,10 @@ Say you take a 5-year ARM at an example rate of **6.0%**.
 | Period | Rate | Monthly Payment (on $900K loan) | Notes |
 |--------|------|----------------------------------|-------|
 | Years 1 to 5 (fixed) | 6.000% (example) | ~$5,396 | Fixed for years 1 to 5 |
-| Year 6 (worst case, +5%) | 11.000% | ~$8,572 | Initial cap hit |
-| Year 6.5+ | 11.000% | ~$8,572 | Already at lifetime cap |
+| Year 6 (worst case, +5%) | 11.000% | ~$8,208 | Initial cap hit |
+| Year 6.5+ | 11.000% | ~$8,208 | Already at lifetime cap |
 
-That initial 5% cap is the critical number. If rates spike dramatically between now and year 6, your payment could jump by over $3,000 a month at the first adjustment. This is not a theoretical risk — it is the exact scenario that burned thousands of borrowers during the 2008 financial crisis.
+That initial 5% cap is the critical number. If rates spike dramatically between now and year 6, your payment could jump by about $2,800 a month at the first adjustment. This is not a theoretical risk — it is the exact scenario that burned thousands of borrowers during the 2008 financial crisis.
 
 This is why **planning matters more with an ARM than with any other loan product**. You need to know your exit before you sign.
 
@@ -5271,7 +5276,7 @@ The **Index** is typically the SOFR (Secured Overnight Financing Rate), which mo
 
 **Your plan is "I'll just refinance before it adjusts."** Refinancing requires equity, qualifying income, and a cooperative market. None of those are guaranteed. This is a hope, not a plan.
 
-**You are buying your forever home.** If you are planting roots in Kailua or Mililani for the next 15 years, take the 30-year fixed. The certainty is worth the extra $375 a month.
+**You are buying your forever home.** If you are planting roots in Kailua or Mililani for the next 15 years, take the 30-year fixed. In this example the fixed rate costs about $290 a month more than the 5-year ARM, and the certainty is worth it.
 
 **You have not planned your exit.** ARMs require intentional planning before you sign. Know your timeline. Know your exit. Run the worst-case numbers. If you cannot answer those three questions with confidence, the 30-year fixed is the right loan for you.
 
@@ -5282,12 +5287,12 @@ The **Index** is typically the SOFR (Secured Overnight Financing Rate), which mo
 | Scenario | Often fits | Why |
 |----------|-----------|-----|
 | Military PCS buyer, 3-year tour, VA eligible | VA 5-Year ARM | 1% annual cap, exits before adjustment, saves ~$10K over tour |
-| First-time buyer, stepping-stone condo, 5-year plan | Conventional 5-Year ARM | Saves ~$180/mo vs. fixed; clear exit before adjustment |
-| Move-up buyer, 7-year plan, strong income | Conventional 7-Year ARM | Saves ~$225/mo vs. fixed; manageable risk window |
+| First-time buyer, stepping-stone condo, 5-year plan | Conventional 5-Year ARM | Saves ~$290/mo vs. fixed; clear exit before adjustment |
+| Move-up buyer, 7-year plan, strong income | Conventional 7-Year ARM | Saves ~$220/mo vs. fixed; manageable risk window |
 | Long-term owner, forever home, risk-averse | 30-Year Fixed | Complete certainty; no adjustment risk |
 | Buyer without a clear exit strategy | 30-Year Fixed | No plan = no ARM |
 
-Savings figures use this article's example rates, not quotes.
+Savings figures use this article's example rates on a $900,000 loan, not quotes.
 
 ---
 

@@ -20,7 +20,7 @@ const CALC_LINKS = [
   { label: "Advanced Calculator", href: "/advanced-calculator", icon: Sparkles, desc: "Conventional, VA, FHA & Jumbo" },
   { label: "What Can I Afford?", href: "/affordability-calculator", icon: TrendingUp, desc: "Max home price by income & DTI" },
   { label: "Rent vs. Buy", href: "/rent-vs-buy", icon: Scale, desc: "Compare renting vs. buying over time" },
-  { label: "Buydown Calculator", href: "/buydown-calculator", icon: TrendingDown, desc: "Compare 1/1, 2/1 & 3/2/1 buydowns" },
+  { label: "Buydown Calculator", href: "/buydown-calculator", icon: TrendingDown, desc: "Compare 1/0, 2/1 & 3/2/1 buydowns" },
   { label: "Military Buying Power", href: "/military-calculator", icon: Shield, desc: "VA loan purchase power for Hawaii military" },
   { label: "Loan Comparison", href: "/loan-compare", icon: GitCompareArrows, desc: "Compare rate & cost scenarios side-by-side" },
   { label: "HELOC Sweep Calculator", href: "/heloc-sweep-calculator", icon: Wallet, desc: "First-lien HELOC vs. traditional mortgage" },
