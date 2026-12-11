@@ -52,7 +52,7 @@ const values = [
   {
     icon: Shield,
     title: "Transparent Communication",
-    description: "No hidden fees, no surprises. I believe in clear, honest communication at every stage of the mortgage process, keeping you informed and empowered.",
+    description: "No hidden fees, no surprises. I believe in clear, consistent communication: you get the real numbers early, with the full payment, the cash to close, and the trade-offs of each option in writing before you commit. Calls, texts, and emails get a prompt answer, and you hear about a problem the day I do.",
   },
 ];
 
