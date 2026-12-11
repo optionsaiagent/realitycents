@@ -52,7 +52,7 @@ const values = [
   {
     icon: Shield,
     title: "Transparent Communication",
-    description: "No hidden fees, no surprises. I believe in clear, consistent communication: you get the real numbers early, with the full payment, the cash to close, and the trade-offs of each option in writing before you commit. Calls, texts, and emails get a prompt answer, and you hear about a problem the day I do.",
+    description: "No hidden fees, no surprises. I believe in clear, consistent communication: you get the real numbers early, with the full payment, the cash to close, and the trade-offs of each option in writing. I live and work in Honolulu, so your calls, texts, and emails get a prompt answer on Hawaii time, weekends included.",
   },
 ];
 
