@@ -716,6 +716,20 @@ export const articleSchemaData: Record<string, ArticleSchemaMeta> = {
       { question: "Should I wait for mortgage rates to drop before buying a home on Oahu?", answer: "Only if today's payment does not fit your budget. When rates fall, the buyers who stepped back return at the same time and compete for the same homes. If you find a home that fits and the payment works at today's rate, a later refinance may lower the rate if you qualify and the costs make sense, but the purchase price is permanent." },
     ],
   },
+  "hawaii-va-field-note-2026-12": {
+    wordCount: 874,
+    keywords: "Hawaii VA field note December 2026, 2027 conforming loan limit Honolulu, 2027 VA loan limit Hawaii, 2027 BAH Honolulu County, 2027 FHA loan limit Honolulu, VA approved condos Oahu, Hawaii VA loan news",
+    about: [
+      { name: "VA loan", sameAs: "https://en.wikipedia.org/wiki/VA_loan" },
+      { name: "Hawaii", sameAs: "https://en.wikipedia.org/wiki/Hawaii" },
+      { name: "Oahu", sameAs: "https://en.wikipedia.org/wiki/Oahu" },
+    ],
+    faqSchema: [
+      { question: "What is the 2027 conforming loan limit in Honolulu County?", answer: "FHFA set the 2027 one-unit conforming limit at $1,283,100 for Honolulu County, effective January 1, 2027, up from $1,249,125 in 2026. Kauai County and Hawaii County have the same limit, and Maui and Kalawao counties stay at $1,299,500. For VA buyers the limit only matters with reduced entitlement; with full entitlement there is no VA loan limit." },
+      { question: "What is the 2027 BAH for Honolulu County?", answer: "The 2027 rates were released December 10, 2026 and take effect January 1, 2027. With dependents, monthly BAH for Honolulu County is $3,705 for an E-5, $4,032 for an E-6, and $4,530 for an O-3, up from $3,663, $3,912, and $4,428 in 2026. All Oahu installations use the Honolulu County rate. Confirm your own rate on the DoD BAH calculator." },
+      { question: "How many VA-approved condo projects are on Oahu?", answer: "As of December 8, 2026, the RealityCents VA-Approved Condos Oahu directory listed 1,790 VA-accepted projects: 1,545 accepted without conditions and 245 with conditions. That is up from 1,781 on October 1, 2026. Check the specific building before you make an offer, because the VA's list changes." },
+    ],
+  },
   "hale-kamaaina-mortgage-program-hawaii": {
     wordCount: 2800,
     keywords: "Hale Kamaaina mortgage program Hawaii, HHFDC first time homebuyer Hawaii, Hawaii mortgage revenue bond program, below market rate Hawaii mortgage, HHFDC mortgage rate Hawaii, Hula Mae program Hawaii, HHFDC Hale Kamaaina eligibility, Hawaii first time buyer program 2026, Hale Kamaaina income limits, Hale Kamaaina purchase price limits",

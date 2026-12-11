@@ -1389,7 +1389,7 @@ Each installation has its own commute geography, neighborhoods, and BAH-to-payme
 
 ## Related resources
 
-[Hawaii VA field notes (monthly)](/knowledge-base/hawaii-va-field-note-2026-10) · [VA assumable loans](/knowledge-base/va-assumable-loans-pros-cons) · [The VA IRRRL in Hawaii](/knowledge-base/va-irrrl-refinance-hawaii) · [Why mortgage rates hit a 2026 high, and what Hawaii buyers can do](/knowledge-base/mortgage-rates-2026-high-hawaii-buyers) · [About Jay Miller](/about)
+[Hawaii VA field notes (monthly)](/knowledge-base/hawaii-va-field-note-2026-12) · [VA assumable loans](/knowledge-base/va-assumable-loans-pros-cons) · [The VA IRRRL in Hawaii](/knowledge-base/va-irrrl-refinance-hawaii) · [Why mortgage rates hit a 2026 high, and what Hawaii buyers can do](/knowledge-base/mortgage-rates-2026-high-hawaii-buyers) · [About Jay Miller](/about)
 
 ---
 *Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
@@ -4566,7 +4566,7 @@ What this means for buyers is the same as last month: check the directory before
 - **Late November:** FHFA usually announces next year's conforming limits around this time. The 2026 limits were announced November 25, 2025. When the 2027 county figures come out, the limits page and the eligibility calculator will be updated the same week, and the December field note will cover them.
 - **January:** BAH rates reset, and Fannie Mae's higher condo reserve requirements start in January 2027.
 
-*Previous field notes: [September 2026](/knowledge-base/hawaii-va-field-note-2026-09). Next: November 2026.*
+*Previous field notes: [September 2026](/knowledge-base/hawaii-va-field-note-2026-09). Next: [December 2026](/knowledge-base/hawaii-va-field-note-2026-12).*
 
 ---
 *Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
@@ -4574,6 +4574,68 @@ What this means for buyers is the same as last month: check the directory before
 *Equal Housing Opportunity. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. A $0-down VA purchase requires VA eligibility, sufficient entitlement, and lender approval. Program rules, fees, and limits change; verify current figures with VA.gov and FHFA.*
 
 *Last Updated: October 16, 2026*`,
+  },
+  {
+    slug: "hawaii-va-field-note-2026-12",
+    title: "Hawaii VA Field Note — December 2026: 2027 Loan Limits, 2027 Honolulu BAH, FHA Limits for 2027, and 1,790 VA-Approved Oahu Condo Projects",
+    excerpt: "The field note for Hawaii VA and military buyers, covering October 16 to December 10, 2026: FHFA's 2027 county loan limits ($1,283,100 for Honolulu, Kauai, and Hawaii counties), the 2027 Honolulu County BAH rates released December 10, HUD's 2027 FHA limits, and an Oahu VA condo directory now at 1,790 projects.",
+    category: "VA Loans",
+    readTime: "5 min read",
+    date: "2026-12-10",
+    lastUpdated: "2026-12-10",
+    image: "/images/heroes/hawaii-va-field-note-2026-12.webp",
+    featured: false,
+    draft: false,
+    content: `*By Jay Miller — NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise](/zero-down-in-paradise) · Updated December 10, 2026*
+
+# Hawaii VA Field Note — December 2026
+
+**What changed for Hawaii VA and military buyers since the October field note, in one page: FHFA set the 2027 conforming limit at $1,283,100 for Honolulu, Kauai, and Hawaii counties, the Defense Department released 2027 BAH rates on December 10, HUD kept Honolulu's FHA limit at $828,000 for 2027, and the Oahu VA condo directory now lists 1,790 accepted projects. The new limits and BAH rates take effect January 1, 2027.**
+
+This note covers October 16 through December 10, 2026. There was no November note.
+
+## 1. 2027 loan limits: $1,283,100 for Honolulu, Kauai, and Hawaii counties
+
+FHFA announced the 2027 conforming loan limits on November 24, 2026. For a one-unit home, Honolulu County, Kauai County, and Hawaii County rise from $1,249,125 to $1,283,100 on January 1, 2027. Maui and Kalawao counties stay at $1,299,500.
+
+For a VA buyer this only matters with reduced entitlement. With full entitlement there is still no VA loan limit. With reduced entitlement, the 25% guaranty base in Honolulu County moves from $312,281 to $320,775, and your $0-down ceiling is about four times whatever entitlement you have left. The [Hawaii loan limits page](/knowledge-base/va-loan-limits-hawaii-2026) has every county and unit count, and the [VA Remaining Eligibility Calculator](/va-eligibility-calculator) switches to the 2027 figures on January 1.
+
+## 2. 2027 BAH for Honolulu County, released December 10
+
+The Defense Department released 2027 Basic Allowance for Housing rates on December 10, 2026, effective January 1. Every Oahu installation uses the Honolulu County rate. With dependents, an E-5 moves from $3,663 to $3,705 a month, an E-6 from $3,912 to $4,032, and an O-3 from $4,428 to $4,530. Without dependents, an E-5 moves from $2,856 to $2,991.
+
+BAH counts as qualifying income for a VA loan when it is on your LES and expected to continue. The full table for every pay grade, both years, is in [Does BAH count for a VA loan in Hawaii?](/knowledge-base/does-bah-count-va-loan-hawaii), and the [Military Buying Power Calculator](/military-calculator) uses the 2027 rates from January 1. Confirm your own rate on the DoD BAH calculator.
+
+## 3. FHA limits for 2027: Honolulu unchanged at $828,000
+
+HUD's 2027 FHA limits apply to case numbers assigned on or after January 1, 2027. The one-unit limit for Honolulu County stays at $828,000 and Maui and Kalawao stay at $1,299,500. Kauai County rises from $1,110,900 to $1,121,250 and Hawaii County from $586,500 to $638,250. This is the comparison point for a veteran weighing FHA against VA: the VA has no loan limit with full entitlement, while FHA stops at the county figure. See [VA vs. conventional in Hawaii](/knowledge-base/va-vs-conventional-loan-hawaii) and the [pillar guide](/knowledge-base/va-loans-hawaii-military).
+
+## 4. VA-approved condos on Oahu: 1,790 projects as of December 8
+
+The [VA-Approved Condos Oahu directory](/va-approved-condos-oahu) was refreshed from the VA's list on December 8, 2026. It shows 1,790 VA-accepted projects: 1,545 accepted without conditions and 245 with conditions, up from 1,781 on October 1. The directory was not refreshed between October 15 and December 8, so if you checked a building in November, check it again.
+
+One date for condo buyers using conventional financing in the same buildings: Fannie Mae's higher reserve requirement, 15% of the association's budgeted assessment income, starts January 4, 2027. VA approval is separate and is not changed by that rule. [VA condo approval vs. warrantability](/knowledge-base/va-condo-approval-vs-warrantability-hawaii) explains the difference.
+
+## 5. New and updated on RealityCents
+
+- [Leasehold vs. fee simple](/knowledge-base/leasehold-vs-fee-simple-hawaii) was rewritten on December 10 with a direct answer: leasehold condos look like a bargain, are almost impossible with a VA loan, and are best skipped in favor of fee simple.
+- Fannie Mae's departing-residence rule became mandatory for conventional applications dated November 1, 2026 or later. Both ways to keep your current home and buy the next one are in [Keep Your Current Home, Buy the Next One](/knowledge-base/va-second-tier-entitlement-hawaii).
+- Twenty-five Knowledge Base articles gained a short FAQ, and twenty older ones now open with a direct answer and key facts.
+
+## Looking ahead
+
+- **January 1, 2027:** the 2027 loan limits and BAH rates take effect. The calculators on this site switch on that date.
+- **January 4, 2027:** Fannie Mae's 15% condo reserve requirement begins.
+- **Military pay:** the 2027 basic pay tables and BAS had not been published as of December 10. The Military Buying Power Calculator will be updated when they are.
+
+*Previous field notes: [October 2026](/knowledge-base/hawaii-va-field-note-2026-10). Next: January 2027.*
+
+---
+*Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
+
+*Equal Housing Opportunity. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. A $0-down VA purchase requires VA eligibility, sufficient entitlement, and lender approval. Program rules, fees, and limits change; verify current figures with VA.gov, FHFA, HUD, and the Defense Department.*
+
+*Last Updated: December 10, 2026*`,
   },
   {
     slug: "hale-kamaaina-mortgage-program-hawaii",
