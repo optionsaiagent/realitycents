@@ -61,7 +61,7 @@ export const IMAGE_ALTS = {
 /** 2026 FHFA single-family conforming limits used for reduced-entitlement VA math. */
 export const HONOLULU_CONFORMING_LIMIT_2026 = 1_249_125;
 
-/** HUD CY2026 FHA Forward Limits (CHUMS file hud.gov/pub/chums/cy2026-forward-limits.txt, Urban Honolulu HI003 1-unit $828,000), HUD ML 2025-23, effective case numbers on/after Jan 1 2026 */
+/** HUD CY2026 FHA Forward Limits (CHUMS file hud.gov/pub/chums/cy2026-forward-limits.txt, Urban Honolulu HI003 1-unit $828,000), HUD ML 2025-23, effective case numbers on/after Jan 1 2026. HUD's CY2027 lookup (run 2026-12-10) keeps Honolulu at $828,000, so this value also holds for 2027. */
 export const HONOLULU_FHA_LIMIT_2026 = 828_000;
 
 export const HAWAII_COUNTY_CONFORMING_LIMITS_2026 = [
@@ -71,6 +71,39 @@ export const HAWAII_COUNTY_CONFORMING_LIMITS_2026 = [
   { id: "kauai", name: "Kauai County", limit: 1_249_125 },
   { id: "hawaii", name: "Hawaii County (Big Island)", limit: 1_249_125 },
 ] as const;
+
+/** 2027 FHFA single-family conforming limits (FHFA announcement of November 24, 2026), effective January 1, 2027. */
+export const HONOLULU_CONFORMING_LIMIT_2027 = 1_283_100;
+
+export const HAWAII_COUNTY_CONFORMING_LIMITS_2027 = [
+  { id: "honolulu", name: "Honolulu County (Oahu)", limit: 1_283_100 },
+  { id: "maui", name: "Maui County", limit: 1_299_500 },
+  { id: "kalawao", name: "Kalawao County", limit: 1_299_500 },
+  { id: "kauai", name: "Kauai County", limit: 1_283_100 },
+  { id: "hawaii", name: "Hawaii County (Big Island)", limit: 1_283_100 },
+] as const;
+
+export type HawaiiCountyId = (typeof HAWAII_COUNTY_CONFORMING_LIMITS_2026)[number]["id"];
+export type HawaiiCountyLimit = { readonly id: HawaiiCountyId; readonly name: string; readonly limit: number };
+
+/** FHFA limits run by calendar year. The 2027 figures apply from midnight January 1, 2027, Hawaii time. */
+const LIMITS_2027_START_MS = Date.parse("2027-01-01T00:00:00-10:00");
+
+/** The limit year in force at `now`. Calculators call this at run time so they switch over on January 1 without a deploy. */
+export function conformingLimitYear(now: Date = new Date()): 2026 | 2027 {
+  return now.getTime() >= LIMITS_2027_START_MS ? 2027 : 2026;
+}
+
+export function currentHonoluluConformingLimit(now: Date = new Date()): number {
+  return conformingLimitYear(now) === 2027 ? HONOLULU_CONFORMING_LIMIT_2027 : HONOLULU_CONFORMING_LIMIT_2026;
+}
+
+export function currentHawaiiCountyConformingLimits(now: Date = new Date()): readonly HawaiiCountyLimit[] {
+  return conformingLimitYear(now) === 2027 ? HAWAII_COUNTY_CONFORMING_LIMITS_2027 : HAWAII_COUNTY_CONFORMING_LIMITS_2026;
+}
+
+/** For static copy that must read correctly on both sides of January 1, 2027. */
+export const HONOLULU_LIMIT_BOTH_YEARS = "$1,283,100 from January 1, 2027 ($1,249,125 in 2026)";
 
 export const PRE_APPROVAL_URL = "https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true";
 

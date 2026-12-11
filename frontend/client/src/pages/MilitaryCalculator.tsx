@@ -974,10 +974,10 @@ export default function MilitaryCalculator() {
                   <div className="bg-teal/5 px-6 py-3 border-t border-teal/20">
                     <p className="text-xs text-navy/60 leading-relaxed">
                       <strong className="text-navy/80">
-                        2026 Honolulu VA Loan Limits:
+                        Honolulu VA Loan Limits from January 1, 2027:
                       </strong>{" "}
-                      1-unit $1,249,125 | 2-unit $1,599,375 | 3-unit $1,933,200
-                      | 4-unit $2,402,625. Full entitlement = no loan limit cap.{" "}
+                      1-unit $1,283,100 | 2-unit $1,642,875 | 3-unit $1,985,850
+                      | 4-unit $2,468,025 (2026: 1-unit $1,249,125 | 2-unit $1,599,375 | 3-unit $1,933,200 | 4-unit $2,402,625). Full entitlement = no loan limit cap.{" "}
                       <Link href="/va-eligibility-calculator" className="text-teal font-semibold hover:underline">
                         Estimate remaining $0-down capacity
                       </Link>

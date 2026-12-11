@@ -89,7 +89,7 @@ const CROSS_LINKS: Record<string, { slug: string; title: string; excerpt: string
   },
   "ho6-insurance-hawaii-condos": {
     slug: "hawaii-condo-insurance-crisis",
-    title: "Hawaii's Condo Insurance Crisis: What Buyers and Owners Need to Know in 2026",
+    title: "Hawaii's Condo Insurance Crisis: What Buyers and Owners Need to Know",
     excerpt: "Rising premiums, departing insurers, and HOA special assessments are reshaping Hawaii's condo market. Learn what's driving the crisis, how SB 1044 responds, and what it means for your mortgage.",
     label: "Related Article",
   },

@@ -1,7 +1,7 @@
 /*
  * Pacific Modernism — Advanced Mortgage Calculator
  * Supports Conventional (PMI table), VA (funding fee), FHA (UFMIP/MIP), Jumbo
- * Honolulu County conforming limit: $1,249,125 (2026)
+ * Honolulu County conforming limit: $1,249,125 (2026), $1,283,100 from January 1, 2027 (switches at run time)
  * Features: Comparison Mode, Share Results via URL
  */
 import { useState, useMemo, useEffect, useCallback } from "react";
@@ -9,7 +9,7 @@ import { trpc } from "@/lib/trpc";
 import Layout from "@/components/Layout";
 import PageHero from "@/components/PageHero";
 import SEO from "@/components/SEO";
-import { IMAGES, LENDER, HONOLULU_CONFORMING_LIMIT_2026, HONOLULU_FHA_LIMIT_2026 } from "@/lib/constants";
+import { IMAGES, LENDER, HONOLULU_FHA_LIMIT_2026, conformingLimitYear, currentHonoluluConformingLimit } from "@/lib/constants";
 import { numParam } from "@/lib/urlParams";
 import {
   defaultMonthlyPropertyTax,
@@ -544,7 +544,7 @@ export default function AdvancedCalculator() {
   const baseLoanAmount = calc.baseLoanAmount;
   const ltv = calc.ltv;
   const dpPercent = calc.dpPercent;
-  const exceedsConformingLimit = inputs.loanType === "conventional" && baseLoanAmount > HONOLULU_CONFORMING_LIMIT_2026;
+  const exceedsConformingLimit = inputs.loanType === "conventional" && baseLoanAmount > currentHonoluluConformingLimit();
   const exceedsFhaLimit = inputs.loanType === "fha" && baseLoanAmount > HONOLULU_FHA_LIMIT_2026;
 
   const handlePrint = useCallback(() => {
@@ -829,7 +829,7 @@ export default function AdvancedCalculator() {
                     <AlertTriangle className="w-4 h-4 text-gold mt-0.5 shrink-0" />
                     <p className="text-xs text-navy">
                       {exceedsConformingLimit
-                        ? `Your loan amount (${fmt(baseLoanAmount)}) exceeds the Honolulu County conforming limit of ${fmt(HONOLULU_CONFORMING_LIMIT_2026)}. Consider a Jumbo loan instead.`
+                        ? `Your loan amount (${fmt(baseLoanAmount)}) exceeds the Honolulu County conforming limit of ${fmt(currentHonoluluConformingLimit())}. Consider a Jumbo loan instead.`
                         : `Your loan amount (${fmt(baseLoanAmount)}) exceeds the FHA loan limit for Honolulu County (${fmt(HONOLULU_FHA_LIMIT_2026)}).`}
                     </p>
                   </div>
@@ -1233,7 +1233,7 @@ export default function AdvancedCalculator() {
               <div className="print-notes-box" style={{ background: "#f8f9fa", border: "1pt solid #d1d5db" }}>
                 <div className="print-notes-title">Jumbo Loan Notes</div>
                 <div className="print-notes-body">
-                  This loan exceeds the 2026 Honolulu County conforming limit of $1,249,125 and is classified as a jumbo loan. Jumbo loans typically require stronger credit, larger reserves, and may carry slightly higher rates. Contact Jay Miller for current jumbo pricing.
+                  This loan exceeds the {conformingLimitYear()} Honolulu County conforming limit of {fmt(currentHonoluluConformingLimit())} and is classified as a jumbo loan. Jumbo loans typically require stronger credit, larger reserves, and may carry slightly higher rates. Contact Jay Miller for current jumbo pricing.
                 </div>
               </div>
             </div>

@@ -350,7 +350,7 @@ const FAQ_ITEMS: { q: string; a: string }[] = [
   },
   {
     q: "Is the interest rate variable? What are the risks?",
-    a: "Yes — first-lien HELOC rates are variable, typically tied to an index like SOFR or Prime plus a margin. If rates rise, your interest cost rises with them, and the math in this calculator changes. The strategy also depends on behavioral discipline: the credit line makes your home equity as accessible as a checking account, which is dangerous if you tend to spend what's available. Run the numbers with a rate 1–2% higher than today's before deciding, and be honest about your spending habits.",
+    a: "Yes — first-lien HELOC rates are variable, typically tied to an index like SOFR or Prime plus a margin. If rates rise, your interest cost rises with them, and the math in this calculator changes. The strategy also depends on behavioral discipline: the credit line makes your home equity as accessible as a checking account, which is dangerous if you tend to spend what's available. Run the numbers with a rate 1–2% higher than today's before deciding, and be realistic about your spending habits.",
   },
   {
     q: "Who is the ideal candidate for this type of loan?",
@@ -1088,7 +1088,7 @@ export default function HelocSweepCalculator() {
                         At {inputs.helocRate.toFixed(2)}%, interest on {fmt(inputs.startingBalance)}{" "}
                         starts around {fmt((inputs.startingBalance * inputs.helocRate) / 100 / 12)}
                         /month — your surplus of {fmt(monthlySurplus)} doesn't cover it, so the
-                        balance never pays off within {inputs.termYears} years. This is the honest
+                        balance never pays off within {inputs.termYears} years. This is the
                         math most sweep-strategy marketing skips.
                       </p>
                     </div>
@@ -1370,7 +1370,7 @@ export default function HelocSweepCalculator() {
                           Rate Scenario Analysis
                         </h3>
                         <p className="text-xs text-slate-400 leading-relaxed">
-                          Your rate is variable, so the honest question isn't what happens at today's
+                          Your rate is variable, so the real question isn't what happens at today's
                           rate — it's what happens across a range of rate environments. Both columns
                           re-run the identical simulation with only the rate changed.
                         </p>

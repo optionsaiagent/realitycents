@@ -116,7 +116,11 @@ function extractField(chunk, fieldName) {
   // treated \" as the closing quote and cut the field off there.
   const regex = new RegExp(`${fieldName}:\\s*"((?:[^"\\\\]|\\\\.)*)"`, "s");
   const match = chunk.match(regex);
-  return match ? match[1].replace(/\\"/g, '"') : "";
+  if (!match) return "";
+  // Unescape \" and \uXXXX so titles such as "Yes \u2014 Here Is How" are published as real characters.
+  return match[1]
+    .replace(/\\u([0-9a-fA-F]{4})/g, (_, hex) => String.fromCharCode(parseInt(hex, 16)))
+    .replace(/\\"/g, '"');
 }
 
 function extractSchemaData() {
