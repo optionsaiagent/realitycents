@@ -519,7 +519,7 @@ export const STATIC_PAGE_BODIES = {
 
   "/va-eligibility-calculator": `
     <main>
-      <h1>VA Remaining Eligibility Calculator — Hawaii 2026</h1>
+      <h1>VA Remaining Eligibility Calculator — Hawaii (2026 and 2027 Limits)</h1>
       <p>Estimate remaining VA $0-down capacity when entitlement is reduced. Honolulu County’s single-family conforming limit is <strong>$1,283,100</strong> from January 1, 2027 ($1,249,125 in 2026). Educational tool by Jay Miller, NMLS #657301. Not a commitment to lend.</p>
       <section>
         <h2>How remaining entitlement works</h2>

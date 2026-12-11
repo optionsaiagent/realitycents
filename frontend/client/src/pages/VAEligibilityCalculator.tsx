@@ -67,7 +67,7 @@ export default function VAEligibilityCalculator() {
   return (
     <Layout>
       <SEO
-        title="VA Remaining Eligibility Calculator — Hawaii 2026"
+        title="VA Remaining Eligibility Calculator — Hawaii (2026 and 2027 Limits)"
         description={`Estimate remaining VA $0-down capacity in Hawaii. Honolulu County's single-family conforming limit is ${HONOLULU_LIMIT_BOTH_YEARS}. Educational tool by Jay Miller, NMLS #657301.`}
         url="/va-eligibility-calculator"
         keywords="VA remaining eligibility calculator, VA entitlement Hawaii, Honolulu conforming limit 2026, VA remaining entitlement, zero down VA Hawaii"
