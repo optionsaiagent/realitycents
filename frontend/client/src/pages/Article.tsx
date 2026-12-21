@@ -12,6 +12,8 @@ import articleEnhancementsJson from "@/lib/articleEnhancements.json";
 import { LENDER, PRE_APPROVAL_URL, IMAGES } from "@/lib/constants";
 import ContactActions from "@/components/ContactActions";
 import BookCallout from "@/components/BookCallout";
+import ArticleVideo from "@/components/ArticleVideo";
+import { ARTICLE_VIDEOS } from "@/lib/articleVideos";
 import { useMemo } from "react";
 import { Streamdown } from "streamdown";
 // Removed rehype-harden and defaultRehypePlugins to fix runtime crash
@@ -255,6 +257,35 @@ export default function Article() {
       });
     }
 
+    const video = ARTICLE_VIDEOS[article.slug];
+    if (video) {
+      const posterUrl = video.poster.startsWith("http")
+        ? video.poster
+        : `https://realitycents.com${video.poster}`;
+      schemas.push({
+        "@context": "https://schema.org",
+        "@type": "VideoObject",
+        name: video.title,
+        description: article.excerpt,
+        thumbnailUrl: posterUrl,
+        uploadDate: toHST(video.uploadDate),
+        duration: video.duration,
+        embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtubeId}`,
+        contentUrl: `https://www.youtube.com/watch?v=${video.youtubeId}`,
+        publisher: {
+          "@type": "Organization",
+          name: "RealityCents",
+          url: "https://realitycents.com",
+        },
+        hasPart: video.chapters.map((c) => ({
+          "@type": "Clip",
+          name: c.label,
+          startOffset: c.at,
+          url: `https://www.youtube.com/watch?v=${video.youtubeId}&t=${c.at}s`,
+        })),
+      });
+    }
+
     return schemas;
   }, [article.slug, article.title, article.excerpt, article.image, article.date, article.lastUpdated, article.category, dateModified, meta, enhancement]);
 
@@ -318,13 +349,17 @@ export default function Article() {
           <div className="grid grid-cols-1 lg:grid-cols-4 gap-10 lg:gap-14">
             {/* Main content */}
             <div className="lg:col-span-3">
-              <div className="aspect-[2/1] rounded-xl overflow-hidden mb-8">
-                <img
-                  src={article.image}
-                  alt={article.title}
-                  className="w-full h-full object-cover"
-                />
-              </div>
+              {ARTICLE_VIDEOS[article.slug] ? (
+                <ArticleVideo {...ARTICLE_VIDEOS[article.slug]} />
+              ) : (
+                <div className="aspect-[2/1] rounded-xl overflow-hidden mb-8">
+                  <img
+                    src={article.image}
+                    alt={article.title}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              )}
 
               {/* Author Byline — E-E-A-T Signal */}
               <div className="flex items-center gap-3 mb-8 pb-4 border-b border-border">

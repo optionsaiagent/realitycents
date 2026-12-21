@@ -56,6 +56,15 @@ const indexHtmlPath = path.resolve(distPublic, "index.html");
 const articleEnhancements = JSON.parse(
   fs.readFileSync(path.join(__dirname, "../client/src/lib/articleEnhancements.json"), "utf8")
 );
+const ARTICLE_VIDEOS = JSON.parse(
+  fs.readFileSync(path.join(__dirname, "../client/src/lib/articleVideos.json"), "utf8")
+);
+
+function formatChapterTime(seconds) {
+  const m = Math.floor(seconds / 60);
+  const s = seconds % 60;
+  return `${m}:${String(s).padStart(2, "0")}`;
+}
 
 const BASE_URL = "https://realitycents.com";
 const PRE_APPROVAL_URL = "https://my.cmghomeloans.com/homehub/signup/jaym@cmghomeloans.com?from_mobile_share=true"; // mirror of client/src/lib/constants.ts
@@ -1069,6 +1078,31 @@ function buildArticleMeta(article) {
     });
   }
 
+  const video = ARTICLE_VIDEOS[article.slug];
+  if (video) {
+    const posterUrl = video.poster.startsWith("http")
+      ? video.poster
+      : `${BASE_URL}${video.poster}`;
+    schemas.push({
+      "@context": "https://schema.org",
+      "@type": "VideoObject",
+      name: video.title,
+      description: article.excerpt,
+      thumbnailUrl: posterUrl,
+      uploadDate: toHST(video.uploadDate),
+      duration: video.duration,
+      embedUrl: `https://www.youtube-nocookie.com/embed/${video.youtubeId}`,
+      contentUrl: `https://www.youtube.com/watch?v=${video.youtubeId}`,
+      publisher: { "@type": "Organization", name: SITE_NAME, url: BASE_URL },
+      hasPart: video.chapters.map((c) => ({
+        "@type": "Clip",
+        name: c.label,
+        startOffset: c.at,
+        url: `https://www.youtube.com/watch?v=${video.youtubeId}&t=${c.at}s`,
+      })),
+    });
+  }
+
   return {
     title: article.title,
     description: `${article.excerpt} Mortgage education from Jay Miller, NMLS #657301, CMG Home Loans Hawaii.`,
@@ -1136,6 +1170,16 @@ function generateArticleBody(article) {
     ? `<p class="article-intro">${escapeHtml(enh.intro)}</p>\n      <aside class="key-takeaway"><p><strong>${escapeHtml(enh.keyFactsLabel || "Key facts")}</strong></p><ul>${(enh.keyFacts || []).map((fact) => `<li>${escapeHtml(fact)}</li>`).join("")}</ul></aside>`
     : `<p class="excerpt">${escapeHtml(article.excerpt)}</p>`;
 
+  const video = ARTICLE_VIDEOS[article.slug];
+  const videoHtml = video
+    ? `<nav class="article-video-chapters" aria-label="Video chapters">
+        <p><strong>${escapeHtml(video.title)}</strong></p>
+        <p>The player on this page uses a self-hosted poster. You can also <a href="https://www.youtube.com/watch?v=${escapeHtml(video.youtubeId)}">watch it on YouTube</a>.</p>
+        <p>Jump to a chapter:</p>
+        <ol>${video.chapters.map((c) => `<li><a href="https://www.youtube.com/watch?v=${escapeHtml(video.youtubeId)}&amp;t=${c.at}s">${formatChapterTime(c.at)} ${escapeHtml(c.label)}</a></li>`).join("")}</ol>
+      </nav>`
+    : "";
+
   return `
     <article class="article-content">
       <h1>${escapeHtml(article.title)}</h1>
@@ -1144,6 +1188,7 @@ function generateArticleBody(article) {
         <p style="margin: 0.25rem 0 0 0;">Last updated: ${article.lastUpdated || article.date} · ${readLabel}</p>
       </div>
       ${leadHtml}
+      ${videoHtml}
       <div class="article-body">
         ${htmlContent}
       </div>

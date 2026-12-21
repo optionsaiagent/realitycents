@@ -1,0 +1,21 @@
+{
+  "all-in-one-loan-simulator-example-hawaii": {
+    "youtubeId": "w3SdobExE4E",
+    "title": "The All In One Loan™: a $700,000 condo, run two ways",
+    "poster": "/aio-explainer-poster.png",
+    "duration": "PT8M25S",
+    "uploadDate": "2026-10-20",
+    "chapters": [
+      { "at": 0, "label": "The three questions" },
+      { "at": 44, "label": "The loan you already know" },
+      { "at": 93, "label": "The idea, and where it came from" },
+      { "at": 147, "label": "The sample condo" },
+      { "at": 211, "label": "How it works, in one screen" },
+      { "at": 266, "label": "A typical month" },
+      { "at": 330, "label": "Year one first" },
+      { "at": 370, "label": "The full projection" },
+      { "at": 436, "label": "Equity, and the reserve" },
+      { "at": 505, "label": "The rate, and 25 years of the index" }
+    ]
+  }
+}
