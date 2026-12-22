@@ -178,7 +178,7 @@ Want the math run on your home? [Get pre-approved with Jay Miller](https://www.j
 
 *Jay Miller · NMLS #657301 · Branch NMLS #2475890 · CMG Home Loans, Honolulu · U.S. Army veteran · author of [Zero Down in Paradise: The Hawaii VA Loan Playbook for Military Homebuyers](/zero-down-in-paradise) (ISBN 979-8-9963553-0-3, [Amazon](https://www.amazon.com/dp/B0H7P83W15)). [About Jay](/about) · [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/EntityDetails.aspx/INDIVIDUAL/657301).*
 
-*Equal Housing Lender. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. A $0-down VA purchase requires VA eligibility, sufficient entitlement, and lender approval. Program rules, fees, and limits change; verify current figures with VA.gov, FHFA, and Fannie Mae. All In One Loan™ is a trademark of CMG Financial.*
+*Equal Housing Opportunity. Educational content only — not a commitment to lend and not an offer of credit; approvals are not guaranteed. A $0-down VA purchase requires VA eligibility, sufficient entitlement, and lender approval. Program rules, fees, and limits change; verify current figures with VA.gov, FHFA, and Fannie Mae. All In One Loan™ is a trademark of CMG Financial.*
 
 *Last Updated: October 7, 2026*`,
   },
@@ -588,7 +588,6 @@ Ask a licensed loan officer to run a side-by-side simulation using your actual b
     readTime: "13 min",
     date: "2026-10-20",
     featured: true,
-    lastUpdated: "October 2026",
     image: "/aio-explainer-poster.png",
     content: `# Why Haven't You Heard of the All In One Loan™? A $700,000 Condo, Priced at the Worst Rate CMG Offers
 
@@ -598,9 +597,7 @@ If you've never heard of this loan, you're in good company — most people in th
 
 A new explainer video walks through it using one sample scenario — a $700,000 Oahu condo, 20% down — run twice through CMG's own Interactive Comparison Simulator: once as a standard 30-year fixed mortgage, once as the All In One Loan™, priced at the highest margin CMG offers. That second choice is deliberate. The video isn't showing you a best-case sales pitch; it's showing you the floor.
 
-[![Watch: the All In One Loan™, explained with a $700,000 condo example](https://i.ytimg.com/vi/w3SdobExE4E/maxresdefault.jpg)](https://youtu.be/w3SdobExE4E)
-
-**[▶ Watch the full video on YouTube](https://youtu.be/w3SdobExE4E)** — then come back here for every number from it laid out in table form, with sourcing notes on which figures came from the simulator, which came from its CSV export, and which are arithmetic performed on the same inputs.
+The video is at the top of this page, and the chapter list under it jumps straight to each section. You can also [watch it on YouTube](https://youtu.be/w3SdobExE4E). Every number from it is laid out below in table form, with sourcing notes on which figures came from the simulator, which came from its CSV export, and which are arithmetic performed on the same inputs.
 
 ---
 
@@ -5492,7 +5489,7 @@ Only if today's payment does not fit your budget. When rates fall, the buyers wh
 
 *Sources: Freddie Mac Primary Mortgage Market Survey (December 10, 2026 release); Federal Reserve FOMC decisions of September 16, October 28, and December 9, 2026; Honolulu Board of Realtors October 2026 data as reported by Oahu brokerages; FHFA 2027 conforming loan limits (November 24, 2026). Payment figures are principal and interest only on a 30-year fixed, for illustration — not a rate quote. Rates change daily; confirm current pricing with your lender.*
 
-*Jay Miller | NMLS# 657301 | CMG Home Loans | Branch NMLS# 2475890 | [jay-miller.com](https://www.jay-miller.com). Educational content only — not a commitment to lend or an offer of credit. Equal Housing Lender.*
+*Jay Miller | NMLS# 657301 | CMG Home Loans | Branch NMLS# 2475890 | [jay-miller.com](https://www.jay-miller.com). Educational content only — not a commitment to lend or an offer of credit. Equal Housing Opportunity.*
 
 *Last Updated: December 10, 2026*`,
   },
